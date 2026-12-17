@@ -1,0 +1,15 @@
+# Python 3.12. Versions are the ones used for the stored results and analyses.
+
+# pipeline (guarani/, scripts/)
+spacy==3.8.16
+es_core_news_lg @ https://github.com/explosion/spacy-models/releases/download/es_core_news_lg-3.8.0/es_core_news_lg-3.8.0-py3-none-any.whl
+openai==3.3.1          # DeepSeek API client (only needed for new LLM runs)
+python-dotenv==1.2.3
+
+# analysis (analysis/, scripts/round*/)
+numpy==2.5.3
+pandas==3.1.1
+openpyxl==3.1.5
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2

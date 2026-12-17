@@ -1,0 +1,241 @@
+# In-scope grammar and test sentences
+
+This file defines what "in scope" means for the Guaraní verifier and gives 100 Spanish source sentences built from that scope. It is derived from the Coq files (Syntax/Primitives, Numbers, NounPhrases, Verb, Sentences). Section numbers (§) follow the references in those files.
+
+## 1. Definition of in scope
+
+A Spanish source sentence is in scope if both conditions hold:
+
+1. Its best Guaraní translation can be expressed as one of the structures the Coq formalization can represent and check (sections 2 to 6 below).
+2. Every content word in it has an entry in the fixed lexicon. The lexicon cannot be expanded, so a sentence with a missing word is out of scope no matter how simple it looks.
+
+Scope is decided before any model is run. A sentence is not moved in or out afterwards based on whether the verifier handled it.
+
+## 2. Verb rules (`wf_conjugated_verb`)
+
+A conjugated verb is well-formed only if all of these pass.
+
+- **Structure (`cv_structure_ok`)**: Chendal-class verbs must be intransitive.
+- **Negation (`cv_neg_ok`, `cv_neg_count_ok`)**: negative polarity requires exactly one negative suffix (-i, -ri, -tei, -'ỹ). Positive polarity forbids all of them. Never more than one.
+- **Inclusivity (`cv_incl_ok`)**: first person plural must be marked inclusive or exclusive (ñande vs. ore). No other person/number may carry inclusivity.
+- **Tense (`cv_tense_ok`)**: at most one of -ta, -ne, -mo'ã, -pota, -va'erã, -va'ekue. The -mo'ã suffix is allowed only with negative polarity.
+- **Modalizers (`cv_modalizer_ok`)**: imperative modalizers (-ke, -na, -mi, -py) require imperative or optative mood.
+- **Mood and negation (`cv_mood_neg_ok`)**: prohibitive requires negative polarity and uses the ani particle, not -i or -ri. Optative cannot take -i or -ri.
+- **Class and mood (`cv_class_mood_ok`)**: Chendal verbs cannot be imperative or optative.
+- **Homophones (`cv_homophone_ok`)**: -pa (interrogative) cannot co-occur with -pa (totalitative). -mi (habitual) cannot co-occur with -mi (plead).
+- **Suffix order (`suffixes_ordered`, `no_dup_suffixes`)**: no repeated suffixes, and suffixes must appear in slot order 1 to 13 (§14). Interrogative -pa is slot 12 and hearsay -je is slot 13, so both go last.
+- **Evidentials (`cv_evidential_ok`)**: kuri requires indicative mood. Other evidentials (voi, niko, ndaje, jeko, ñandeko, ra'e, raka'e, mbora'e, nipo, hína) are allowed with any mood.
+- **Prefixes**: person/number agreement prefixes for Areal, Aireal and Chendal verbs, irregular verbs ju, ho and 'e, the voice prefixes (passive je-/ñe-, reciprocal jo-/ño-, coactive mbo-/mo-, objective ro-, guero-, subsuntive poro-), and the oral/nasal allomorphs.
+
+## 3. Sentence rules (`wf_sentence`)
+
+A simple sentence has an optional subject, a verb, an optional direct object, an optional indirect object, an optional postpositional object, a sentence type, and a hikuái flag. It must pass all of these.
+
+- **Agreement (`ss_agree_ok`)**: subject person and number match the verb. For first person plural, inclusivity must match too. A missing subject always passes.
+- **Transitivity (`ss_transitivity_ok`)**: intransitive verbs take no direct or indirect object. Transitive verbs take no indirect object. Ditransitive verbs take no postpositional object and cannot have an indirect object without a direct object. Postposition-complement verbs take only a postpositional object. A postpositional adjunct (a locative, for example) is allowed on intransitive and transitive verbs.
+- **Person hierarchy (`ss_hierarchy_ok`)**: for a transitive verb with both subject and object, the prefix mode follows §4.2. 1 to 3 and 2 to 3 and 3 to 3 use the active prefix. 2 to 1, 3 to 1 and 3 to 2 use the inactive (Chendal-type) prefix. 1 to 2 uses a portmanteau. Same-person pairs are reflexive and need passive or reciprocal voice.
+- **Double negation (`ss_neg_concord_ok`)**: a negative pronoun (avave, mba'eve, ni peteĩ, mamove, araka'eve, máramo) in subject, direct object or indirect object forces negative polarity on the verb.
+- **Hikuái (`ss_hikuai_ok`)**: hikuái requires third person and a verb-initial order.
+- **Sentence type (`ss_type_ok`)**: declarative needs indicative and no particle. Yes/no question needs indicative plus a particle (pa or piko). Content question needs indicative. Imperative needs imperative or optative. Prohibitive needs prohibitive mood.
+- **Human objects (`ss_human_pe_ok`)**: for postposition-complement verbs, a human complement must take =pe/=me. A non-human complement may take other postpositions.
+
+## 4. Noun phrase rules (`wf_np`)
+
+- Noun phrase types: bare noun, demonstrative + noun (ko, pe, amo, ku, ako, aipo), article, noun + adjective, possessive + noun, numeral + noun, genitive (possessor + noun), demonstrative + possessive, relative clause (must end in -va), complement clause (must end in -ha), pronouns (subject, possessive, demonstrative, indefinite, interrogative, negative), and coordination with ha or térã.
+- Root class allomorphy (§3.1.3): Triform, TriformNoT, Biform, Quadriform and Uniform nouns take t-, r-, h- or no prefix depending on possession context.
+- Plural: -kuéra after oral nouns, -nguéra after nasal nouns. A numeral other than peteĩ makes the noun phrase plural.
+- Suffixes: a nominal suffix attaches only to a noun-headed phrase that has no suffix yet. Two suffixes are allowed only in the valid orders -rã+-kue, -py+-rã, -py+-kue, -ha+-kue, -ha+-rã.
+- Numerals (Numbers.v): digits, teens, tens (pa), hundreds (sa), thousands (su, sua), with the multiplier forms.
+
+## 5. Other sentence types
+
+- **Non-verbal (§8.2 to 8.4)**: equative, predicative, existential, possessive. Well-formed when each noun phrase is well-formed.
+- **Complex (§12)**: coordination of two simple sentences, and adverbial clauses with a checked subordinating morpheme: purposive (haguã, ani haguã, -vo), concessive (ramo jepe, jepe), causal (gui, rehe, rupi, porque), conditional (rõ, ramo), counterfactual (rire plus va'erã and mo'ã on the main verb), manner (ha-icha, hague-icha), temporal (ramo, rõ, vo, aja, jave, mboyve, rire, vove) and locative (ha + postposition).
+
+## 6. Not in scope
+
+- Word order is stored but not checked. Only hikuái constrains it. Source sentences are written for default SVO.
+- Content questions are only checked for indicative mood, not for the question word.
+- Meaning is not checked. A grammatical translation with the wrong meaning passes.
+- Anything needing a construction not listed above, or a word outside the lexicon.
+- Sentences with decir. The formalization types the irregular verb 'e as intransitive, so a verb of saying with an object fails the transitivity check. Fix that in Coq before including such sentences.
+
+## 7. Before using the sentences
+
+- Verify the lexicon yourself. I did not have the lexicon file, so I picked high-frequency words and reused the ones your logs show as found (escuchar, hacer, tarea, música, tener, perro, grande, azul, bolígrafo, prestar, ventana, puerta, clase, día, hora, hambre). Run the `lexicon_missing` check on all 100 and replace any that fail.
+- Transitivity labels come from the lexicon entries. Items 15 to 36 assume comer, beber, ver, leer, escribir, comprar and abrir are transitive, dar, mostrar, enviar, prestar and vender are ditransitive, and buscar is a postposition-complement verb. Check each against the lexicon.
+- First person plural has two Guaraní forms. Spanish "nosotros" does not say which. The tags below show the intended reading, and you can add it to the prompt or avoid the ambiguity by dropping those items.
+- Hikuái is excluded on purpose, because it needs verb-initial order and a third person plural subject in a way that is hard to elicit from a Spanish source.
+
+## 8. The 100 sentences
+
+### A. Subject-verb agreement, intransitive (14)
+
+1. Yo duermo.
+2. Tú corres.
+3. Él llega.
+4. Ella camina.
+5. Nosotros trabajamos. (1pl inclusive: you and I)
+6. Nosotros llegamos. (1pl exclusive: we, not you)
+7. Ustedes bailan.
+8. Ellos juegan.
+9. Yo vivo aquí.
+10. Tú trabajas hoy.
+11. Ella duerme.
+12. Nosotros jugamos. (1pl inclusive)
+13. Ellos corren.
+14. Ustedes corren.
+
+### B. Transitive verbs with a direct object (12)
+
+15. Yo como pan.
+16. Tú bebes agua.
+17. Él lee un libro.
+18. Ella escribe una carta.
+19. Nosotros compramos pan. (1pl exclusive)
+20. Ellos ven la casa.
+21. Yo escucho música.
+22. Tú haces la tarea.
+23. Ella tiene un perro.
+24. Él abre la puerta.
+25. Ustedes comen pan.
+26. Ellos beben agua.
+
+### C. Ditransitive verbs (6)
+
+27. Yo doy pan al niño.
+28. Ella da agua al perro.
+29. Él muestra un libro a la niña.
+30. Tú envías una carta a tu amigo.
+31. Nosotros prestamos un bolígrafo al niño. (1pl exclusive)
+32. Ellos venden pan a la mujer.
+
+### D. Postposition complement verbs (4)
+
+33. Yo busco al niño.
+34. Tú buscas a tu amigo.
+35. Ella busca el libro.
+36. Ellos buscan la puerta.
+
+### E. Person hierarchy with pronoun objects (6)
+
+37. Yo te veo.
+38. Yo los veo a ustedes.
+39. Tú me ves.
+40. Él me escucha.
+41. Ella te escucha.
+42. Ella nos ve. (1pl inclusive or exclusive, pick one and keep it consistent)
+
+### F. Negation and double negation (8)
+
+43. Yo no duermo.
+44. Tú no comes pan.
+45. Él no llega hoy.
+46. Nosotros no tenemos agua. (1pl exclusive)
+47. Nadie llega.
+48. No tengo nada.
+49. Nadie come pan.
+50. Ella no ve nada.
+
+### G. Yes/no questions (5)
+
+51. ¿Comes pan?
+52. ¿Llega él hoy?
+53. ¿Tienes un perro?
+54. ¿Escuchan ustedes música?
+55. ¿Lees el libro?
+
+### H. Imperatives (5)
+
+56. Come pan.
+57. Lee el libro.
+58. Abre la puerta.
+59. Camina.
+60. Escuchen la música.
+
+### I. Prohibitives (4)
+
+61. No corras.
+62. No abras la puerta.
+63. No comas pan.
+64. No bebas agua.
+
+### J. Noun phrase modifiers (16)
+
+Demonstratives
+65. Yo veo este libro.
+66. Él abre esa puerta.
+67. Ella compra aquel perro.
+
+Adjectives
+68. Tú tienes un perro grande.
+69. Ella compra una casa grande.
+70. Yo leo un libro azul.
+
+Possessives
+71. Yo veo mi casa.
+72. Tú lees tu carta.
+73. Él abre su puerta.
+
+Numerals
+74. Yo tengo dos perros.
+75. Ella compra tres libros.
+76. Nosotros vemos cuatro casas. (1pl exclusive)
+
+Plural
+77. Yo veo los perros.
+78. Ella lee los libros.
+
+Genitive
+79. Yo veo la casa del niño.
+80. Ella lee el libro de mi amigo.
+
+### K. Tense, aspect and evidentiality (6)
+
+81. Yo comeré pan. (-ta)
+82. Tú llegarás hoy. (-ta)
+83. Él está por llegar. (-pota)
+84. Nosotros tenemos que trabajar. (-va'erã, 1pl inclusive)
+85. Dicen que ella duerme. (hearsay)
+86. Él ya llegó. (-ma)
+
+### L. Non-verbal sentences (6)
+
+87. Él es mi amigo.
+88. Ella es mi amiga.
+89. La casa es grande.
+90. El libro es azul.
+91. Hay agua.
+92. Este libro es mío.
+
+### M. Complex sentences (8)
+
+Coordination
+93. Yo como pan y tú bebes agua.
+94. Ella lee y él escribe.
+95. Yo duermo y tú caminas.
+
+Adverbial clauses
+96. Yo trabajo para que tú comas pan. (purposive, haguã)
+97. Él llora porque tiene hambre. (causal)
+98. Si llegas hoy, yo como pan. (conditional, rõ/ramo)
+99. Cuando yo llego, ella duerme. (temporal, jave/ramo)
+100. Yo como pan antes de que él llegue. (temporal anterior, mboyve)
+
+## 9. Coverage summary
+
+| Group | Items | Main predicates exercised |
+|---|---|---|
+| A | 1 to 14 | `ss_agree_ok`, `cv_incl_ok` |
+| B | 15 to 26 | `ss_transitivity_ok` |
+| C | 27 to 32 | `ss_transitivity_ok` (ditransitive) |
+| D | 33 to 36 | `ss_transitivity_ok`, `ss_human_pe_ok` |
+| E | 37 to 42 | `ss_hierarchy_ok` |
+| F | 43 to 50 | `cv_neg_ok`, `ss_neg_concord_ok` |
+| G | 51 to 55 | `ss_type_ok` (yes/no) |
+| H | 56 to 60 | `ss_type_ok`, imperative prefixes |
+| I | 61 to 64 | `cv_mood_neg_ok`, prohibitive |
+| J | 65 to 80 | `wf_np`, plural, numerals, genitive |
+| K | 81 to 86 | `cv_tense_ok`, `suffixes_ordered`, `cv_evidential_ok` |
+| L | 87 to 92 | `wf_nonverbal` |
+| M | 93 to 100 | `wf_complex`, `wf_adv_clause` |

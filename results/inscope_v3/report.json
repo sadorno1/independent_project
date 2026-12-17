@@ -1,0 +1,32 @@
+{
+ "sentences": 50,
+ "outputs": 400,
+ "empty_outputs": 0,
+ "distinct_strings": 210,
+ "strings_from_both_modes": 26,
+ "distinct_per_mode": {
+  "off": 131,
+  "on": 105
+ },
+ "rows_per_condition_mode": {
+  "off/llm_only": 50,
+  "off/llm_spec": 50,
+  "off/llm_verifier": 50,
+  "off/full": 50,
+  "on/llm_only": 50,
+  "on/llm_spec": 50,
+  "on/llm_verifier": 50,
+  "on/full": 50
+ },
+ "first_pass_accepted": {
+  "off/llm_only": 39,
+  "off/llm_spec": 32,
+  "off/llm_verifier": 39,
+  "off/full": 38,
+  "on/llm_only": 44,
+  "on/llm_spec": 46,
+  "on/llm_verifier": 44,
+  "on/full": 45
+ },
+ "seed": 20261110
+}

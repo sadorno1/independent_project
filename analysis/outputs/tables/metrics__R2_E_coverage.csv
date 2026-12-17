@@ -1,0 +1,5 @@
+﻿condition,sentences_in_sheet,outputs_for_those_sentences,outputs_rated,outputs_not_rated
+llm_only,49,49,48,1
+spec_dict,49,49,46,3
+llm_verifier,49,49,16,33
+full,49,49,48,1

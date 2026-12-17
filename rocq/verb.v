@@ -660,9 +660,16 @@ Definition cv_structure_ok (cv : conjugated_verb) : bool :=
   | VF_Irregular _ => true
   end.
 
+(* Negative polarity normally needs a negation suffix (nd-...-i). The
+   prohibitive is the exception: ani + verb is complete without one
+   (ani reñani "don't run"); -tei is optional, and -i/-ri are forbidden
+   there by cv_mood_neg_ok. §4.10.3.1.3 *)
+Definition mood_is_prohibitive (m : mood) : bool :=
+  match m with Prohibitive => true | _ => false end.
+
 Definition cv_neg_ok (cv : conjugated_verb) : bool :=
   match cv_polarity cv with
-  | Negative => has_any_neg (cv_suffixes cv)
+  | Negative => has_any_neg (cv_suffixes cv) || mood_is_prohibitive (cv_mood cv)
   | Positive => negb (has_any_neg (cv_suffixes cv))
   end.
 
@@ -1022,14 +1029,22 @@ Proof. reflexivity. Qed.
 
 Theorem rule_G6_neg_requires_suffix : forall cv,
     cv_polarity cv = Negative ->
+    cv_mood cv <> Prohibitive ->
     cv_suffixes cv = nil ->
     wf_conjugated_verb cv = false.
 Proof.
-  intros cv Hpol Hsuf.
+  intros cv Hpol Hmood Hsuf.
   unfold wf_conjugated_verb, cv_neg_ok.
-  rewrite Hpol, Hsuf. simpl.
-  destruct (cv_structure_ok cv); reflexivity.
+  rewrite Hpol, Hsuf.
+  destruct (cv_mood cv);
+    try (exfalso; apply Hmood; reflexivity);
+    simpl; destruct (cv_structure_ok cv); reflexivity.
 Qed.
+
+(* ani + bare verb: the prohibitive needs no negation suffix. *)
+Theorem rule_G7_prohibitive_no_suffix_needed : forall vf p n inc vc ev,
+    cv_neg_ok (mkConjVerb vf p n inc Prohibitive Negative vc nil ev) = true.
+Proof. reflexivity. Qed.
 
 Theorem rule_H1_ta_and_moa_exclusive : forall vf p n inc md vc ev,
     wf_conjugated_verb

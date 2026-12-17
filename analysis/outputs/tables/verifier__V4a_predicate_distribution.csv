@@ -1,0 +1,175 @@
+﻿round,breakdown,level,stage,predicate,count,share_of_runs_pct,share_of_failures_pct,runs,low_n
+R3,overall,all,iteration 1,PASS,166,83.0,,200,False
+R3,overall,all,iteration 1,ss_transitivity_ok,12,6.0,35.3,200,False
+R3,overall,all,iteration 1,PARSE_ERROR,11,5.5,32.4,200,False
+R3,overall,all,iteration 1,ss_agree_ok,5,2.5,14.7,200,False
+R3,overall,all,iteration 1,ss_hierarchy_ok,5,2.5,14.7,200,False
+R3,overall,all,iteration 1,cv_neg_ok,1,0.5,2.9,200,False
+R3,overall,all,final,PASS,179,89.5,,200,False
+R3,overall,all,final,UNVERIFIED,7,3.5,,200,False
+R3,overall,all,final,PARSE_ERROR,6,3.0,42.9,200,False
+R3,overall,all,final,ss_transitivity_ok,5,2.5,35.7,200,False
+R3,overall,all,final,ss_agree_ok,2,1.0,14.3,200,False
+R3,overall,all,final,cv_neg_ok,1,0.5,7.1,200,False
+R3,condition,llm_verifier,iteration 1,PASS,83,83.0,,100,False
+R3,condition,llm_verifier,iteration 1,PARSE_ERROR,6,6.0,35.3,100,False
+R3,condition,llm_verifier,iteration 1,ss_transitivity_ok,6,6.0,35.3,100,False
+R3,condition,llm_verifier,iteration 1,ss_hierarchy_ok,3,3.0,17.6,100,False
+R3,condition,llm_verifier,iteration 1,ss_agree_ok,2,2.0,11.8,100,False
+R3,condition,llm_verifier,final,PASS,90,90.0,,100,False
+R3,condition,llm_verifier,final,PARSE_ERROR,3,3.0,42.9,100,False
+R3,condition,llm_verifier,final,ss_transitivity_ok,3,3.0,42.9,100,False
+R3,condition,llm_verifier,final,UNVERIFIED,3,3.0,,100,False
+R3,condition,llm_verifier,final,ss_agree_ok,1,1.0,14.3,100,False
+R3,condition,full,iteration 1,PASS,83,83.0,,100,False
+R3,condition,full,iteration 1,ss_transitivity_ok,6,6.0,35.3,100,False
+R3,condition,full,iteration 1,PARSE_ERROR,5,5.0,29.4,100,False
+R3,condition,full,iteration 1,ss_agree_ok,3,3.0,17.6,100,False
+R3,condition,full,iteration 1,ss_hierarchy_ok,2,2.0,11.8,100,False
+R3,condition,full,iteration 1,cv_neg_ok,1,1.0,5.9,100,False
+R3,condition,full,final,PASS,89,89.0,,100,False
+R3,condition,full,final,UNVERIFIED,4,4.0,,100,False
+R3,condition,full,final,PARSE_ERROR,3,3.0,42.9,100,False
+R3,condition,full,final,ss_transitivity_ok,2,2.0,28.6,100,False
+R3,condition,full,final,ss_agree_ok,1,1.0,14.3,100,False
+R3,condition,full,final,cv_neg_ok,1,1.0,14.3,100,False
+R3,thinking_mode,off,iteration 1,PASS,77,77.0,,100,False
+R3,thinking_mode,off,iteration 1,PARSE_ERROR,9,9.0,39.1,100,False
+R3,thinking_mode,off,iteration 1,ss_transitivity_ok,7,7.0,30.4,100,False
+R3,thinking_mode,off,iteration 1,ss_agree_ok,3,3.0,13.0,100,False
+R3,thinking_mode,off,iteration 1,ss_hierarchy_ok,3,3.0,13.0,100,False
+R3,thinking_mode,off,iteration 1,cv_neg_ok,1,1.0,4.3,100,False
+R3,thinking_mode,off,final,PASS,85,85.0,,100,False
+R3,thinking_mode,off,final,PARSE_ERROR,5,5.0,38.5,100,False
+R3,thinking_mode,off,final,ss_transitivity_ok,5,5.0,38.5,100,False
+R3,thinking_mode,off,final,ss_agree_ok,2,2.0,15.4,100,False
+R3,thinking_mode,off,final,UNVERIFIED,2,2.0,,100,False
+R3,thinking_mode,off,final,cv_neg_ok,1,1.0,7.7,100,False
+R3,thinking_mode,on,iteration 1,PASS,89,89.0,,100,False
+R3,thinking_mode,on,iteration 1,ss_transitivity_ok,5,5.0,45.5,100,False
+R3,thinking_mode,on,iteration 1,ss_agree_ok,2,2.0,18.2,100,False
+R3,thinking_mode,on,iteration 1,ss_hierarchy_ok,2,2.0,18.2,100,False
+R3,thinking_mode,on,iteration 1,PARSE_ERROR,2,2.0,18.2,100,False
+R3,thinking_mode,on,final,PASS,94,94.0,,100,False
+R3,thinking_mode,on,final,UNVERIFIED,5,5.0,,100,False
+R3,thinking_mode,on,final,PARSE_ERROR,1,1.0,100.0,100,False
+R3,group,A,iteration 1,PASS,24,85.7,,28,False
+R3,group,A,iteration 1,PARSE_ERROR,3,10.7,75.0,28,False
+R3,group,A,iteration 1,ss_transitivity_ok,1,3.6,25.0,28,False
+R3,group,A,final,PASS,26,92.9,,28,False
+R3,group,A,final,PARSE_ERROR,2,7.1,100.0,28,False
+R3,group,B,iteration 1,PASS,22,91.7,,24,False
+R3,group,B,iteration 1,PARSE_ERROR,2,8.3,100.0,24,False
+R3,group,B,final,PASS,22,91.7,,24,False
+R3,group,B,final,PARSE_ERROR,2,8.3,100.0,24,False
+R3,group,C,iteration 1,PASS,9,75.0,,12,True
+R3,group,C,iteration 1,ss_agree_ok,3,25.0,100.0,12,True
+R3,group,C,final,PASS,10,83.3,,12,True
+R3,group,C,final,ss_agree_ok,1,8.3,100.0,12,True
+R3,group,C,final,UNVERIFIED,1,8.3,,12,True
+R3,group,D,iteration 1,PASS,8,100.0,,8,True
+R3,group,D,final,PASS,8,100.0,,8,True
+R3,group,E,iteration 1,ss_transitivity_ok,5,41.7,62.5,12,True
+R3,group,E,iteration 1,PASS,4,33.3,,12,True
+R3,group,E,iteration 1,PARSE_ERROR,2,16.7,25.0,12,True
+R3,group,E,iteration 1,ss_hierarchy_ok,1,8.3,12.5,12,True
+R3,group,E,final,PASS,7,58.3,,12,True
+R3,group,E,final,ss_transitivity_ok,2,16.7,66.7,12,True
+R3,group,E,final,UNVERIFIED,2,16.7,,12,True
+R3,group,E,final,PARSE_ERROR,1,8.3,33.3,12,True
+R3,group,F,iteration 1,PASS,14,87.5,,16,False
+R3,group,F,iteration 1,ss_transitivity_ok,1,6.2,50.0,16,False
+R3,group,F,iteration 1,PARSE_ERROR,1,6.2,50.0,16,False
+R3,group,F,final,PASS,14,87.5,,16,False
+R3,group,F,final,ss_transitivity_ok,1,6.2,100.0,16,False
+R3,group,F,final,UNVERIFIED,1,6.2,,16,False
+R3,group,G,iteration 1,PASS,7,87.5,,8,True
+R3,group,G,iteration 1,ss_agree_ok,1,12.5,100.0,8,True
+R3,group,G,final,PASS,8,100.0,,8,True
+R3,group,H,iteration 1,PASS,8,66.7,,12,True
+R3,group,H,iteration 1,PARSE_ERROR,2,16.7,50.0,12,True
+R3,group,H,iteration 1,cv_neg_ok,1,8.3,25.0,12,True
+R3,group,H,iteration 1,ss_transitivity_ok,1,8.3,25.0,12,True
+R3,group,H,final,PASS,10,83.3,,12,True
+R3,group,H,final,cv_neg_ok,1,8.3,100.0,12,True
+R3,group,H,final,UNVERIFIED,1,8.3,,12,True
+R3,group,I,iteration 1,PASS,8,100.0,,8,True
+R3,group,I,final,PASS,8,100.0,,8,True
+R3,group,J,iteration 1,PASS,27,84.4,,32,False
+R3,group,J,iteration 1,ss_hierarchy_ok,4,12.5,80.0,32,False
+R3,group,J,iteration 1,ss_transitivity_ok,1,3.1,20.0,32,False
+R3,group,J,final,PASS,30,93.8,,32,False
+R3,group,J,final,UNVERIFIED,2,6.2,,32,False
+R3,group,K,iteration 1,PASS,10,83.3,,12,True
+R3,group,K,iteration 1,ss_transitivity_ok,1,8.3,50.0,12,True
+R3,group,K,iteration 1,PARSE_ERROR,1,8.3,50.0,12,True
+R3,group,K,final,PASS,10,83.3,,12,True
+R3,group,K,final,ss_transitivity_ok,1,8.3,50.0,12,True
+R3,group,K,final,PARSE_ERROR,1,8.3,50.0,12,True
+R3,group,L,iteration 1,PASS,12,100.0,,12,True
+R3,group,L,final,PASS,12,100.0,,12,True
+R3,group,M,iteration 1,PASS,13,81.2,,16,False
+R3,group,M,iteration 1,ss_transitivity_ok,2,12.5,66.7,16,False
+R3,group,M,iteration 1,ss_agree_ok,1,6.2,33.3,16,False
+R3,group,M,final,PASS,14,87.5,,16,False
+R3,group,M,final,ss_agree_ok,1,6.2,50.0,16,False
+R3,group,M,final,ss_transitivity_ok,1,6.2,50.0,16,False
+R2,overall,all,iteration 1,ss_agree_ok,68,34.0,45.0,200,False
+R2,overall,all,iteration 1,PASS,49,24.5,,200,False
+R2,overall,all,iteration 1,PARSE_ERROR,46,23.0,30.5,200,False
+R2,overall,all,iteration 1,ss_transitivity_ok,28,14.0,18.5,200,False
+R2,overall,all,iteration 1,cv_neg_ok,5,2.5,3.3,200,False
+R2,overall,all,iteration 1,ss_hierarchy_ok,2,1.0,1.3,200,False
+R2,overall,all,iteration 1,suffixes_ordered,1,0.5,0.7,200,False
+R2,overall,all,iteration 1,COQ_ERROR,1,0.5,0.7,200,False
+R2,overall,all,final,PASS,114,57.0,,200,False
+R2,overall,all,final,ss_transitivity_ok,33,16.5,38.4,200,False
+R2,overall,all,final,PARSE_ERROR,30,15.0,34.9,200,False
+R2,overall,all,final,ss_agree_ok,18,9.0,20.9,200,False
+R2,overall,all,final,ss_hierarchy_ok,5,2.5,5.8,200,False
+R2,condition,llm_verifier,iteration 1,ss_agree_ok,31,31.0,41.9,100,False
+R2,condition,llm_verifier,iteration 1,PARSE_ERROR,27,27.0,36.5,100,False
+R2,condition,llm_verifier,iteration 1,PASS,26,26.0,,100,False
+R2,condition,llm_verifier,iteration 1,ss_transitivity_ok,11,11.0,14.9,100,False
+R2,condition,llm_verifier,iteration 1,cv_neg_ok,3,3.0,4.1,100,False
+R2,condition,llm_verifier,iteration 1,COQ_ERROR,1,1.0,1.4,100,False
+R2,condition,llm_verifier,iteration 1,ss_hierarchy_ok,1,1.0,1.4,100,False
+R2,condition,llm_verifier,final,PASS,54,54.0,,100,False
+R2,condition,llm_verifier,final,ss_transitivity_ok,18,18.0,39.1,100,False
+R2,condition,llm_verifier,final,PARSE_ERROR,16,16.0,34.8,100,False
+R2,condition,llm_verifier,final,ss_agree_ok,9,9.0,19.6,100,False
+R2,condition,llm_verifier,final,ss_hierarchy_ok,3,3.0,6.5,100,False
+R2,condition,full,iteration 1,ss_agree_ok,37,37.0,48.1,100,False
+R2,condition,full,iteration 1,PASS,23,23.0,,100,False
+R2,condition,full,iteration 1,PARSE_ERROR,19,19.0,24.7,100,False
+R2,condition,full,iteration 1,ss_transitivity_ok,17,17.0,22.1,100,False
+R2,condition,full,iteration 1,cv_neg_ok,2,2.0,2.6,100,False
+R2,condition,full,iteration 1,ss_hierarchy_ok,1,1.0,1.3,100,False
+R2,condition,full,iteration 1,suffixes_ordered,1,1.0,1.3,100,False
+R2,condition,full,final,PASS,60,60.0,,100,False
+R2,condition,full,final,ss_transitivity_ok,15,15.0,37.5,100,False
+R2,condition,full,final,PARSE_ERROR,14,14.0,35.0,100,False
+R2,condition,full,final,ss_agree_ok,9,9.0,22.5,100,False
+R2,condition,full,final,ss_hierarchy_ok,2,2.0,5.0,100,False
+R2,group,grammar,iteration 1,ss_agree_ok,33,33.0,42.9,100,False
+R2,group,grammar,iteration 1,PARSE_ERROR,26,26.0,33.8,100,False
+R2,group,grammar,iteration 1,PASS,23,23.0,,100,False
+R2,group,grammar,iteration 1,ss_transitivity_ok,15,15.0,19.5,100,False
+R2,group,grammar,iteration 1,ss_hierarchy_ok,2,2.0,2.6,100,False
+R2,group,grammar,iteration 1,suffixes_ordered,1,1.0,1.3,100,False
+R2,group,grammar,final,PASS,54,54.0,,100,False
+R2,group,grammar,final,ss_transitivity_ok,16,16.0,34.8,100,False
+R2,group,grammar,final,PARSE_ERROR,14,14.0,30.4,100,False
+R2,group,grammar,final,ss_agree_ok,13,13.0,28.3,100,False
+R2,group,grammar,final,ss_hierarchy_ok,3,3.0,6.5,100,False
+R2,group,everyday,iteration 1,ss_agree_ok,35,35.0,47.3,100,False
+R2,group,everyday,iteration 1,PASS,26,26.0,,100,False
+R2,group,everyday,iteration 1,PARSE_ERROR,20,20.0,27.0,100,False
+R2,group,everyday,iteration 1,ss_transitivity_ok,13,13.0,17.6,100,False
+R2,group,everyday,iteration 1,cv_neg_ok,5,5.0,6.8,100,False
+R2,group,everyday,iteration 1,COQ_ERROR,1,1.0,1.4,100,False
+R2,group,everyday,final,PASS,60,60.0,,100,False
+R2,group,everyday,final,ss_transitivity_ok,17,17.0,42.5,100,False
+R2,group,everyday,final,PARSE_ERROR,16,16.0,40.0,100,False
+R2,group,everyday,final,ss_agree_ok,5,5.0,12.5,100,False
+R2,group,everyday,final,ss_hierarchy_ok,2,2.0,5.0,100,False

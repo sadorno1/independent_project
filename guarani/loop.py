@@ -6,7 +6,7 @@ analyzer and Coq verifier, sending programmatic feedback back for automatic
 correction.
 
 Now supports:
-- Multiple LLM backends (DeepSeek, Google Gemini)
+- DeepSeek backend (deepseek-flash, thinking on or off)
 - Batch evaluation over lists of Spanish source sentences
 - Richer logging: source sentence, per-iteration predicate history, convergence flag
 """
@@ -17,6 +17,7 @@ import json
 import logging
 import os
 import re
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field, asdict, replace
@@ -25,11 +26,12 @@ from pathlib import Path
 from typing import Callable, Optional
 
 from .analyzer import (
-    load_lexicon, load_noun_lexicon, load_adj_lexicon, analyze, analyze_np_span,
+    load_lexicon, load_noun_lexicon, load_adj_lexicon, load_neg_pron_lexicon, analyze, analyze_np_span,
     analyze_chendal_pair, analyze_prohibitive_pair, ParseResult, NPParseResult,
-    _nfc, _strip_postposition,
+    _nfc, _strip_postposition, lookup_noun,
 )
 from .coq_context import load_coq_context
+from .lexicon import LexiconLookup, lookup_sentence, format_hint_block
 from .types import (
     Sentence, ConjugatedVerb, NP, Person, Number, WordOrder, SentenceType,
     Orality, Noun, RootClass, word_ending_of, VerbalSuffix, VF_Regular,
@@ -52,15 +54,32 @@ translation, nothing else.
 Spanish: {spanish}
 """
 
+# Correction turns repeat the Spanish source so a correction cannot drift away
+# from the meaning (each call is stateless; without it the model only sees the
+# previous Guaraní string and the error).
 CORRECTION_PROMPT_TEMPLATE = """\
-The following Guaraní sentence has a grammatical error:
+Spanish source: {spanish}
+
+The following Guaraní translation has a grammatical error:
 
   sentence: {sentence}
 
 Error: {feedback}
 
-Please produce a corrected version of the sentence. Output only the corrected \
-Guaraní sentence, nothing else.
+Produce a corrected Guaraní translation that keeps the meaning of the Spanish \
+source. Output only the corrected Guaraní sentence, nothing else.
+"""
+
+PARSE_ERROR_PROMPT_TEMPLATE = """\
+Spanish source: {spanish}
+
+The following Guaraní translation could not be parsed:
+
+  sentence: {sentence}
+
+Rewrite it as a simple subject-verb-object Guaraní sentence that keeps the \
+meaning of the Spanish source. Output only the corrected Guaraní sentence, \
+nothing else.
 """
 
 # Prepended to the translation prompt when context_mode == "coq" (condition
@@ -78,6 +97,27 @@ Use them to guide your translation:
 </coq_grammar>
 
 """
+
+
+def build_translation_prompt(
+    spanish: str,
+    context_mode: str = "none",
+    coq_context: str = "",
+    lexicon_lookup: Optional[LexiconLookup] = None,
+) -> str:
+    """Initial translation prompt: optional Coq grammar prefix, the
+    translation instruction, then (with --use-lexicon) the lexicon hint
+    block. The block is omitted when the lookup found nothing."""
+    prefix = (
+        CONTEXT_PROMPT_PREFIX_TEMPLATE.format(coq_context=coq_context)
+        if context_mode == "coq" else ""
+    )
+    prompt = prefix + TRANSLATION_PROMPT_TEMPLATE.format(spanish=spanish)
+    hint = format_hint_block(lexicon_lookup) if lexicon_lookup is not None else ""
+    if hint:
+        prompt += "\n" + hint
+    return prompt
+
 
 _MD_STRIP_RE = re.compile(r'^[\s*_>#\-\d.)]+|[\s*_]+$')
 
@@ -122,6 +162,10 @@ def load_all_lexicons(lexicon_csv: str | Path = _DEFAULT_LEXICON) -> None:
     load_lexicon(lexicon_csv)
     load_noun_lexicon(lexicon_csv)
     load_adj_lexicon(lexicon_csv)
+    # Without this table, analyzer's negative-pronoun guards are inactive and
+    # avave / mba'eve parse as a verb (a-va-ve) or as noun + -ve, which skips
+    # ss_neg_concord_ok. check.py already loaded it; the loop did not.
+    load_neg_pron_lexicon(lexicon_csv)
     _LEXICONS_LOADED = True
     logger.info("Lexicons loaded from %s", lexicon_csv)
 
@@ -148,12 +192,34 @@ def load_coq_context_once(coq_dir: str | Path = _DEFAULT_COQ_DIR) -> str:
 # LLM Backends
 # ===========================================================================
 
+# The "model" field of the most recent API response on this thread (set by
+# make_deepseek_fn's llm_fn), so run_eval_sentence can record which backend
+# actually served each call. Thread-local because run_batch_eval runs each
+# sentence entirely within one worker thread.
+_LAST_RESPONSE = threading.local()
+
+# DeepSeek thinking mode per model, sent as extra_body on every call. deepseek-flash
+# thinks by default, which ignores temperature and spends max_tokens on reasoning.
+DEEPSEEK_THINKING: dict[str, str] = {"deepseek-flash": "disabled"}
+
+
 def make_deepseek_fn(
-    model: str = "deepseek-chat",
+    model: str = "deepseek-flash",
     max_tokens: int = 512,
     temperature: float = 0.3,
+    thinking: Optional[str] = None,
+    thinking_budget: Optional[int] = None,
 ) -> Callable[[str], str]:
-    """Returns an llm_fn backed by the DeepSeek API (OpenAI-compatible)."""
+    """Returns an llm_fn backed by the DeepSeek API (OpenAI-compatible).
+    thinking ("enabled"/"disabled") defaults to DEEPSEEK_THINKING[model], or
+    the API's own default when the model is not listed there.
+    thinking_budget, if given, is sent as thinking.budget_tokens (only with
+    thinking enabled); None sends no budget, as before."""
+    if thinking is None:
+        thinking = DEEPSEEK_THINKING.get(model)
+    extra_body = {"thinking": {"type": thinking}} if thinking else None
+    if extra_body and thinking == "enabled" and thinking_budget is not None:
+        extra_body["thinking"]["budget_tokens"] = thinking_budget
     try:
         from openai import OpenAI
     except ImportError:
@@ -170,54 +236,33 @@ def make_deepseek_fn(
             max_tokens=max_tokens,
             temperature=temperature,
             messages=[{"role": "user", "content": prompt}],
+            extra_body=extra_body,
         )
-        return resp.choices[0].message.content.strip()
+        _LAST_RESPONSE.model = resp.model
+        details = getattr(resp.usage, "completion_tokens_details", None)
+        _LAST_RESPONSE.reasoning_tokens = getattr(details, "reasoning_tokens", None) or 0
+        _LAST_RESPONSE.finish_reason = resp.choices[0].finish_reason
+        _LAST_RESPONSE.completion_tokens = getattr(resp.usage, "completion_tokens", None)
+        _LAST_RESPONSE.prompt_tokens = getattr(resp.usage, "prompt_tokens", None)
+        # With thinking enabled, a call that runs out of max_tokens while still
+        # reasoning returns content=None; record it as an empty output.
+        return (resp.choices[0].message.content or "").strip()
 
     fn.__name__ = f"deepseek/{model}"
-    return fn
-
-
-def make_gemini_fn(
-    model: str = "gemini-3.6-flash",
-    max_tokens: int = 512,
-    temperature: float = 0.3,
-) -> Callable[[str], str]:
-    """Returns an llm_fn backed by the Google Gemini API.
-    Requires: pip install google-generativeai
-    Set GEMINI_API_KEY in your environment."""
-    try:
-        import google.generativeai as genai
-    except ImportError:
-        raise ImportError("pip install google-generativeai")
-
-    genai.configure(api_key=os.environ["GEMINI_API_KEY"])
-    generation_config = genai.GenerationConfig(
-        max_output_tokens=max_tokens,
-        temperature=temperature,
-    )
-    client = genai.GenerativeModel(model, generation_config=generation_config)
-
-    def fn(prompt: str) -> str:
-        response = client.generate_content(prompt)
-        return response.text.strip()
-
-    fn.__name__ = f"gemini/{model}"
+    fn.thinking = thinking
+    fn.max_tokens = max_tokens
+    fn.thinking_budget = thinking_budget if thinking == "enabled" else None
     return fn
 
 
 # Convenience registry: name → factory function
 LLM_REGISTRY: dict[str, Callable[[], Callable[[str], str]]] = {
-    # DeepSeek
-    "deepseek-chat":      lambda: make_deepseek_fn("deepseek-chat"),
-    "deepseek-reasoner":  lambda: make_deepseek_fn("deepseek-reasoner"),
-    # Google Gemini
-    "gemini-3.6-flash":   lambda: make_gemini_fn("gemini-3.6-flash"),  # faster/cheaper
-    "gemini-3.1-pro-preview": lambda: make_gemini_fn("gemini-3.1-pro-preview"),
+    "deepseek-flash": lambda: make_deepseek_fn("deepseek-flash"),
 }
 
 
 # ===========================================================================
-# Structural Extraction & AST Generator (unchanged from original)
+# Structural Extraction & AST Generator
 # ===========================================================================
 
 _DATIVE_TOKENS = frozenset([
@@ -365,6 +410,13 @@ def _find_verb_pivot(tokens: list[str]) -> Optional[tuple[ParseResult, int, int]
         if not parses and i + 1 < len(tokens):
             parses = analyze_prohibitive_pair(token, tokens[i + 1])
             length = 2
+        # A personal pronoun (Ha'e, Peẽ, ...) that also happens to have a verb
+        # parse is a subject, not the verb, when a later token is a verb.
+        # Without this, "Ha'e oheka ..." takes Ha'e as the pivot and fails.
+        if (parses and length == 1
+                and any(r.confidence == "exact_pronoun" for r in _np_span([token], 0))
+                and any(analyze(t) for t in tokens[i + 1:])):
+            continue
         if parses:
             parses.sort(key=lambda p: 0 if p.confidence == "exact_irreg" else 1)
             return parses[0], i, length
@@ -386,6 +438,14 @@ def build_sentence(tokens: list[str]) -> Optional[Sentence]:
     hikuai = bool(post_verb) and post_verb[0].lower() in ("hikuái", "hikuai")
     obj_tokens = post_verb[1:] if hikuai else post_verb
     subject = _best_np(tokens[:verb_idx])
+    # 3rd-person prefixes are number-neutral (Ha'ekuéra oguata). analyze()
+    # lists a 3pl twin after each 3sg reading; take it only when the overt
+    # subject is 3rd plural. Any other subject keeps the singular reading.
+    if (subject is not None and subject.person == Person.Third and subject.number == Number.Plural
+            and cv.person == Person.Third and cv.number == Number.Singular and verb_len == 1):
+        plural = replace(verb_parse.conj_verb, number=Number.Plural)
+        if any(p.root == verb_parse.root and p.conj_verb == plural for p in analyze(tokens[verb_idx])):
+            cv = replace(cv, number=Number.Plural)
     subj_idx = 0 if (verb_idx > 0 and subject is not None) else None
     word_order = word_order_for(subj_idx, verb_idx, hikuai)
     direct_obj: Optional[NP] = None
@@ -405,9 +465,14 @@ def build_sentence(tokens: list[str]) -> Optional[Sentence]:
             io_np_tokens: Optional[list[str]] = None
             io_consumed: set[int] = set()
             if verb_transitivity == Transitivity.Ditransitive:
-                for i, t in enumerate(obj_tokens):
+                # Search from the end (the recipient usually follows the
+                # theme) and skip a token that is itself a noun: mbujape is
+                # "bread", not mbuja + -pe.
+                for i in reversed(range(len(obj_tokens))):
+                    t = obj_tokens[i]
                     nfc_t = _nfc(t)
-                    fused = next((rem for rem, pp in _strip_postposition(nfc_t) if pp == Postposition.Post_Pe), None)
+                    fused = None if lookup_noun(nfc_t) is not None else next(
+                        (rem for rem, pp in _strip_postposition(nfc_t) if pp == Postposition.Post_Pe), None)
                     if fused is not None:
                         io_np_tokens, io_consumed = [fused], {i}
                         break
@@ -741,6 +806,24 @@ class EvalResult:
     predicate_history: list[Optional[str]]  # failed predicate per iteration (None = passed)
     iteration_records: list[IterationRecord]
     context_mode: str = "none"     # "none" or "coq" — grammar context condition
+    use_lexicon: bool = False      # True if the lexicon hint was enabled
+    lexicon_found: list[str] = field(default_factory=list)    # content lemmas found in lexicon_flat.json
+    lexicon_missing: list[str] = field(default_factory=list)  # content lemmas not found
+    response_models: list[Optional[str]] = field(default_factory=list)  # API response "model" per LLM call, in call order
+    reasoning_tokens: list[Optional[int]] = field(default_factory=list)  # reasoning tokens per LLM call (0 = no thinking)
+    thinking: Optional[str] = None  # DeepSeek thinking setting sent on every call (None = API default)
+    finish_reasons: list[Optional[str]] = field(default_factory=list)  # API finish_reason per LLM call ("length" = truncated)
+    call_errors: list[Optional[str]] = field(default_factory=list)  # per LLM call: None, "empty" or "truncated"
+    prompt_tokens: list[Optional[int]] = field(default_factory=list)  # usage.prompt_tokens per LLM call
+    completion_tokens: list[Optional[int]] = field(default_factory=list)  # usage.completion_tokens per LLM call (includes reasoning)
+    # With empty_retries > 0 the token lists above sum every attempt of a call;
+    # response_models / finish_reasons / call_errors describe its last attempt.
+    call_retries: list[int] = field(default_factory=list)  # retries per LLM call after an empty/truncated output
+    retry_errors: list[list[str]] = field(default_factory=list)  # per LLM call: error of each failed attempt
+    empty_retries: int = 0  # max retries per call for an empty/truncated output (0 = old behavior)
+    max_tokens: Optional[int] = None  # max_tokens sent per call
+    thinking_budget: Optional[int] = None  # thinking.budget_tokens sent (None = not sent)
+    stop_reason: Optional[str] = None  # "empty_after_retries" if a call stayed empty/truncated after all retries
     timestamp: str = field(default_factory=lambda: datetime.utcnow().isoformat())
 
     def to_dict(self) -> dict:
@@ -762,9 +845,20 @@ def run_eval_sentence(
     max_iterations: int = MAX_ITERATIONS,
     context_mode: str = "none",
     coq_context: str = "",
+    lexicon_lookup: Optional[LexiconLookup] = None,
+    empty_retries: int = 0,
 ) -> EvalResult:
     """
     Runs the full pipeline for a single Spanish sentence with a single model.
+
+    empty_retries > 0: an empty or truncated (finish_reason=length) output is
+    a failed call. It is retried with the same prompt, up to empty_retries
+    times, and never reaches the verifier or the parse-error prompt. If it is
+    still empty/truncated after the retries, the loop stops: the string is
+    recorded (initial_output or final_output) with an unverified
+    EMPTY_OUTPUT iteration record and stop_reason="empty_after_retries".
+    Only non-empty outputs that fail to parse take the parse-error path.
+    empty_retries = 0 keeps the old behavior.
     Lexicons must already be loaded via load_all_lexicons() before calling this.
 
     If context_mode == "coq", coq_context (loaded once via
@@ -772,12 +866,70 @@ def run_eval_sentence(
     only — correction prompts are left unchanged, since each llm_fn call is
     stateless and the grammar block's effect on priming vs. feedback is what
     the context-mode ablation is meant to isolate.
+
+    If lexicon_lookup is given (--use-lexicon), its lexicon hint
+    block is appended to the initial translation prompt only, same as above.
     """
-    prompt_prefix = (
-        CONTEXT_PROMPT_PREFIX_TEMPLATE.format(coq_context=coq_context)
-        if context_mode == "coq" else ""
+    response_models: list[Optional[str]] = []
+    reasoning_tokens: list[Optional[int]] = []
+    finish_reasons: list[Optional[str]] = []
+    call_errors: list[Optional[str]] = []
+    prompt_tokens: list[Optional[int]] = []
+    completion_tokens: list[Optional[int]] = []
+    call_retries: list[int] = []
+    retry_errors: list[list[str]] = []
+    _llm_fn = llm_fn
+
+    def _one_attempt(prompt: str) -> tuple[str, Optional[str]]:
+        _LAST_RESPONSE.model = None
+        _LAST_RESPONSE.reasoning_tokens = None
+        _LAST_RESPONSE.finish_reason = None
+        _LAST_RESPONSE.prompt_tokens = None
+        _LAST_RESPONSE.completion_tokens = None
+        out = _llm_fn(prompt)
+        if _LAST_RESPONSE.finish_reason == "length":
+            err = "truncated"
+        elif not out.strip():
+            err = "empty"
+        else:
+            err = None
+        return out, err
+
+    def _add(total: Optional[int], x: Optional[int]) -> Optional[int]:
+        return x if total is None else total + (x or 0)
+
+    def llm_fn(prompt: str) -> str:
+        # An empty or truncated output is kept (the sentence is never dropped)
+        # and flagged so it can be counted and reported; with empty_retries > 0
+        # the same prompt is re-sent first.
+        errs: list[str] = []
+        reas = ptok = ctok = None
+        for _ in range(empty_retries + 1):
+            out, err = _one_attempt(prompt)
+            reas = _add(reas, _LAST_RESPONSE.reasoning_tokens)
+            ptok = _add(ptok, _LAST_RESPONSE.prompt_tokens)
+            ctok = _add(ctok, _LAST_RESPONSE.completion_tokens)
+            if err is None:
+                break
+            errs.append(err)
+        response_models.append(_LAST_RESPONSE.model)
+        reasoning_tokens.append(reas)
+        finish_reasons.append(_LAST_RESPONSE.finish_reason)
+        prompt_tokens.append(ptok)
+        completion_tokens.append(ctok)
+        call_errors.append(err)
+        call_retries.append(len(errs) if err is None else len(errs) - 1)
+        retry_errors.append(errs)
+        return out
+
+    def _failed_call() -> bool:
+        return empty_retries > 0 and call_errors[-1] is not None
+
+    stop_reason: Optional[str] = None
+
+    translation_prompt = build_translation_prompt(
+        spanish_sentence, context_mode, coq_context, lexicon_lookup,
     )
-    translation_prompt = prompt_prefix + TRANSLATION_PROMPT_TEMPLATE.format(spanish=spanish_sentence)
     current_output = _sanitize_llm_output(llm_fn(translation_prompt))
     initial_output = current_output
 
@@ -785,7 +937,25 @@ def run_eval_sentence(
     predicate_history: list[Optional[str]] = []
     accepted = False
 
+    # Up to max_iterations verifier checks. If the last check fails, one more
+    # correction call is made and its output becomes final_output unchecked.
     for iteration in range(max_iterations):
+        if _failed_call():
+            # Still empty/truncated after the retries: not verified, no
+            # parse-error prompt; the loop stops here.
+            stop_reason = "empty_after_retries"
+            iteration_records.append(IterationRecord(
+                iteration=iteration,
+                guarani_output=current_output,
+                parse_error=False,
+                wf=None,
+                failed_predicate="EMPTY_OUTPUT",
+                feedback="LLM output empty or truncated after retries; not verified.",
+                coq_term=None,
+            ))
+            predicate_history.append("EMPTY_OUTPUT")
+            break
+
         logger.info("[%s][%d] Checking: %s", model_name, iteration, current_output)
 
         tokens = tokenize(current_output)
@@ -797,7 +967,9 @@ def run_eval_sentence(
         candidates += build_complex_candidates(tokens)
         candidates += build_enclitic_complex_candidates(tokens)
         candidates += build_coordinated_candidates(tokens)
-        candidates += build_nonverbal_candidates(tokens)
+        # An empty output (no tokens) crashed build_nonverbal_candidates; with no
+        # candidates it is recorded as PARSE_ERROR below instead.
+        candidates += build_nonverbal_candidates(tokens) if tokens else []
 
         if not candidates:
             record = IterationRecord(
@@ -812,10 +984,8 @@ def run_eval_sentence(
             iteration_records.append(record)
             predicate_history.append("PARSE_ERROR")
 
-            correction_prompt = (
-                f"The Guaraní sentence '{current_output}' could not be parsed. "
-                "Please rewrite it as a simple subject-verb-object sentence. "
-                "Output only the corrected Guaraní sentence, nothing else."
+            correction_prompt = PARSE_ERROR_PROMPT_TEMPLATE.format(
+                spanish=spanish_sentence, sentence=current_output,
             )
             current_output = _sanitize_llm_output(llm_fn(correction_prompt))
             continue
@@ -840,10 +1010,26 @@ def run_eval_sentence(
 
         logger.info("[%s][%d] Failed predicate: %s", model_name, iteration, vr.failed_predicate)
         correction_prompt = CORRECTION_PROMPT_TEMPLATE.format(
+            spanish=spanish_sentence,
             sentence=current_output,
             feedback=vr.feedback or "Unknown grammatical error.",
         )
         current_output = _sanitize_llm_output(llm_fn(correction_prompt))
+
+    if not accepted and stop_reason is None and _failed_call():
+        # The 4th (correction) call after the last iteration stayed empty or
+        # truncated: record it unverified rather than leaving it for post hoc.
+        stop_reason = "empty_after_retries"
+        iteration_records.append(IterationRecord(
+            iteration=len(iteration_records),
+            guarani_output=current_output,
+            parse_error=False,
+            wf=None,
+            failed_predicate="EMPTY_OUTPUT",
+            feedback="LLM output empty or truncated after retries; not verified.",
+            coq_term=None,
+        ))
+        predicate_history.append("EMPTY_OUTPUT")
 
     return EvalResult(
         source_sentence=spanish_sentence,
@@ -852,11 +1038,41 @@ def run_eval_sentence(
         final_output=current_output,
         accepted=accepted,
         converged=accepted,
-        iterations_used=len(iteration_records),
+        # verifier checks only (an unverified EMPTY_OUTPUT record is not one)
+        iterations_used=sum(r.failed_predicate != "EMPTY_OUTPUT" for r in iteration_records),
         predicate_history=predicate_history,
         iteration_records=iteration_records,
         context_mode=context_mode,
+        use_lexicon=lexicon_lookup is not None,
+        lexicon_found=lexicon_lookup.found if lexicon_lookup else [],
+        lexicon_missing=lexicon_lookup.missing if lexicon_lookup else [],
+        response_models=response_models,
+        reasoning_tokens=reasoning_tokens,
+        thinking=getattr(_llm_fn, "thinking", None),
+        finish_reasons=finish_reasons,
+        call_errors=call_errors,
+        prompt_tokens=prompt_tokens,
+        completion_tokens=completion_tokens,
+        call_retries=call_retries,
+        retry_errors=retry_errors,
+        empty_retries=empty_retries,
+        max_tokens=getattr(_llm_fn, "max_tokens", None),
+        thinking_budget=getattr(_llm_fn, "thinking_budget", None),
+        stop_reason=stop_reason,
     )
+
+
+def lookup_sentences(spanish_sentences: list[str]) -> dict[str, LexiconLookup]:
+    """Runs the lexicon lookup for every sentence up front (spaCy is not
+    called from worker threads) and logs per-sentence coverage."""
+    lookups: dict[str, LexiconLookup] = {}
+    for sentence in spanish_sentences:
+        if sentence in lookups:
+            continue
+        lk = lookup_sentence(sentence)
+        lookups[sentence] = lk
+        logger.info("Lexicon '%s': found=%s missing=%s", sentence, lk.found, lk.missing)
+    return lookups
 
 
 # ===========================================================================
@@ -873,6 +1089,8 @@ def run_batch_eval(
     max_workers: int = 4,
     rate_limit_delay: float = 0.5,
     context_mode: str = "none",
+    use_lexicon: bool = False,
+    empty_retries: int = 0,
 ) -> list[EvalResult]:
     """
     Runs evaluation for every (sentence, model) pair in parallel.
@@ -880,7 +1098,7 @@ def run_batch_eval(
     Args:
         spanish_sentences: list of Spanish source sentences.
         llm_fns: dict mapping model_name -> llm_fn callable.
-            Build these with make_deepseek_fn(), make_gemini_fn(), etc.
+            Build these with make_deepseek_fn().
         lexicon_csv: path to merged.csv lexicon (loaded once).
         coq_lib_dir: path to Coq library directory. Also used as the source
             directory for the "coq" grammar context, when context_mode="coq".
@@ -890,6 +1108,8 @@ def run_batch_eval(
         rate_limit_delay: seconds to sleep between API calls per worker.
         context_mode: "none" (baseline) or "coq" (inject Coq grammar
             definitions into the translation prompt; loaded once here).
+        use_lexicon: if True, append a lexicon hint block from
+            data/lexicon_flat.json to the translation prompt.
 
     Returns:
         List of EvalResult, one per (sentence, model) pair.
@@ -900,6 +1120,7 @@ def run_batch_eval(
         load_coq_context_once(coq_lib_dir or _DEFAULT_COQ_DIR)
         if context_mode == "coq" else ""
     )
+    lexicon_lookups = lookup_sentences(spanish_sentences) if use_lexicon else {}
 
     tasks: list[tuple[str, str, Callable[[str], str]]] = [
         (sentence, model_name, llm_fn)
@@ -921,6 +1142,8 @@ def run_batch_eval(
             max_iterations=max_iterations,
             context_mode=context_mode,
             coq_context=coq_context,
+            lexicon_lookup=lexicon_lookups.get(sentence),
+            empty_retries=empty_retries,
         )
 
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
@@ -950,103 +1173,3 @@ def _append_jsonl(result: EvalResult, path: str | Path) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
     with p.open("a", encoding="utf-8") as f:
         f.write(json.dumps(result.to_dict(), ensure_ascii=False) + "\n")
-
-
-# ===========================================================================
-# Legacy single-sentence entry point (backwards compatible)
-# ===========================================================================
-
-@dataclass
-class LoopResult:
-    original_sentence: str
-    final_sentence: str
-    accepted: bool
-    iterations: int
-    history: list[dict] = field(default_factory=list)
-    timestamp: str = field(default_factory=lambda: datetime.utcnow().isoformat())
-
-    def to_json(self) -> str:
-        return json.dumps(asdict(self), ensure_ascii=False, indent=2)
-
-
-def run_loop(
-    llm_fn: Callable[[str], str],
-    initial_prompt: str,
-    lexicon_csv: str | Path = _DEFAULT_LEXICON,
-    coq_lib_dir: Optional[str | Path] = None,
-    max_iterations: int = MAX_ITERATIONS,
-    log_path: Optional[str | Path] = None,
-) -> LoopResult:
-    """Original single-sentence loop, kept for backwards compatibility.
-    Prefer run_batch_eval() for new code."""
-    load_all_lexicons(lexicon_csv)
-    verifier = Verifier(coq_lib_dir=coq_lib_dir)
-
-    current_sentence = _sanitize_llm_output(llm_fn(initial_prompt))
-    original_sentence = current_sentence
-    history: list[dict] = []
-
-    for iteration in range(max_iterations):
-        logger.info("[%d] Checking: %s", iteration, current_sentence)
-        tokens = tokenize(current_sentence)
-        simple = build_sentence(tokens)
-        fronted = build_fronted_object_sentence(tokens)
-        candidates = ([simple] if simple is not None else [])
-        if fronted is not None:
-            candidates.append(fronted)
-        candidates += build_complex_candidates(tokens)
-        candidates += build_enclitic_complex_candidates(tokens)
-        candidates += build_coordinated_candidates(tokens)
-        candidates += build_nonverbal_candidates(tokens)
-
-        if not candidates:
-            history.append({
-                "iteration": iteration, "sentence": current_sentence,
-                "parse_error": True, "wf": None,
-                "feedback": "Could not identify a verb in the sentence.",
-            })
-            correction_prompt = (
-                f"The Guaraní sentence '{current_sentence}' could not be parsed. "
-                "Please rewrite it as a simple subject-verb-object sentence. "
-                "Output only the corrected Guaraní sentence, nothing else."
-            )
-            current_sentence = _sanitize_llm_output(llm_fn(correction_prompt))
-            continue
-
-        vr: VerifierResult = verifier.verify_candidates(candidates)
-        history.append({
-            "iteration": iteration, "sentence": current_sentence,
-            "parse_error": False, "wf": vr.wf,
-            "failed_predicate": vr.failed_predicate,
-            "feedback": vr.feedback, "coq_term": vr.coq_term,
-        })
-
-        if vr.wf:
-            result = LoopResult(
-                original_sentence=original_sentence, final_sentence=current_sentence,
-                accepted=True, iterations=iteration + 1, history=history,
-            )
-            _maybe_log(result, log_path)
-            return result
-
-        correction_prompt = CORRECTION_PROMPT_TEMPLATE.format(
-            sentence=current_sentence,
-            feedback=vr.feedback or "Unknown grammatical error.",
-        )
-        current_sentence = _sanitize_llm_output(llm_fn(correction_prompt))
-
-    result = LoopResult(
-        original_sentence=original_sentence, final_sentence=current_sentence,
-        accepted=False, iterations=max_iterations, history=history,
-    )
-    _maybe_log(result, log_path)
-    return result
-
-
-def _maybe_log(result: LoopResult, log_path: Optional[str | Path]) -> None:
-    if log_path is None:
-        return
-    path = Path(log_path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("a", encoding="utf-8") as f:
-        f.write(result.to_json() + "\n")

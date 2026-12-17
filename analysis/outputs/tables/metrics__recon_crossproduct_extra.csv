@@ -1,0 +1,41 @@
+﻿item_id,sentence_id,condition,thinking_mode,guarani,rating
+v3-109,3,full,off,Ha'ekuéra oñembosarái.,1.0
+v3-111,4,llm_spec,off,Che aiko ko'ápe.,1.0
+v3-048,8,llm_only,off,Che ha'u mbujape.,1.0
+v3-048,8,llm_spec,on,Che ha'u mbujape.,1.0
+v3-048,8,llm_verifier,off,Che ha'u mbujape.,1.0
+v3-151,12,llm_spec,off,Ha'e oguereko peteĩ jagua.,1.0
+v3-151,12,full,off,Ha'e oguereko peteĩ jagua.,1.0
+v3-076,15,llm_spec,on,Ohechauka peteĩ aranduka mitãkuñáme.,1.0
+v3-196,17,llm_only,off,Che aheka mitãme.,1.0
+v3-196,17,llm_spec,on,Che aheka mitãme.,1.0
+v3-196,17,llm_verifier,off,Che aheka mitãme.,1.0
+v3-196,17,full,on,Che aheka mitãme.,1.0
+v3-096,18,llm_spec,off,Ha'e oheka aranduka.,1.0
+v3-158,27,llm_spec,on,¿Reguerekópa peteĩ jagua?,1.0
+v3-158,27,full,off,¿Reguerekópa peteĩ jagua?,1.0
+v3-066,32,llm_only,off,Ani re'u mbujape.,1.0
+v3-066,32,llm_spec,off,Ani re'u mbujape.,1.0
+v3-066,32,llm_verifier,off,Ani re'u mbujape.,1.0
+v3-066,32,full,on,Ani re'u mbujape.,1.0
+v3-049,33,llm_only,off,Ha'e oipe'a pe okẽ.,1.0
+v3-049,33,llm_spec,off,Ha'e oipe'a pe okẽ.,1.0
+v3-049,33,llm_verifier,off,Ha'e oipe'a pe okẽ.,1.0
+v3-015,37,llm_spec,off,Ha'e ojogua mbohapy aranduka.,1.0
+v3-145,37,llm_only,off,Ha'e ojogua mbohapy kuatiañe'ẽ.,1.0
+v3-145,37,llm_spec,on,Ha'e ojogua mbohapy kuatiañe'ẽ.,1.0
+v3-145,37,llm_verifier,off,Ha'e ojogua mbohapy kuatiañe'ẽ.,1.0
+v3-003,39,llm_spec,off,Ha'e omoñe'ẽ aranduka kuéra.,1.0
+v3-003,39,full,on,Ha'e omoñe'ẽ aranduka kuéra.,1.0
+v3-047,41,llm_spec,off,Che ha'úta mbujape.,1.0
+v3-047,41,full,on,Che ha'úta mbujape.,1.0
+v3-205,44,llm_spec,off,Ha'e che angirũ.,1.0
+v3-205,44,full,off,Ha'e che angirũ.,1.0
+v3-149,45,llm_spec,off,Ha'e che angirũ.,1.0
+v3-149,45,full,off,Ha'e che angirũ.,1.0
+v3-040,46,llm_spec,on,Ko aranduka che mba'e.,1.0
+v3-019,47,llm_only,off,Che ake ha nde reguata.,1.0
+v3-019,47,llm_verifier,off,Che ake ha nde reguata.,1.0
+v3-007,49,llm_only,off,"Che aguahẽvo, ha'e oke.",1.0
+v3-007,49,llm_verifier,off,"Che aguahẽvo, ha'e oke.",1.0
+v3-007,49,full,on,"Che aguahẽvo, ha'e oke.",1.0

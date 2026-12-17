@@ -1,0 +1,6 @@
+﻿comparison,condition,pair_unit,pairs,acc_first_pct,first_ci95,acc_second_pct,second_ci95,diff_pp,diff_ci95_low_pp,diff_ci95_high_pp,only_first_correct,only_second_correct,mcnemar_exact_p,sentences_first_better,sentences_second_better,sentence_sign_test_p,low_n
+thinking on - off,all conditions,sentence x condition,200,84.5,78.8-88.9,55.5,48.6-62.2,29.0,20.7,36.7,71,13,0.0,29,5,0.0,False
+thinking on - off,llm_only,sentence x condition,50,80.0,67.0-88.8,58.0,44.2-70.6,22.0,5.6,36.9,15,4,0.0192,15,4,0.0192,False
+thinking on - off,llm_spec,sentence x condition,50,84.0,71.5-91.7,38.0,25.9-51.8,46.0,27.4,60.3,26,3,0.0,26,3,0.0,False
+thinking on - off,llm_verifier,sentence x condition,50,78.0,64.8-87.2,58.0,44.2-70.6,20.0,4.0,34.7,14,4,0.0309,14,4,0.0309,False
+thinking on - off,full,sentence x condition,50,96.0,86.5-98.9,68.0,54.2-79.2,28.0,12.3,42.5,16,2,0.0013,16,2,0.0013,False

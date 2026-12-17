@@ -1,10 +1,5 @@
 From Stdlib Require Import String.
 
-(* ============================================================ *)
-(*  Numbers.v                                                   *)
-(*  Guaraní numeral grammar types and theorems.                 *)
-(* ============================================================ *)
-
 Inductive Digit : Type :=
   | Peteĩ | Mokõi | Mbohapy | Irundy | Po
   | Poteĩ | Pokõi | Poapy   | Porundy.
@@ -53,13 +48,7 @@ Inductive GuaraniNum : Type :=
   | GN_MultSua     (m : Sub1000Su)
   | GN_MultSuaTail (m : Sub1000Su) (s : Sub1000Su).
 
-(* ============================================================ *)
-(*  is_one: true if the numeral denotes peteĩ (1).             *)
-(*  Used by NounPhrases.v to decide singular vs plural for      *)
-(*  NP_Num.  Peteĩ is the only digit with no Mult constructor,  *)
-(*  so the only path to "1" is the bare digit wrapped through   *)
-(*  all four Sub- layers.                                       *)
-(* ============================================================ *)
+
 
 Definition is_one (n : GuaraniNum) : bool :=
   match n with
@@ -67,9 +56,7 @@ Definition is_one (n : GuaraniNum) : bool :=
   | _ => false
   end.
 
-(* ============================================================ *)
 (*  Theorems                                                    *)
-(* ============================================================ *)
 
 Theorem peteĩ_not_mult : forall m : Mult,
     mult_to_digit m <> Peteĩ.

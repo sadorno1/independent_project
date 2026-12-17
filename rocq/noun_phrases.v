@@ -290,11 +290,11 @@ Definition render_nom_suffix (s : nominal_suffix) (o : orality) : string :=
 (* §3.7: which two-suffix combinations are valid *)
 Definition suffix_pair_ok (s1 s2 : nominal_suffix) : bool :=
   match s1, s2 with
-  | NS_FutureRa, NS_PastKue  => true     (* -rã + -kue = frustrative *)
-  | NS_NomPY,    NS_FutureRa => true     (* -pyrã = future passive *)
-  | NS_NomPY,    NS_PastKue  => true     (* -pyre = past passive *)
-  | NS_NomHA,    NS_PastKue  => true     (* -hare = past agentive *)
-  | NS_NomHA,    NS_FutureRa => true     (* -harã = future agentive *)
+  | NS_FutureRa, NS_PastKue  => true (* -rã + -kue = frustrative *)
+  | NS_NomPY,    NS_FutureRa => true (* -pyrã = future passive *)
+  | NS_NomPY,    NS_PastKue  => true (* -pyre = past passive *)
+  | NS_NomHA,    NS_PastKue  => true (* -hare = past agentive *)
+  | NS_NomHA,    NS_FutureRa => true  (* -harã = future agentive *)
   | _, _ => false
   end.
 

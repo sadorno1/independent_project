@@ -1,0 +1,132 @@
+﻿ID,Spanish,Guaraní output,Correct (y/n),rating,conditions,source,thinking,lenient,strict,group
+1,¡Cuidado con ese escalón porque está flojo y puedes caer!,"Eñatende upe escalón rehe, osarái haguére ha ikatu re'á!",N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,everyday
+2,¡Cuidado con ese escalón porque está flojo y puedes caer!,Nde reñangareko pe pyrupiha rehe.,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+3,¡Cuidado con ese escalón porque está flojo y puedes caer!,"¡Cháke pe pyrupiha, ikangy haguére ikatu re'a!",Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+4,"Qué buena canción están pasando en la radio, sube un poco el volumen.",¡Mba'éichagua purahéi porã oñembohasáva radio-pe! Emongakuaave michĩmi pe volumen.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+5,"Qué buena canción están pasando en la radio, sube un poco el volumen.",¡Mba'éichapa iporã purahéi oñe'ẽva puhoépe! Embotuichave sa'i ituichakue.,N,N,spec_dict;full,round2_thinking/systems.csv,enabled,0,0,everyday
+6,El idioma español es rico y hermoso.,Karaiñe'ẽ ha'e mba'eheta ha iporãva.,N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,grammar
+7,El idioma español es rico y hermoso.,Karaiñe'ẽ oguereko heta mba'e porã.,Y,Y,full,round2_thinking/systems.csv,enabled,1,1,grammar
+8,Se me antojó un helado de chocolate con este calor.,Che aipota chikoláte.,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+9,Se me antojó un helado de chocolate con este calor.,Che antoja peteĩ ro'yrypy'a chikoláte ko taku rehe.,N,N,spec_dict,round2_thinking/systems.csv,enabled,0,0,everyday
+10,Se me antojó un helado de chocolate con este calor.,Che py'a'imi peteĩ helado chokoláte rehegua ko ára haku reheve.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+11,¿Me haces el favor de firmar aquí abajo donde está la marca?,¿Chepytyvõtapa remoĩ nde téra kuatiápe ko'ápe guýpe oĩháme pe techaukaha?,Y-,Y-,spec_dict,round2_thinking/systems.csv,enabled,1,0,everyday
+12,¿Me haces el favor de firmar aquí abajo donde está la marca?,¿Chefavóre piko refirma ko'ápe guýpe oĩháme pe marca?,N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,everyday
+13,¿Me haces el favor de firmar aquí abajo donde está la marca?,Nde remoĩ nde réra.,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+14,Ellos comprarán un auto nuevo muy pronto.,Ha'ekuéra ojoguáta peteĩ mba'yruguata pyahu pya'eite.,Y-,Y-,spec_dict;full,round2_thinking/systems.csv,enabled,1,0,grammar
+15,Ellos comprarán un auto nuevo muy pronto.,Ha'ekuéra ojoguatáta peteĩ auto pyahu pya'eite.,N,N,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,0,0,grammar
+16,Qué pesado está el tráfico por la avenida principal a esta hora.,Ijetu'uete niko tráfiko avenida guasu rupi ko arávo.,N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,everyday
+17,Qué pesado está el tráfico por la avenida principal a esta hora.,Tape guasu tenondegua oguereko tráfiko pohýi.,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,everyday
+18,Qué pesado está el tráfico por la avenida principal a esta hora.,¡Ipohýi hína tráfiko tape guasu tenondegua rupi ko aravópe!,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+19,Voy a las carreras porque se me hizo muy tarde para trabajar.,Aha ñeñaníme porque che ka'aruete mba'apo haguã.,Y-,Y-,spec_dict,round2_thinking/systems.csv,enabled,1,0,everyday
+20,Voy a las carreras porque se me hizo muy tarde para trabajar.,Aha añanívo porque che ka'aruete mba'apo haguã.,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+21,Voy a las carreras porque se me hizo muy tarde para trabajar.,"Aha karrérape, cheve ojehu haguére tardeeterei amba'apohag̃ua.",N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,everyday
+22,"Estoy de muy mal humor hoy, mejor no me hables mucho.","Che py'a vaieterei ko ára, porãve ani reñe'ẽ heta chéve.",Y-,Y-,spec_dict,round2_thinking/systems.csv,enabled,1,0,everyday
+23,"Estoy de muy mal humor hoy, mejor no me hables mucho.","Che py'a vaieterei ko árape, upévare ani reñe'ẽ heta chéve.",Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+24,"Estoy de muy mal humor hoy, mejor no me hables mucho.","Che py'a vaieterei ko ára, porãve ani nereñe'ẽi heta chéve.",N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+25,Se trabó la puerta del baño y estuve encerrado un buen rato.,Omboty koty'i rokẽ ha aime va'ekue mbotyhápe peteĩ sapy'a puku.,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+26,Se trabó la puerta del baño y estuve encerrado un buen rato.,Baño okẽ ojoko ha aime encerrado are.,N,N,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,0,0,everyday
+27,Se trabó la puerta del baño y estuve encerrado un buen rato.,Oñemboty koty'i rokẽ ha aime va'ekue mbotyhápe peteĩ sapy'a puku.,Y-,Y-,spec_dict,round2_thinking/systems.csv,enabled,1,0,everyday
+28,El perro corre velozmente por el jardín verde.,Jagua oñani pya'e jardín hovy rupi.,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,grammar
+29,¿Me guardas un lugar en la fila mientras voy por un café?,¿Reñongatúpa chéve peteĩ tenda tysýipe ahávo peteĩ kafé rehe?,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+30,¿Me guardas un lugar en la fila mientras voy por un café?,¿Reñongatúpa chéve peteĩ tenda fila-pe aha jave peteĩ café rehe?,Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,everyday
+31,¿Me guardas un lugar en la fila mientras voy por un café?,¿Reñongatúpa chéve oteĩ tenda tysýipe ahávo peteĩ kafé rehe?,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+32,¿Me pasas el cargador del teléfono por favor?,"¿Rehasa piko chéve pumbyry cargador, ikatúramo?",N,N,spec_dict,round2_thinking/systems.csv,enabled,0,0,everyday
+33,¿Me pasas el cargador del teléfono por favor?,"¿Chereme'ẽ piko pe pumbyry cargador, ikatúramo?",N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+34,¿Me pasas el cargador del teléfono por favor?,"¿Eme'ẽmi chéve pe teléfono kargadór, aguyje?",Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+35,El estudiante lee un libro interesante en la biblioteca.,Temimbo'e omoñe'ẽ peteĩ aranduka ombojesarekóva kuatiañe'ẽndýpe.,Y,Y,spec_dict;full,round2_thinking/systems.csv,enabled,1,1,grammar
+36,El estudiante lee un libro interesante en la biblioteca.,Temimbo'e omoñe'ẽ peteĩ aranduka ipy'añuãva arandukarendápe.,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,grammar
+37,Yo salgo con mis compañeros los viernes por la noche.,Che asẽ che irũnguéra ndie arapoteĩ pyhare jave.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+38,Yo salgo con mis compañeros los viernes por la noche.,Che rosẽ che irũnguéra ndie arapoteĩ pyhare jave.,N,N,full,round2_thinking/systems.csv,enabled,0,0,grammar
+39,Yo salgo con mis compañeros los viernes por la noche.,Che asẽ che irũnguéra ndive opa arapoteĩ pyhare.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+40,El tiempo pasó volando mientras conversábamos en el banco.,Ára ohasa veve roñemongeta jave banco ári.,Y-,Y-,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,0,everyday
+41,El tiempo pasó volando mientras conversábamos en el banco.,Ára ohasa veve ñañomongetávo apyka ári.,Y,Y,spec_dict;full,round2_thinking/systems.csv,enabled,1,1,everyday
+42,¿Tienes un bolígrafo azul que me prestes?,¿Reguerekópa peteĩ bolígrafo hovy che repyme'ẽva?,N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,grammar
+43,¿Tienes un bolígrafo azul que me prestes?,¿Reguerekópa peteĩ haiha hovy reporukátava chéve?,Y,Y,spec_dict;full,round2_thinking/systems.csv,enabled,1,1,grammar
+44,Las ventanas grandes están cerradas por el frío.,Ovetã guasu kuéra oñemboty ro'y rupi.,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,grammar
+45,Las ventanas grandes están cerradas por el frío.,Umi ovetã guasu oñemboty ro'y rupi.,Y,Y,spec_dict;full,round2_thinking/systems.csv,enabled,1,1,grammar
+46,¿Puedes cambiar de estación? Esta música es muy aburrida.,¿Ikatu piko remyengovia pytaha? Ko mba'epu porã tuicha kaigue.,N,N,spec_dict,round2_thinking/systems.csv,enabled,0,0,everyday
+47,¿Puedes cambiar de estación? Esta música es muy aburrida.,¿Ikatu piko remoambue emisora? Ko purahéi kane'õiterei.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+48,¿Puedes cambiar de estación? Esta música es muy aburrida.,Nde remyengovia pytãha.,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+49,Madrid es la capital de España.,Madrid he'i España tavusu.,Y-,Y-,llm_verifier;full,round2_thinking/systems.csv,enabled,1,0,grammar
+50,Ellos compran café caliente en la cafetería del campus.,Ha'ekuéra ojogua kafé haku campus kafeteríape.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+51,Ellos compran café caliente en la cafetería del campus.,Ha'ekuéra ojogua kafé haku campus kafeteria-pe.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+52,Ellos compran café caliente en la cafetería del campus.,Ha'ekuéra ojogua hikuái kafé haku campus kafeteria-pe.,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,grammar
+53,"Me da flojera salir hoy, prefiero quedarme en casa viendo televisión.","Ko ára ikaigue asẽ haguã, aiporavo apyta che rógape ahechávo televisión.",Y,Y,full,round2_thinking/systems.csv,enabled,1,1,everyday
+54,"Me da flojera salir hoy, prefiero quedarme en casa viendo televisión.","Che kaigue osẽ haguã ko árape, cheve iporãve che jepyta che rógape ama'ẽvo televisión.",N,N,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,0,0,everyday
+55,"Me da flojera salir hoy, prefiero quedarme en casa viendo televisión.","Che kaigue ko ára asẽ haguã, aiporavo apyta che rógape ahechávo televisión.",Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+56,¿Qué haces tú durante el fin de semana?,Mba'épa ojapo arapokõindy pahápe?,N,N,llm_verifier;full,round2_thinking/systems.csv,enabled,0,0,grammar
+57,¿Qué haces tú durante el fin de semana?,Mba'épa rejapo arapokõindy pahápe?,Y,Y,llm_only;spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+58,Estaba muy distraído hoy y perdí mi boleto del estacionamiento.,Ko árape che akãnga'ieterei va'ekue ha amokañy che boleto estacionamiento pegua.,Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,everyday
+59,Estaba muy distraído hoy y perdí mi boleto del estacionamiento.,Ko ára ndojesarekói va'ekue heta ha amokañy che boleto estacionamiento pegua.,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,everyday
+60,Estaba muy distraído hoy y perdí mi boleto del estacionamiento.,Ko ára ndajesarekói va'ekue heta ha amokañy che boleto estacionamiento pegua.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+61,¡Qué hermoso se ve el atardecer desde la azotea de este edificio!,¡Iporãeterei ojehecha kuarahy reike ko óga ári guive!,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,everyday
+62,¡Qué hermoso se ve el atardecer desde la azotea de este edificio!,¡Iporãiterei ojehecha ka'aru pytũ ko óga tuicha 'ári guive!,Y-,Y-,spec_dict;full,round2_thinking/systems.csv,enabled,1,0,everyday
+63,Se me antojó mucho un pan dulce con chocolate caliente ahora.,Aipotaeterei peteĩ mbujape he'ẽ chocolate haku ndive ko'ãga.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+64,Se me antojó mucho un pan dulce con chocolate caliente ahora.,Ko'ág̃a aipotaitei peteĩ mbujape he'ẽ chokoláte aku ndive.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+65,Se me antojó mucho un pan dulce con chocolate caliente ahora.,Aipotaeterei peteĩ mbujape he'ẽva chocolate hakúva reheve ko'ãga.,Y,Y,full,round2_thinking/systems.csv,enabled,1,1,everyday
+66,Qué bien se siente cuando por fin descansas después de una semana pesada.,Iporãiterei oñeñandu repytu'u paha vove peteĩ semana pohýi rire.,Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,everyday
+67,Qué bien se siente cuando por fin descansas después de una semana pesada.,"Mba'éichapa reñandu porã, ipahápe repytu'u jave peteĩ arapokõindy pohýi rire.",Y-,Y-,spec_dict,round2_thinking/systems.csv,enabled,1,0,everyday
+68,Qué bien se siente cuando por fin descansas después de una semana pesada.,"Mba'éichapa reñandu porã, ipahápe opytu'u jave peteĩ arapokõindy pohýi rire.",Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,everyday
+69,¿Conocéis vosotros esta ciudad histórica?,¿Peikuaápa oẽha ko tavaguasu ymaguarépe?,N,N,full,round2_thinking/systems.csv,enabled,0,0,grammar
+70,¿Conocéis vosotros esta ciudad histórica?,Peikuaápa peẽ ko táva guasu tembiasakue rehegua?,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+71,¿Conocéis vosotros esta ciudad histórica?,¿Peikuaápa peẽ ko tavaguasu ymaguare?,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+72,Ellos hablaron con el director de la escuela.,Ha'ekuéra oñe'ẽ va'ekue mbo'ehao ruvicha ndive.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+73,Ellos hablaron con el director de la escuela.,Ha'ekuéra oñe'ẽ kuri mbo'ehao mburuvicha ndive.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+74,Ellos hablaron con el director de la escuela.,Ha'ekuéra oñe'ẽ hikuái kuri mbo'ehao mburuvicha ndive.,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,grammar
+75,Yo vivía en una casa pequeña cuando era niño.,Che aikómi peteĩ óga michĩme che mitãrõguare.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+76,Yo vivía en una casa pequeña cuando era niño.,Che aikó óga michĩme.,N,N,full,round2_thinking/systems.csv,enabled,0,0,grammar
+77,Yo vivía en una casa pequeña cuando era niño.,Che aikova'ekue peteĩ óga michĩme che mitãrõguare.,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,grammar
+78,El camino largo lleva hasta el pueblo vecino.,Tape puku ogueraha táva ykeregua peve.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+79,El camino largo lleva hasta el pueblo vecino.,Tape puku oguahẽ táva aguĩme.,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,grammar
+80,El camino largo lleva hasta el pueblo vecino.,Tape puku ohupyty táva.,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,grammar
+81,El sol brilla en el cielo completamente despejado.,Kuarahy omombimbi yvága.,Y,Y,full,round2_thinking/systems.csv,enabled,1,1,grammar
+82,El sol brilla en el cielo completamente despejado.,Kuarahy omimbipa yvága hesakãmbápe.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+83,El sol brilla en el cielo completamente despejado.,Kuarahy omimbi yvága hesakãmbaitepe.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+84,El panadero vende pan fresco cada mañana.,Pan apohára ovende pan pyahu ko'ẽ ko'ẽ.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+85,El panadero vende pan fresco cada mañana.,Mbujape opoha oñemu mbujape pyahu peteĩteĩ pyhareve.,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,grammar
+86,El panadero vende pan fresco cada mañana.,Mbujape apoha oñemu mbujape pyahu peteĩteĩ pyhareve.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+87,Tengo la curiosidad de saber qué pasó realmente en esa reunión.,Aguereko kuahaserei aikuaa hag̃ua mba'épa oikóva'ekue añetehápe upe ñembyatýpe.,Y-,Y-,spec_dict;full,round2_thinking/systems.csv,enabled,1,0,everyday
+88,Tengo la curiosidad de saber qué pasó realmente en esa reunión.,Che tembikuaase aikuaa hag̃ua mba'épa ojehu añetehápe upe ñomongetápe.,Y-,Y-,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,0,everyday
+89,Mi cumpleaños es en el mes de mayo.,Che aramboty ha'e jasypópe.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+90,Mi cumpleaños es en el mes de mayo.,Che aramboty aiko jasypópe.,N,N,full,round2_thinking/systems.csv,enabled,0,0,grammar
+91,Mi cumpleaños es en el mes de mayo.,Che áramboty ha'e mayo jasype.,Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,grammar
+92,La madre prepara una cena deliciosa para su familia.,Sy ombosako'i peteĩ karu pyhare he'ẽ ifamília haguã.,N,N,spec_dict;full,round2_thinking/systems.csv,enabled,0,0,grammar
+93,La madre prepara una cena deliciosa para su familia.,Sy ombosako'i peteĩ karu pyhare he'ẽva hogayguápe.,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,grammar
+94,"Qué buen chiste contaste, la verdad sí me hizo reír bastante.","¡Mba'e porã pukarã remombe'u! Añetehápe, che mbopukaeterei.",Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+95,"Qué buen chiste contaste, la verdad sí me hizo reír bastante.","¡Mba'e porã pukarã omombe'u! Añetehápe, che mbopukaeterei.",N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+96,"Qué buen chiste contaste, la verdad sí me hizo reír bastante.","Mba'e pukarã porã remombe'u vaekue, añetehápe katu che mbopuka kuri heta.",Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+97,¿A qué hora sales de tu casa por la mañana?,¿Mba'érape resẽ nde róga gui pyhareve?,Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,grammar
+98,¿A qué hora sales de tu casa por la mañana?,Mba'e aravo piko osẽ nde rogágui jeive?,N,N,full,round2_thinking/systems.csv,enabled,0,0,grammar
+99,¿A qué hora sales de tu casa por la mañana?,Mba'e aravo piko resẽ nde rogágui jeive?,N,N,spec_dict,round2_thinking/systems.csv,enabled,0,0,grammar
+100,Fíjate que ayer encontré a Carlos en el supermercado y me mandó saludos.,Ehecha niko kuehe ajuhu Carlos-pe supermercádope ha omondo maitei chéve.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,everyday
+101,Fíjate que ayer encontré a Carlos en el supermercado y me mandó saludos.,"Ehecha, kuehe ajuhu Carlos supermercado-pe ha ombou chéve saludos.",Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+102,Fíjate que ayer encontré a Carlos en el supermercado y me mandó saludos.,"Ehecha, kuehe ojuhu Carlos peteĩ supermercado ha ombou chéve saludos.",N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+103,Los amigos caminan juntos por el parque de la ciudad.,Angirũnguéra oguata hikuái oñondive tavaguasu yvotyty rupi.,Y,Y,full,round2_thinking/systems.csv,enabled,1,1,grammar
+104,Los amigos caminan juntos por el parque de la ciudad.,Umi angirũ oguata joápe tavaguasu parke rupi.,Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,grammar
+105,Los amigos caminan juntos por el parque de la ciudad.,Angirũnguéra oguata oñondive tavaguasu yvotyty rupi.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+106,¡Qué sorpresa verte por estos lugares! ¿Cómo has estado?,¡Che kuaa'ỹme rohecha ko'ã tenda rupi! ¿Mba'éichapa reime?,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+107,¡Qué sorpresa verte por estos lugares! ¿Cómo has estado?,¡Mba'éichapa jepe rohecha ko'árupi! ¿Mba'éichapa reiko ra'e?,N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,everyday
+108,¡Qué sorpresa verte por estos lugares! ¿Cómo has estado?,¡Che kuaa'ỹme ahecha ko'ã tenda rupi! ¿Mba'éichapa reime?,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,everyday
+109,"No seas así, invítame un trago de tu refresco que tengo sed.","Ani reiko péicha, eme'ẽ chéve peteĩ trago nde refresco-gui, che y'u haguére.",Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,everyday
+110,"No seas así, invítame un trago de tu refresco que tengo sed.","Ani reiko péicha, eme'ẽ chéve peteĩ kamambu nde piro'yhágui, che y'uhéi hína.",Y-,Y-,spec_dict,round2_thinking/systems.csv,enabled,1,0,everyday
+111,"No seas así, invítame un trago de tu refresco que tengo sed.","Ani reikói péicha, eme'ẽ chéve peteĩ kamambu nde piro'yhágui, che y'uhéi hína.",Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,everyday
+112,Son las tres de la tarde en punto.,Ka'aru tres en punto.,Y-,Y-,llm_only,round2_thinking/systems.csv,enabled,1,0,grammar
+113,Son las tres de la tarde en punto.,Mbohapy aravo ka'aru kyta.,N,N,spec_dict;full,round2_thinking/systems.csv,enabled,0,0,grammar
+114,Yo voy a la universidad en autobús.,Che aha autobúspe mbo'eha guasúpe.,Y,Y,full,round2_thinking/systems.csv,enabled,1,1,grammar
+115,Yo voy a la universidad en autobús.,Che aha mbo'eha guasúpe autobúspe.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+116,Yo voy a la universidad en autobús.,Che aha mbo'ehaovusúpe autobúspe.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+117,Yo puedo nadar muy bien en la piscina municipal.,Che a'ỹkuaata porãiterei jahuha municipal-pe.,N,N,full,round2_thinking/systems.csv,enabled,0,0,grammar
+118,Yo puedo nadar muy bien en la piscina municipal.,Che aikatu ajahu porãite piscina municipal-pe.,N,N,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,0,0,grammar
+119,Yo puedo nadar muy bien en la piscina municipal.,Che a'ytakuaa porãiterei jahuha municipal-pe.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+120,Qué pereza tener que levantarme temprano los lunes.,Che apu'ã va'erã voi arakõi jave.,N,N,full,round2_thinking/systems.csv,enabled,0,0,everyday
+121,Qué pereza tener que levantarme temprano los lunes.,Ate'ỹeterei che pu'ã vaerã pyhareve arakõi jave.,N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,everyday
+122,Qué pereza tener que levantarme temprano los lunes.,Che ate'ỹeterei apu'ã va'erã voi arakõi jave.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+123,"Parece que va a llover, mejor lleva un paraguas por si acaso.","Okýta vaicha, porãve eraha peteĩ amamo'ãha oiméramo.",Y-,Y-,spec_dict,round2_thinking/systems.csv,enabled,1,0,everyday
+124,"Parece que va a llover, mejor lleva un paraguas por si acaso.","Okýta vaicha, porãve eraha oteĩ amamo'ãha oiméramo.",Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,everyday
+125,"Parece que va a llover, mejor lleva un paraguas por si acaso.","Ojekuaa okýta, iporãvéramo egueraha peteĩ aravó oikóramo jepe.",N,N,llm_only,round2_thinking/systems.csv,enabled,0,0,everyday
+126,Mi casa es de color blanco.,Che róga sa'y morotĩ.,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,grammar
+127,Mi casa es de color blanco.,Che róga morotĩ.,Y,Y,llm_only,round2_thinking/systems.csv,enabled,1,1,grammar
+128,Mi casa es de color blanco.,Che róga aguereko sa'y morotĩ.,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,grammar
+129,¿Sabes si el metro ya abrió o sigue cerrado?,Reikuaápa metro ojepe'a ma térã oñemboty gueteri?,Y,Y,spec_dict,round2_thinking/systems.csv,enabled,1,1,everyday
+130,¿Sabes si el metro ya abrió o sigue cerrado?,Reikuaápa metro ojepe'a ma térã omboty gueteri?,Y-,Y-,full,round2_thinking/systems.csv,enabled,1,0,everyday
+131,¿Sabes si el metro ya abrió o sigue cerrado?,¿Reikuaa piko metro ojepe'áma térã oñemboty gueteri?,Y,Y,llm_only;llm_verifier,round2_thinking/systems.csv,enabled,1,1,everyday

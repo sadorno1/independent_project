@@ -1,0 +1,5 @@
+{
+  "_comment": "Hand-written Spanish function word -> Guaraní glosses for the --use-lexicon prompt hint. Keys are lowercase surface forms; keys starting with _ are ignored. Placeholder entries, fill in.",
+  "mi": ["che"],
+  "yo": ["che"]
+}

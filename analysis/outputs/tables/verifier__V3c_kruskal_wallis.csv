@@ -1,0 +1,4 @@
+﻿round,factor,groups,sizes,means,kruskal_h,kruskal_p
+R3,condition,2,full=100; llm_verifier=100,full=1.31; llm_verifier=1.27,0.016,0.8987610678617411
+R3,condition x mode,4,full/off=50; full/on=50; llm_verifier/off=50; llm_verifier/on=50,full/off=1.44; full/on=1.18; llm_verifier/off=1.36; llm_verifier/on=1.18,5.432,0.14275214556361757
+R2,condition,2,full=100; llm_verifier=100,full=2.28; llm_verifier=2.33,0.405,0.5244432466902187

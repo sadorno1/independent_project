@@ -1,0 +1,5 @@
+﻿condition,correct,rated,accuracy_pct,ci95_low_pct,ci95_high_pct,low_n
+llm_only,69,100,69.0,59.4,77.2,False
+llm_spec,61,100,61.0,51.2,70.0,False
+llm_verifier,68,100,68.0,58.3,76.3,False
+full,82,100,82.0,73.3,88.3,False

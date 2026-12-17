@@ -1,0 +1,9 @@
+﻿what,Round 3: results/inscope_v3,Round 2: results/round2_thinking
+per-iteration outputs,runs/*.jsonl `iteration_records[].guarani_output`,part2.jsonl `iteration_records[].guarani_output`
+per-iteration verifier pass/fail,"`iteration_records[].wf` (true/false), `parse_error`","same; post hoc final verdicts in posthoc_final_verdicts.jsonl (`wf`, `parse_error`)"
+failed predicate names,"`iteration_records[].failed_predicate`, `predicate_history`","same, plus systems.csv `failed_predicate` (final string of each system)"
+iteration count,"`iterations_used` (verifier checks, 1-3); outputs.csv `iterations_used`",`iterations_used`; systems.csv `iterations`
+condition,outputs.csv `system` + `run` (none/coq/coq_lex); file name {mode}_{run}.jsonl,systems.csv `system`; part2.jsonl `category` (none_thinking / coq_lex_thinking)
+thinking mode,outputs.csv `thinking_mode`; jsonl `thinking` (disabled/enabled),jsonl `thinking` (always enabled)
+group,outputs.csv / sentences_meta.csv `group` (A-M),systems.csv `group` (grammar / everyday)
+final verdict of the unchecked 4th-call output,missing (no post hoc file),"posthoc_final_verdicts.jsonl, 80/80 part-2 strings covered"

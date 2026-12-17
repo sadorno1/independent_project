@@ -1,0 +1,20 @@
+﻿round,version,model,clusters,observations,family,term,low_n,log_or,se_robust,odds_ratio,or_ci95,p_raw,p_holm
+R3,y/n,"correct ~ C(condition, Treatment('llm_only')) + C(thinking_mode, Treatment('off'))",50,400,condition pairs,llm_only vs llm_spec,False,0.3989,0.2432,1.49,0.93 to 2.40,0.10103229077624887,0.3030968723287466
+R3,y/n,"correct ~ C(condition, Treatment('llm_only')) + C(thinking_mode, Treatment('off'))",50,400,condition pairs,llm_only vs llm_verifier,False,0.052,0.0511,1.053,0.95 to 1.16,0.3094668179667548,0.3221612333758346
+R3,y/n,"correct ~ C(condition, Treatment('llm_only')) + C(thinking_mode, Treatment('off'))",50,400,condition pairs,llm_only vs full,False,-0.7848,0.3171,0.456,0.25 to 0.85,0.01330929682051396,0.05323718728205584
+R3,y/n,"correct ~ C(condition, Treatment('llm_only')) + C(thinking_mode, Treatment('off'))",50,400,condition pairs,llm_spec vs llm_verifier,False,-0.3469,0.2475,0.707,0.44 to 1.15,0.1610806166879173,0.3221612333758346
+R3,y/n,"correct ~ C(condition, Treatment('llm_only')) + C(thinking_mode, Treatment('off'))",50,400,condition pairs,llm_spec vs full,False,-1.1837,0.2669,0.306,0.18 to 0.52,9.228715036613266e-06,5.53722902196796e-05
+R3,y/n,"correct ~ C(condition, Treatment('llm_only')) + C(thinking_mode, Treatment('off'))",50,400,condition pairs,llm_verifier vs full,False,-0.8368,0.3144,0.433,0.23 to 0.80,0.007778096651779309,0.03889048325889655
+R3,y/n,"correct ~ C(condition, Treatment('llm_only')) + C(thinking_mode, Treatment('off'))",50,400,thinking,on vs off,False,1.5197,0.2918,4.571,2.58 to 8.10,1.9094436609634613e-07,1.9094436609634613e-07
+R2,lenient,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_only vs spec_dict,False,-0.7341,0.5877,0.48,0.15 to 1.52,0.2116518575085471,0.6349555725256413
+R2,lenient,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_only vs llm_verifier,False,0.3196,0.4339,1.377,0.59 to 3.22,0.4614831930244583,0.6354582073718462
+R2,lenient,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_only vs full,False,0.8259,0.438,2.284,0.97 to 5.39,0.05933043866288412,0.2966521933144206
+R2,lenient,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,spec_dict vs llm_verifier,False,1.0537,0.6587,2.868,0.79 to 10.43,0.10966338704029721,0.43865354816118884
+R2,lenient,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,spec_dict vs full,False,1.56,0.3906,4.759,2.21 to 10.23,6.49423097216495e-05,0.00038965385832989696
+R2,lenient,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_verifier vs full,False,0.5063,0.5067,1.659,0.61 to 4.48,0.3177291036859231,0.6354582073718462
+R2,strict,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_only vs spec_dict,False,-0.4733,0.3861,0.623,0.29 to 1.33,0.22026740583397686,0.6608022175019306
+R2,strict,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_only vs llm_verifier,False,0.1666,0.3997,1.181,0.54 to 2.59,0.676841973020488,0.676841973020488
+R2,strict,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_only vs full,False,1.3889,0.4575,4.011,1.64 to 9.83,0.0023991875231419435,0.011995937615709718
+R2,strict,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,spec_dict vs llm_verifier,False,0.6399,0.5359,1.896,0.66 to 5.42,0.23252170245321535,0.6608022175019306
+R2,strict,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,spec_dict vs full,False,1.8622,0.3725,6.438,3.10 to 13.36,5.758259051802384e-07,3.45495543108143e-06
+R2,strict,"correct ~ C(condition, Treatment('llm_only'))",49,158,condition pairs,llm_verifier vs full,False,1.2223,0.5804,3.395,1.09 to 10.59,0.035206089839777244,0.14082435935910897

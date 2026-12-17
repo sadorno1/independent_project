@@ -1,0 +1,211 @@
+﻿item_id,sentence_id,group,source_sentence,guarani,conditions,thinking_mode,model_name,accepted,converged,iterations_used
+v3-001,19,E,Yo te veo.,Che ahecha ndéve.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=False; off/llm_verifier=False,off/llm_only=True; off/llm_verifier=False,off/llm_only=1; off/llm_verifier=3
+v3-002,35,J,Yo leo un libro azul.,Che amoñe'ẽ peteĩ aranduka hovy.,llm_spec; full,on,deepseek-flash,on/llm_spec=True; on/full=True,on/llm_spec=True; on/full=True,on/llm_spec=1; on/full=1
+v3-003,39,J,Ella lee los libros.,Ha'e omoñe'ẽ aranduka kuéra.,llm_spec; full,off; on,deepseek-flash,off/full=True; on/llm_spec=True,off/full=True; on/llm_spec=True,off/full=1; on/llm_spec=1
+v3-004,49,M,"Cuando yo llego, ella duerme.","Chegávo, oke.",llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-005,50,M,Yo como pan antes de que él llegue.,Che ha'u pan ha'e og̃uahẽ mboyve.,llm_only; llm_verifier,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_verifier=1
+v3-006,48,M,Yo trabajo para que tú comas pan.,Che amba'apo re'u mbujape haguã.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-007,49,M,"Cuando yo llego, ella duerme.","Che aguahẽvo, ha'e oke.",llm_only; llm_verifier; full,off; on,deepseek-flash,off/full=True; on/llm_only=True; on/llm_verifier=True,off/full=True; on/llm_only=True; on/llm_verifier=True,off/full=1; on/llm_only=1; on/llm_verifier=1
+v3-008,41,K,Yo comeré pan.,Che a'úta pan.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-009,40,J,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ kuatiañe'ẽ.,llm_only,on,deepseek-flash,on/llm_only=False,on/llm_only=True,on/llm_only=1
+v3-010,16,C,Nosotros prestamos un bolígrafo al niño.,Ñande jame'ẽ jateĩ bolígrafo mitãme.,llm_verifier,on,deepseek-flash,on/llm_verifier=True,on/llm_verifier=True,on/llm_verifier=2
+v3-011,2,A,Ustedes bailan.,Peê pejeroky.,llm_only,on,deepseek-flash,on/llm_only=False,on/llm_only=True,on/llm_only=1
+v3-012,12,B,Ella tiene un perro.,Iguerekóta peteĩ jagua.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-013,35,J,Yo leo un libro azul.,Amoñe'ẽ peteĩ kuatiañe'ẽ hovy.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-014,27,G,¿Tienes un perro?,¿Reguereko peteĩ jagua?,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-015,37,J,Ella compra tres libros.,Ha'e ojogua mbohapy aranduka.,llm_spec; full,off; on,deepseek-flash,off/full=True; on/llm_spec=True; on/full=True,off/full=True; on/llm_spec=True; on/full=True,off/full=1; on/llm_spec=1; on/full=1
+v3-016,21,E,Ella nos ve.,Ha'e orenderecha.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-017,40,J,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ rembiapokue.,llm_only,off,deepseek-flash,off/llm_only=False,off/llm_only=True,off/llm_only=1
+v3-018,39,J,Ella lee los libros.,Ha'e omoñe'ẽ arandukakuéra.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-019,47,M,Yo duermo y tú caminas.,Che ake ha nde reguata.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_spec=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_spec=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_spec=1; off/full=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-020,34,J,Tú tienes un perro grande.,Nde rereko peteĩ jagua guasu.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-021,34,J,Tú tienes un perro grande.,Nde reguereko peteĩ jagua guasu.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-022,40,J,Ella lee el libro de mi amigo.,Ha'e oroñe'ẽ che angirũ rembiapokue.,llm_verifier,off,deepseek-flash,off/llm_verifier=True,off/llm_verifier=True,off/llm_verifier=2
+v3-023,16,C,Nosotros prestamos un bolígrafo al niño.,Ñande rojapo peteĩ kuatiahaipyre mitãme.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-024,25,F,Nadie come pan.,Avave ndokarúi mbujape.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-025,33,J,Él abre esa puerta.,Ha pe okẽ.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-026,30,H,Camina.,Guata.,llm_only,off,deepseek-flash,off/llm_only=False,off/llm_only=True,off/llm_only=1
+v3-027,36,J,Yo tengo dos perros.,Che mokõi jagua.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-028,42,K,Tú llegarás hoy.,Reju ko'ápe.,full,off,deepseek-flash,off/full=False,off/full=False,off/full=3
+v3-029,49,M,"Cuando yo llego, ella duerme.","Che ajúvo, ha'e oke.",full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-030,38,J,Yo veo los perros.,Ahecha jagua kuéra.,llm_only; llm_verifier,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_verifier=1
+v3-031,18,D,Ella busca el libro.,Ha'e oheka pe aranduka.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-032,36,J,Yo tengo dos perros.,Che areko mokõi jagua.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-033,14,C,Ella da agua al perro.,Ha'e ome'ẽ y jaguápe.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-034,25,F,Nadie come pan.,Ndoikuaái mba'éichapa.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-035,32,I,No comas pan.,Ani re'u pan.,llm_only; llm_spec; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1
+v3-036,28,H,Come pan.,Eju ho'u pan.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-037,33,J,Él abre esa puerta.,Ha'e ojepe'a pe okẽ.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-038,13,B,Él abre la puerta.,Ha oipe'a okê.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-039,26,G,¿Comes pan?,Nde re'u mbujape?,full,off,deepseek-flash,off/full=True,off/full=True,off/full=2
+v3-040,46,L,Este libro es mío.,Ko aranduka che mba'e.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; off/full=1; on/llm_only=1; on/llm_verifier=1; on/full=1
+v3-041,48,M,Yo trabajo para que tú comas pan.,Aikuaa hağua nde ho'u pan.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-042,28,H,Come pan.,Ho'u pan.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-043,38,J,Yo veo los perros.,Che ahecha umi jagua.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-044,41,K,Yo comeré pan.,Che ho'úta pan.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-045,8,B,Yo como pan.,Che a'u mbujape.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-046,26,G,¿Comes pan?,¿Remba'úpa pan?,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-047,41,K,Yo comeré pan.,Che ha'úta mbujape.,llm_spec; full,off; on,deepseek-flash,off/full=True; on/llm_spec=True,off/full=True; on/llm_spec=True,off/full=1; on/llm_spec=1
+v3-048,8,B,Yo como pan.,Che ha'u mbujape.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_spec=True; off/full=True; on/llm_only=True; on/llm_verifier=True; on/full=True,off/llm_spec=True; off/full=True; on/llm_only=True; on/llm_verifier=True; on/full=True,off/llm_spec=1; off/full=1; on/llm_only=1; on/llm_verifier=1; on/full=1
+v3-049,33,J,Él abre esa puerta.,Ha'e oipe'a pe okẽ.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/full=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-050,37,J,Ella compra tres libros.,Ha'éva ojogua mbohapy kuatiañe'ẽ.,llm_only,off,deepseek-flash,off/llm_only=False,off/llm_only=True,off/llm_only=1
+v3-051,34,J,Tú tienes un perro grande.,Nde rejapóta peteĩ jagua guasu.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-052,21,E,Ella nos ve.,Rorohecha.,llm_verifier,off,deepseek-flash,off/llm_verifier=True,off/llm_verifier=True,off/llm_verifier=2
+v3-053,38,J,Yo veo los perros.,Che ahecha jagua kuéra.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-054,40,J,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ ikuatiañe'ẽ.,llm_spec,on,deepseek-flash,on/llm_spec=False,on/llm_spec=True,on/llm_spec=1
+v3-055,26,G,¿Comes pan?,¿Re'u piko mbujape?,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-056,19,E,Yo te veo.,Che rohecha.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-057,36,J,Yo tengo dos perros.,Che arekóta mokõi jagua.,llm_spec; full,off,deepseek-flash,off/llm_spec=True; off/full=True,off/llm_spec=True; off/full=True,off/llm_spec=1; off/full=1
+v3-058,40,J,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ ra'anga.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-059,5,A,Ella duerme.,Ha'e oke.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-060,42,K,Tú llegarás hoy.,reju ko árape.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-061,10,B,Nosotros compramos pan.,Ñande jogua mbujape.,full,off,deepseek-flash,off/full=False,off/full=False,off/full=3
+v3-062,30,H,Camina.,eho,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-063,4,A,Yo vivo aquí.,Che aiko ápe.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-064,32,I,No comas pan.,Ani rekaru mbujape.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-065,43,K,Él está por llegar.,Oĩ oúvo.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-066,32,I,No comas pan.,Ani re'u mbujape.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,off/full=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1
+v3-067,49,M,"Cuando yo llego, ella duerme.","Che aju jave, ha'e oke.",llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-068,46,L,Este libro es mío.,Ko aranduka ha'e che mba'e.,llm_spec,on,deepseek-flash,on/llm_spec=False,on/llm_spec=True,on/llm_spec=1
+v3-069,20,E,Él me escucha.,Che añehendu.,llm_verifier,off,deepseek-flash,off/llm_verifier=False,off/llm_verifier=False,off/llm_verifier=3
+v3-070,22,F,Él no llega hoy.,Ndoĝuahẽi ko árape.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-071,23,F,Nadie llega.,avave ndou,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-072,8,B,Yo como pan.,Che ha'u pan.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-073,5,A,Ella duerme.,Oke.,llm_spec; full,off,deepseek-flash,off/llm_spec=True; off/full=True,off/llm_spec=True; off/full=True,off/llm_spec=1; off/full=1
+v3-074,16,C,Nosotros prestamos un bolígrafo al niño.,Ñande jame'ẽ peteĩ bolígrafo mitãme.,llm_only,on,deepseek-flash,on/llm_only=False,on/llm_only=True,on/llm_only=1
+v3-075,7,A,Ustedes corren.,Peẽ peñani.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; off/full=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-076,15,C,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñáme.,llm_only; llm_spec; llm_verifier,off; on,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; on/llm_only=1; on/llm_verifier=1
+v3-077,24,F,No tengo nada.,Ndaipóri mba'eve.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=False; off/llm_verifier=False,off/llm_only=True; off/llm_verifier=False,off/llm_only=1; off/llm_verifier=3
+v3-078,48,M,Yo trabajo para que tú comas pan.,Aikotevẽ reikuaa hag̃ua.,llm_only,off,deepseek-flash,off/llm_only=False,off/llm_only=True,off/llm_only=1
+v3-079,30,H,Camina.,Eguata.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-080,10,B,Nosotros compramos pan.,Ñande jajogua mbujape.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-081,9,B,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; off/full=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-082,24,F,No tengo nada.,Ndaigueréi mba'eve.,llm_spec,on,deepseek-flash,on/llm_spec=False,on/llm_spec=True,on/llm_spec=1
+v3-083,24,F,No tengo nada.,Ndaikuaái mba'eve.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-084,48,M,Yo trabajo para que tú comas pan.,Che amba'apo nde re'u hag̃ua pan.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-085,24,F,No tengo nada.,Ndarekói mba'eve.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-086,27,G,¿Tienes un perro?,¿Reguereko piko peteĩ jagua?,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-087,50,M,Yo como pan antes de que él llegue.,Che a'u mbujape ha'e oguahẽ mboyve.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=2
+v3-088,3,A,Ellos juegan.,Ha'ekuéra ñembosarái.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-089,50,M,Yo como pan antes de que él llegue.,Che ha'u mbujape oĝuahẽ mboyve.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-090,13,B,Él abre la puerta.,Ha'e oipe'a okẽ.,llm_spec; full,on,deepseek-flash,on/llm_spec=True; on/full=True,on/llm_spec=True; on/full=True,on/llm_spec=1; on/full=1
+v3-091,24,F,No tengo nada.,Ndaguerekoi mba'eve.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-092,30,H,Camina.,Che aguata.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=3
+v3-093,10,B,Nosotros compramos pan.,Ore rojogua pan.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-094,23,F,Nadie llega.,Avave ndoguahẽi.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-095,20,E,Él me escucha.,Ha'e che rendu.,llm_only; llm_spec,on,deepseek-flash,on/llm_only=False; on/llm_spec=False,on/llm_only=True; on/llm_spec=True,on/llm_only=1; on/llm_spec=1
+v3-096,18,D,Ella busca el libro.,Ha'e oheka aranduka.,llm_spec; full,off; on,deepseek-flash,off/full=True; on/llm_spec=True; on/full=True,off/full=True; on/llm_spec=True; on/full=True,off/full=1; on/llm_spec=1; on/full=1
+v3-097,22,F,Él no llega hoy.,Ndojuahẽi ko árape.,llm_only,on,deepseek-flash,on/llm_only=False,on/llm_only=True,on/llm_only=1
+v3-098,2,A,Ustedes bailan.,Pejeroky.,llm_verifier,on,deepseek-flash,on/llm_verifier=True,on/llm_verifier=True,on/llm_verifier=2
+v3-099,23,F,Nadie llega.,Ndojehói avave.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-100,16,C,Nosotros prestamos un bolígrafo al niño.,Ore rome'ẽ peteĩ haiha mitãme.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-101,20,E,Él me escucha.,Ha'e he'i ahendúha.,llm_verifier,on,deepseek-flash,on/llm_verifier=False,on/llm_verifier=False,on/llm_verifier=3
+v3-102,6,A,Nosotros jugamos.,Ñande jajukáta.,llm_verifier,off,deepseek-flash,off/llm_verifier=True,off/llm_verifier=True,off/llm_verifier=2
+v3-103,21,E,Ella nos ve.,Ha'e ohecha ñande.,llm_only,off,deepseek-flash,off/llm_only=False,off/llm_only=True,off/llm_only=1
+v3-104,19,E,Yo te veo.,ahecha ndéve,llm_spec; full,off,deepseek-flash,off/llm_spec=False; off/full=False,off/llm_spec=True; off/full=False,off/llm_spec=1; off/full=3
+v3-105,10,B,Nosotros compramos pan.,ore jogua pan,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-106,1,A,Ella camina.,Oho.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-107,22,F,Él no llega hoy.,Ndojehupytyi ko ára.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-108,26,G,¿Comes pan?,Ndépa ho'u pan?,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-109,3,A,Ellos juegan.,Ha'ekuéra oñembosarái.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-110,49,M,"Cuando yo llego, ella duerme.","Che ahávo, ha'e oke.",llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-111,4,A,Yo vivo aquí.,Che aiko ko'ápe.,llm_only; llm_spec; llm_verifier,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1
+v3-112,6,A,Nosotros jugamos.,Ñande jahuga.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-113,29,H,Lee el libro.,Emoñe'ẽ aranduka.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-114,22,F,Él no llega hoy.,Ndoúri ko árape.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-115,17,D,Yo busco al niño.,Che aheka mitãmi.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-116,1,A,Ella camina.,Oguata.,llm_only; llm_verifier; full,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True; off/full=True,off/llm_only=True; off/llm_verifier=True; off/full=True,off/llm_only=1; off/llm_verifier=1; off/full=1
+v3-117,35,J,Yo leo un libro azul.,Che aipapa peteĩ aranduka hovy.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-118,39,J,Ella lee los libros.,Ha'e omoñe'ẽ umi lívro kuéra.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-119,43,K,Él está por llegar.,Oĩma oúvo.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-120,22,F,Él no llega hoy.,Ha'e ndog̃uahẽi ko árape.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-121,42,K,Tú llegarás hoy.,Nde reguahẽta ko árape.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-122,26,G,¿Comes pan?,¿Re'úpa mbujape?,llm_only; llm_spec; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1
+v3-123,6,A,Nosotros jugamos.,Ñañembosarái.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-124,42,K,Tú llegarás hoy.,Reguahẽta ko ára.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-125,43,K,Él está por llegar.,Ha'e oĝuahẽmbota.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-126,11,B,Yo escucho música.,Che ahendu purahéi.,llm_only; llm_spec; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1
+v3-127,43,K,Él está por llegar.,Oĩta.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-128,1,A,Ella camina.,Ha'e oguata.,llm_only; llm_spec; llm_verifier; full,on,deepseek-flash,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-129,20,E,Él me escucha.,Che rendúta.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-130,2,A,Ustedes bailan.,Pejepota.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-131,28,H,Come pan.,E'u mbujape.,llm_spec; full,on,deepseek-flash,on/llm_spec=True; on/full=True,on/llm_spec=True; on/full=True,on/llm_spec=1; on/full=1
+v3-132,15,C,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñápe.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-133,39,J,Ella lee los libros.,Ha'e omoñe'ẽ umi aranduka.,llm_only; llm_verifier,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_verifier=1
+v3-134,13,B,Él abre la puerta.,Oipe'a okẽ.,llm_spec; full,off,deepseek-flash,off/llm_spec=True; off/full=True,off/llm_spec=True; off/full=True,off/llm_spec=1; off/full=1
+v3-135,25,F,Nadie come pan.,Avave ndo'úi mbujape.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-136,29,H,Lee el libro.,Emoñe'ẽ kuatiañe'ẽ.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-137,18,D,Ella busca el libro.,Ha’e oheka pe aranduka.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-138,16,C,Nosotros prestamos un bolígrafo al niño.,Ore roiporuka roteĩ haiha mitãme.,full,on,deepseek-flash,on/full=False,on/full=False,on/full=3
+v3-139,28,H,Come pan.,Ekaru mbujape.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-140,38,J,Yo veo los perros.,Che ahecha jaguakuéra.,llm_spec; full,on,deepseek-flash,on/llm_spec=True; on/full=True,on/llm_spec=True; on/full=True,on/llm_spec=1; on/full=1
+v3-141,21,E,Ella nos ve.,Ñanderecha.,full,on,deepseek-flash,on/full=False,on/full=False,on/full=3
+v3-142,2,A,Ustedes bailan.,Pendejeroky.,llm_spec; full,off,deepseek-flash,off/llm_spec=False; off/full=False,off/llm_spec=True; off/full=False,off/llm_spec=1; off/full=3
+v3-143,20,E,Él me escucha.,Oñehendu che rehe.,llm_only,off,deepseek-flash,off/llm_only=False,off/llm_only=True,off/llm_only=1
+v3-144,4,A,Yo vivo aquí.,Che aikove ko'ápe.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-145,37,J,Ella compra tres libros.,Ha'e ojogua mbohapy kuatiañe'ẽ.,llm_only; llm_spec; llm_verifier,off; on,deepseek-flash,off/llm_spec=True; on/llm_only=True; on/llm_verifier=True,off/llm_spec=True; on/llm_only=True; on/llm_verifier=True,off/llm_spec=1; on/llm_only=1; on/llm_verifier=1
+v3-146,41,K,Yo comeré pan.,Che ha'úta pan.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-147,11,B,Yo escucho música.,Ahendu purahéi.,llm_only; llm_spec; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1
+v3-148,21,E,Ella nos ve.,Ha'e ñánde rehecha.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-149,45,L,Ella es mi amiga.,Ha'e che angirũ.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-150,40,J,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ ijaranduka.,full,on,deepseek-flash,on/full=False,on/full=False,on/full=3
+v3-151,12,B,Ella tiene un perro.,Ha'e oguereko peteĩ jagua.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-152,45,L,Ella es mi amiga.,che angirũ,llm_spec; full,off,deepseek-flash,off/llm_spec=True; off/full=True,off/llm_spec=True; off/full=True,off/llm_spec=1; off/full=1
+v3-153,20,E,Él me escucha.,"Che rendu, ha'e.",full,on,deepseek-flash,on/full=True,on/full=True,on/full=3
+v3-154,40,J,Ella lee el libro de mi amigo.,Romoñe'ẽ che angirũ kuatiañe'ẽ.,llm_verifier,on,deepseek-flash,on/llm_verifier=True,on/llm_verifier=True,on/llm_verifier=2
+v3-155,2,A,Ustedes bailan.,Peẽ pejeroky.,llm_spec; full,on,deepseek-flash,on/llm_spec=True; on/full=True,on/llm_spec=True; on/full=True,on/llm_spec=1; on/full=1
+v3-156,11,B,Yo escucho música.,Ahendu mba'epu porã.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-157,6,A,Nosotros jugamos.,Ñande jañembosarái.,llm_only,on,deepseek-flash,on/llm_only=False,on/llm_only=True,on/llm_only=1
+v3-158,27,G,¿Tienes un perro?,¿Reguerekópa peteĩ jagua?,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; on/llm_only=1; on/llm_verifier=1; on/full=1
+v3-159,29,H,Lee el libro.,Emoñe'ẽ pe aranduka.,llm_only; llm_verifier,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_verifier=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_verifier=1
+v3-160,47,M,Yo duermo y tú caminas.,Che ake ha ndé reguata.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=False; off/llm_verifier=False,off/llm_only=True; off/llm_verifier=False,off/llm_only=1; off/llm_verifier=3
+v3-161,16,C,Nosotros prestamos un bolígrafo al niño.,Ñande poruka peteĩ haihára mitãme.,full,off,deepseek-flash,off/full=False,off/full=False,off/full=3
+v3-162,6,A,Nosotros jugamos.,Ñande ñañembosarái.,llm_spec; full,on,deepseek-flash,on/llm_spec=True; on/full=True,on/llm_spec=True; on/full=True,on/llm_spec=1; on/full=1
+v3-163,48,M,Yo trabajo para que tú comas pan.,Che amba'apo nde re'u mbujape haguã.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-164,29,H,Lee el libro.,Nde ndereíri aranduka.,full,off,deepseek-flash,off/full=False,off/full=False,off/full=3
+v3-165,18,D,Ella busca el libro.,Ha'e oheka kuatiañe'ẽ.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-166,25,F,Nadie come pan.,Avave ndo'úi pan.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-167,15,C,Él muestra un libro a la niña.,Ha'e ohechauka peteĩ aranduka mitãkuñáme.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-168,6,A,Nosotros jugamos.,Ñande jañembosarái vakapipopo.,llm_verifier,on,deepseek-flash,on/llm_verifier=False,on/llm_verifier=False,on/llm_verifier=3
+v3-169,4,A,Yo vivo aquí.,Che aikove ápe.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-170,30,H,Camina.,Che ava oguata.,llm_verifier,off,deepseek-flash,off/llm_verifier=True,off/llm_verifier=True,off/llm_verifier=2
+v3-171,21,E,Ella nos ve.,Ore rehe ohecha.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-172,6,A,Nosotros jugamos.,Ñande jajugáta.,llm_only,off,deepseek-flash,off/llm_only=False,off/llm_only=True,off/llm_only=1
+v3-173,5,A,Ella duerme.,Okué.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-174,20,E,Él me escucha.,Che ahendu.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=2
+v3-175,42,K,Tú llegarás hoy.,Reĝaĝuáta ko árape.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=False; off/llm_verifier=False,off/llm_only=True; off/llm_verifier=False,off/llm_only=1; off/llm_verifier=3
+v3-176,13,B,Él abre la puerta.,Ha pe'a okẽ.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-177,12,B,Ella tiene un perro.,Jagua iñakãrapu'ã.,full,off,deepseek-flash,off/full=False,off/full=False,off/full=3
+v3-178,16,C,Nosotros prestamos un bolígrafo al niño.,Ñame'ẽ peteĩ haiha mitãme.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-179,35,J,Yo leo un libro azul.,Amo peteĩ kuatiañe'ẽ hovy.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-180,31,I,No corras.,Ani reñani.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; off/full=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-181,42,K,Tú llegarás hoy.,Reguahẽta ko árape.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-182,50,M,Yo como pan antes de que él llegue.,Che ha'u mbujape ha'e og̃uahẽ mboyve.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-183,50,M,Yo como pan antes de que él llegue.,Che ha'u mbujape oju mboyve.,llm_spec,off,deepseek-flash,off/llm_spec=True,off/llm_spec=True,off/llm_spec=1
+v3-184,17,D,Yo busco al niño.,Che aheka mitã.,llm_spec; full,on,deepseek-flash,on/llm_spec=True; on/full=True,on/llm_spec=True; on/full=True,on/llm_spec=1; on/full=1
+v3-185,25,F,Nadie come pan.,avave ho'u mbujape.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-186,28,H,Come pan.,Ejumí mbujape rehegua.,full,off,deepseek-flash,off/full=False,off/full=False,off/full=3
+v3-187,37,J,Ella compra tres libros.,Ha'éva ojogua mbohapy kuatiañe'ẽme.,llm_verifier,off,deepseek-flash,off/llm_verifier=False,off/llm_verifier=False,off/llm_verifier=3
+v3-188,43,K,Él está por llegar.,Ha'e oguahẽmbota.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-189,23,F,Nadie llega.,avave ndoguahẽi,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-190,11,B,Yo escucho música.,Che ahendu mba'epu porã.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-191,48,M,Yo trabajo para que tú comas pan.,Aikotevẽ aikuaa hag̃ua.,llm_verifier,off,deepseek-flash,off/llm_verifier=False,off/llm_verifier=False,off/llm_verifier=3
+v3-192,25,F,Nadie come pan.,avave ndokarúi mbujape.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-193,35,J,Yo leo un libro azul.,Amoñe'ẽ peteĩ aranduka hovy.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1
+v3-194,34,J,Tú tienes un perro grande.,Nde reko peteĩ jagua guasu.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-195,48,M,Yo trabajo para que tú comas pan.,Che amba'apo haguã re'u mbujape.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-196,17,D,Yo busco al niño.,Che aheka mitãme.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_spec=True; off/full=True; on/llm_only=True; on/llm_verifier=True,off/llm_spec=True; off/full=True; on/llm_only=True; on/llm_verifier=True,off/llm_spec=1; off/full=1; on/llm_only=1; on/llm_verifier=1
+v3-197,22,F,Él no llega hoy.,Ha'e ndojuahẽi ko árape.,llm_verifier,on,deepseek-flash,on/llm_verifier=False,on/llm_verifier=False,on/llm_verifier=3
+v3-198,36,J,Yo tengo dos perros.,Che aguereko mokõi jagua.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-199,15,C,Él muestra un libro a la niña.,Ha'e ohechauka peteĩ aranduka kuñataĩme.,llm_spec,on,deepseek-flash,on/llm_spec=True,on/llm_spec=True,on/llm_spec=1
+v3-200,22,F,Él no llega hoy.,Ha'e ndoguahẽi ko ára.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-201,24,F,No tengo nada.,Ndaipóri mba'eve chéve.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-202,41,K,Yo comeré pan.,Che akarúta mbujape.,full,on,deepseek-flash,on/full=True,on/full=True,on/full=1
+v3-203,44,L,Él es mi amigo.,che angirũ,llm_spec; full,off,deepseek-flash,off/llm_spec=True; off/full=True,off/llm_spec=True; off/full=True,off/llm_spec=1; off/full=1
+v3-204,29,H,Lee el libro.,Ereo peteĩ kuatiañe'ẽ.,llm_spec,off,deepseek-flash,off/llm_spec=False,off/llm_spec=True,off/llm_spec=1
+v3-205,44,L,Él es mi amigo.,Ha'e che angirũ.,llm_only; llm_spec; llm_verifier; full,off; on,deepseek-flash,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=True; off/llm_verifier=True; on/llm_only=True; on/llm_spec=True; on/llm_verifier=True; on/full=True,off/llm_only=1; off/llm_verifier=1; on/llm_only=1; on/llm_spec=1; on/llm_verifier=1; on/full=1
+v3-206,43,K,Él está por llegar.,Oĩta ohóvo.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=1
+v3-207,36,J,Yo tengo dos perros.,Che aime mokõi jagua.,llm_only; llm_verifier,off,deepseek-flash,off/llm_only=True; off/llm_verifier=True,off/llm_only=True; off/llm_verifier=True,off/llm_only=1; off/llm_verifier=1
+v3-208,14,C,Ella da agua al perro.,Ha'e ome'ẽ y jaguape.,llm_only; llm_spec; llm_verifier; full,off,deepseek-flash,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True,off/llm_only=True; off/llm_spec=True; off/llm_verifier=True; off/full=True,off/llm_only=1; off/llm_spec=1; off/llm_verifier=1; off/full=1
+v3-209,40,J,Ella lee el libro de mi amigo.,Ha'e oroñe'ẽ che angirũ arandukápe.,full,off,deepseek-flash,off/full=True,off/full=True,off/full=3
+v3-210,21,E,Ella nos ve.,Ha'e ñande ohecha.,llm_only; llm_verifier,on,deepseek-flash,on/llm_only=True; on/llm_verifier=True,on/llm_only=True; on/llm_verifier=True,on/llm_only=1; on/llm_verifier=1

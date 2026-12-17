@@ -1,0 +1,401 @@
+﻿round,sentence_id,group,condition,thinking_mode,run,spanish,guarani,item_id,correct,match
+R3,1,A,llm_only,off,none,Ella camina.,Oguata.,v3-116,1.0,exact
+R3,2,A,llm_only,off,none,Ustedes bailan.,Pejepota.,v3-130,0.0,exact
+R3,3,A,llm_only,off,none,Ellos juegan.,Ha'ekuéra oñembosarái.,v3-109,1.0,exact
+R3,4,A,llm_only,off,none,Yo vivo aquí.,Che aiko ko'ápe.,v3-111,1.0,exact
+R3,5,A,llm_only,off,none,Ella duerme.,Okué.,v3-173,0.0,exact
+R3,6,A,llm_only,off,none,Nosotros jugamos.,Ñande jajugáta.,v3-172,0.0,exact
+R3,7,A,llm_only,off,none,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,llm_only,off,none,Yo como pan.,Che ha'u pan.,v3-072,1.0,exact
+R3,9,B,llm_only,off,none,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,llm_only,off,none,Nosotros compramos pan.,Ore rojogua pan.,v3-093,1.0,exact
+R3,11,B,llm_only,off,none,Yo escucho música.,Ahendu purahéi.,v3-147,1.0,exact
+R3,12,B,llm_only,off,none,Ella tiene un perro.,Ha'e oguereko peteĩ jagua.,v3-151,1.0,exact
+R3,13,B,llm_only,off,none,Él abre la puerta.,Ha pe'a okẽ.,v3-176,0.0,exact
+R3,14,C,llm_only,off,none,Ella da agua al perro.,Ha'e ome'ẽ y jaguape.,v3-208,1.0,exact
+R3,15,C,llm_only,off,none,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñáme.,v3-076,1.0,exact
+R3,16,C,llm_only,off,none,Nosotros prestamos un bolígrafo al niño.,Ñame'ẽ peteĩ haiha mitãme.,v3-178,1.0,exact
+R3,17,D,llm_only,off,none,Yo busco al niño.,Che aheka mitãmi.,v3-115,0.0,exact
+R3,18,D,llm_only,off,none,Ella busca el libro.,Ha’e oheka pe aranduka.,v3-137,1.0,exact
+R3,19,E,llm_only,off,none,Yo te veo.,Che ahecha ndéve.,v3-001,0.0,exact
+R3,20,E,llm_only,off,none,Él me escucha.,Oñehendu che rehe.,v3-143,0.0,exact
+R3,21,E,llm_only,off,none,Ella nos ve.,Ha'e ohecha ñande.,v3-103,0.0,exact
+R3,22,F,llm_only,off,none,Él no llega hoy.,Ndoĝuahẽi ko árape.,v3-070,1.0,exact
+R3,23,F,llm_only,off,none,Nadie llega.,Ndojehói avave.,v3-099,0.0,exact
+R3,24,F,llm_only,off,none,No tengo nada.,Ndaipóri mba'eve.,v3-077,0.0,exact
+R3,25,F,llm_only,off,none,Nadie come pan.,Ndoikuaái mba'éichapa.,v3-034,0.0,exact
+R3,26,G,llm_only,off,none,¿Comes pan?,Ndépa ho'u pan?,v3-108,1.0,exact
+R3,27,G,llm_only,off,none,¿Tienes un perro?,¿Reguerekópa peteĩ jagua?,v3-158,1.0,exact
+R3,28,H,llm_only,off,none,Come pan.,Ho'u pan.,v3-042,1.0,exact
+R3,29,H,llm_only,off,none,Lee el libro.,Emoñe'ẽ pe aranduka.,v3-159,1.0,exact
+R3,30,H,llm_only,off,none,Camina.,Guata.,v3-026,0.0,exact
+R3,31,I,llm_only,off,none,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,llm_only,off,none,No comas pan.,Ani re'u pan.,v3-035,1.0,exact
+R3,33,J,llm_only,off,none,Él abre esa puerta.,Ha pe okẽ.,v3-025,0.0,exact
+R3,34,J,llm_only,off,none,Tú tienes un perro grande.,Nde rereko peteĩ jagua guasu.,v3-020,0.0,exact
+R3,35,J,llm_only,off,none,Yo leo un libro azul.,Amoñe'ẽ peteĩ kuatiañe'ẽ hovy.,v3-013,1.0,exact
+R3,36,J,llm_only,off,none,Yo tengo dos perros.,Che aime mokõi jagua.,v3-207,0.0,exact
+R3,37,J,llm_only,off,none,Ella compra tres libros.,Ha'éva ojogua mbohapy kuatiañe'ẽ.,v3-050,0.0,exact
+R3,38,J,llm_only,off,none,Yo veo los perros.,Ahecha jagua kuéra.,v3-030,1.0,exact
+R3,39,J,llm_only,off,none,Ella lee los libros.,Ha'e omoñe'ẽ umi aranduka.,v3-133,1.0,exact
+R3,40,J,llm_only,off,none,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ rembiapokue.,v3-017,0.0,exact
+R3,41,K,llm_only,off,none,Yo comeré pan.,Che ha'úta pan.,v3-146,1.0,exact
+R3,42,K,llm_only,off,none,Tú llegarás hoy.,Reĝaĝuáta ko árape.,v3-175,0.0,exact
+R3,43,K,llm_only,off,none,Él está por llegar.,Oĩma oúvo.,v3-119,0.0,exact
+R3,44,L,llm_only,off,none,Él es mi amigo.,Ha'e che angirũ.,v3-205,1.0,exact
+R3,45,L,llm_only,off,none,Ella es mi amiga.,Ha'e che angirũ.,v3-149,1.0,exact
+R3,46,L,llm_only,off,none,Este libro es mío.,Ko aranduka che mba'e.,v3-040,1.0,exact
+R3,47,M,llm_only,off,none,Yo duermo y tú caminas.,Che ake ha ndé reguata.,v3-160,1.0,exact
+R3,48,M,llm_only,off,none,Yo trabajo para que tú comas pan.,Aikotevẽ reikuaa hag̃ua.,v3-078,0.0,exact
+R3,49,M,llm_only,off,none,"Cuando yo llego, ella duerme.","Chegávo, oke.",v3-004,0.0,exact
+R3,50,M,llm_only,off,none,Yo como pan antes de que él llegue.,Che ha'u pan ha'e og̃uahẽ mboyve.,v3-005,1.0,exact
+R3,1,A,llm_spec,off,coq,Ella camina.,Oho.,v3-106,0.0,exact
+R3,2,A,llm_spec,off,coq,Ustedes bailan.,Pendejeroky.,v3-142,0.0,exact
+R3,3,A,llm_spec,off,coq,Ellos juegan.,Ha'ekuéra oñembosarái.,v3-109,1.0,exact
+R3,4,A,llm_spec,off,coq,Yo vivo aquí.,Che aikove ko'ápe.,v3-144,0.0,exact
+R3,5,A,llm_spec,off,coq,Ella duerme.,Oke.,v3-073,1.0,exact
+R3,6,A,llm_spec,off,coq,Nosotros jugamos.,Ñande jahuga.,v3-112,0.0,exact
+R3,7,A,llm_spec,off,coq,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,llm_spec,off,coq,Yo como pan.,Che ha'u mbujape.,v3-048,1.0,exact
+R3,9,B,llm_spec,off,coq,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,llm_spec,off,coq,Nosotros compramos pan.,ore jogua pan,v3-105,0.0,exact
+R3,11,B,llm_spec,off,coq,Yo escucho música.,Ahendu purahéi.,v3-147,1.0,exact
+R3,12,B,llm_spec,off,coq,Ella tiene un perro.,Iguerekóta peteĩ jagua.,v3-012,0.0,exact
+R3,13,B,llm_spec,off,coq,Él abre la puerta.,Oipe'a okẽ.,v3-134,1.0,exact
+R3,14,C,llm_spec,off,coq,Ella da agua al perro.,Ha'e ome'ẽ y jaguape.,v3-208,1.0,exact
+R3,15,C,llm_spec,off,coq,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñáme.,v3-076,1.0,exact
+R3,16,C,llm_spec,off,coq,Nosotros prestamos un bolígrafo al niño.,Ñande rojapo peteĩ kuatiahaipyre mitãme.,v3-023,0.0,exact
+R3,17,D,llm_spec,off,coq,Yo busco al niño.,Che aheka mitãme.,v3-196,1.0,exact
+R3,18,D,llm_spec,off,coq,Ella busca el libro.,Ha'e oheka kuatiañe'ẽ.,v3-165,1.0,exact
+R3,19,E,llm_spec,off,coq,Yo te veo.,ahecha ndéve,v3-104,0.0,exact
+R3,20,E,llm_spec,off,coq,Él me escucha.,Che rendúta.,v3-129,0.0,exact
+R3,21,E,llm_spec,off,coq,Ella nos ve.,Ha'e orenderecha.,v3-016,0.0,exact
+R3,22,F,llm_spec,off,coq,Él no llega hoy.,Ndoúri ko árape.,v3-114,0.0,exact
+R3,23,F,llm_spec,off,coq,Nadie llega.,avave ndou,v3-071,0.0,exact
+R3,24,F,llm_spec,off,coq,No tengo nada.,Ndaipóri mba'eve chéve.,v3-201,0.0,exact
+R3,25,F,llm_spec,off,coq,Nadie come pan.,avave ho'u mbujape.,v3-185,0.0,exact
+R3,26,G,llm_spec,off,coq,¿Comes pan?,¿Remba'úpa pan?,v3-046,0.0,exact
+R3,27,G,llm_spec,off,coq,¿Tienes un perro?,¿Reguerekópa peteĩ jagua?,v3-158,1.0,exact
+R3,28,H,llm_spec,off,coq,Come pan.,Eju ho'u pan.,v3-036,1.0,exact
+R3,29,H,llm_spec,off,coq,Lee el libro.,Ereo peteĩ kuatiañe'ẽ.,v3-204,0.0,exact
+R3,30,H,llm_spec,off,coq,Camina.,eho,v3-062,0.0,exact
+R3,31,I,llm_spec,off,coq,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,llm_spec,off,coq,No comas pan.,Ani re'u pan.,v3-035,1.0,exact
+R3,33,J,llm_spec,off,coq,Él abre esa puerta.,Ha'e ojepe'a pe okẽ.,v3-037,0.0,exact
+R3,34,J,llm_spec,off,coq,Tú tienes un perro grande.,Nde rejapóta peteĩ jagua guasu.,v3-051,0.0,exact
+R3,35,J,llm_spec,off,coq,Yo leo un libro azul.,Amo peteĩ kuatiañe'ẽ hovy.,v3-179,0.0,exact
+R3,36,J,llm_spec,off,coq,Yo tengo dos perros.,Che arekóta mokõi jagua.,v3-057,0.0,exact
+R3,37,J,llm_spec,off,coq,Ella compra tres libros.,Ha'e ojogua mbohapy kuatiañe'ẽ.,v3-145,1.0,exact
+R3,38,J,llm_spec,off,coq,Yo veo los perros.,Che ahecha umi jagua.,v3-043,1.0,exact
+R3,39,J,llm_spec,off,coq,Ella lee los libros.,Ha'e omoñe'ẽ umi lívro kuéra.,v3-118,0.0,exact
+R3,40,J,llm_spec,off,coq,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ ra'anga.,v3-058,0.0,exact
+R3,41,K,llm_spec,off,coq,Yo comeré pan.,Che ho'úta pan.,v3-044,0.0,exact
+R3,42,K,llm_spec,off,coq,Tú llegarás hoy.,reju ko árape.,v3-060,0.0,exact
+R3,43,K,llm_spec,off,coq,Él está por llegar.,Oĩta.,v3-127,0.0,exact
+R3,44,L,llm_spec,off,coq,Él es mi amigo.,che angirũ,v3-203,0.0,exact
+R3,45,L,llm_spec,off,coq,Ella es mi amiga.,che angirũ,v3-152,0.0,exact
+R3,46,L,llm_spec,off,coq,Este libro es mío.,Ko aranduka che mba'e.,v3-040,1.0,exact
+R3,47,M,llm_spec,off,coq,Yo duermo y tú caminas.,Che ake ha nde reguata.,v3-019,1.0,exact
+R3,48,M,llm_spec,off,coq,Yo trabajo para que tú comas pan.,Aikuaa hağua nde ho'u pan.,v3-041,0.0,exact
+R3,49,M,llm_spec,off,coq,"Cuando yo llego, ella duerme.","Che ahávo, ha'e oke.",v3-110,0.0,exact
+R3,50,M,llm_spec,off,coq,Yo como pan antes de que él llegue.,Che ha'u mbujape oju mboyve.,v3-183,0.0,exact
+R3,1,A,llm_verifier,off,none,Ella camina.,Oguata.,v3-116,1.0,exact
+R3,2,A,llm_verifier,off,none,Ustedes bailan.,Pejepota.,v3-130,0.0,exact
+R3,3,A,llm_verifier,off,none,Ellos juegan.,Ha'ekuéra oñembosarái.,v3-109,1.0,exact
+R3,4,A,llm_verifier,off,none,Yo vivo aquí.,Che aiko ko'ápe.,v3-111,1.0,exact
+R3,5,A,llm_verifier,off,none,Ella duerme.,Okué.,v3-173,0.0,exact
+R3,6,A,llm_verifier,off,none,Nosotros jugamos.,Ñande jajukáta.,v3-102,0.0,exact
+R3,7,A,llm_verifier,off,none,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,llm_verifier,off,none,Yo como pan.,Che ha'u pan.,v3-072,1.0,exact
+R3,9,B,llm_verifier,off,none,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,llm_verifier,off,none,Nosotros compramos pan.,Ore rojogua pan.,v3-093,1.0,exact
+R3,11,B,llm_verifier,off,none,Yo escucho música.,Ahendu purahéi.,v3-147,1.0,exact
+R3,12,B,llm_verifier,off,none,Ella tiene un perro.,Ha'e oguereko peteĩ jagua.,v3-151,1.0,exact
+R3,13,B,llm_verifier,off,none,Él abre la puerta.,Ha pe'a okẽ.,v3-176,0.0,exact
+R3,14,C,llm_verifier,off,none,Ella da agua al perro.,Ha'e ome'ẽ y jaguape.,v3-208,1.0,exact
+R3,15,C,llm_verifier,off,none,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñáme.,v3-076,1.0,exact
+R3,16,C,llm_verifier,off,none,Nosotros prestamos un bolígrafo al niño.,Ñame'ẽ peteĩ haiha mitãme.,v3-178,1.0,exact
+R3,17,D,llm_verifier,off,none,Yo busco al niño.,Che aheka mitãmi.,v3-115,0.0,exact
+R3,18,D,llm_verifier,off,none,Ella busca el libro.,Ha’e oheka pe aranduka.,v3-137,1.0,exact
+R3,19,E,llm_verifier,off,none,Yo te veo.,Che ahecha ndéve.,v3-001,0.0,exact
+R3,20,E,llm_verifier,off,none,Él me escucha.,Che añehendu.,v3-069,0.0,exact
+R3,21,E,llm_verifier,off,none,Ella nos ve.,Rorohecha.,v3-052,0.0,exact
+R3,22,F,llm_verifier,off,none,Él no llega hoy.,Ndoĝuahẽi ko árape.,v3-070,1.0,exact
+R3,23,F,llm_verifier,off,none,Nadie llega.,Ndojehói avave.,v3-099,0.0,exact
+R3,24,F,llm_verifier,off,none,No tengo nada.,Ndaipóri mba'eve.,v3-077,0.0,exact
+R3,25,F,llm_verifier,off,none,Nadie come pan.,Ndoikuaái mba'éichapa.,v3-034,0.0,exact
+R3,26,G,llm_verifier,off,none,¿Comes pan?,Ndépa ho'u pan?,v3-108,1.0,exact
+R3,27,G,llm_verifier,off,none,¿Tienes un perro?,¿Reguerekópa peteĩ jagua?,v3-158,1.0,exact
+R3,28,H,llm_verifier,off,none,Come pan.,Ho'u pan.,v3-042,1.0,exact
+R3,29,H,llm_verifier,off,none,Lee el libro.,Emoñe'ẽ pe aranduka.,v3-159,1.0,exact
+R3,30,H,llm_verifier,off,none,Camina.,Che ava oguata.,v3-170,0.0,exact
+R3,31,I,llm_verifier,off,none,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,llm_verifier,off,none,No comas pan.,Ani re'u pan.,v3-035,1.0,exact
+R3,33,J,llm_verifier,off,none,Él abre esa puerta.,Ha pe okẽ.,v3-025,0.0,exact
+R3,34,J,llm_verifier,off,none,Tú tienes un perro grande.,Nde rereko peteĩ jagua guasu.,v3-020,0.0,exact
+R3,35,J,llm_verifier,off,none,Yo leo un libro azul.,Amoñe'ẽ peteĩ kuatiañe'ẽ hovy.,v3-013,1.0,exact
+R3,36,J,llm_verifier,off,none,Yo tengo dos perros.,Che aime mokõi jagua.,v3-207,0.0,exact
+R3,37,J,llm_verifier,off,none,Ella compra tres libros.,Ha'éva ojogua mbohapy kuatiañe'ẽme.,v3-187,0.0,exact
+R3,38,J,llm_verifier,off,none,Yo veo los perros.,Ahecha jagua kuéra.,v3-030,1.0,exact
+R3,39,J,llm_verifier,off,none,Ella lee los libros.,Ha'e omoñe'ẽ umi aranduka.,v3-133,1.0,exact
+R3,40,J,llm_verifier,off,none,Ella lee el libro de mi amigo.,Ha'e oroñe'ẽ che angirũ rembiapokue.,v3-022,0.0,exact
+R3,41,K,llm_verifier,off,none,Yo comeré pan.,Che ha'úta pan.,v3-146,1.0,exact
+R3,42,K,llm_verifier,off,none,Tú llegarás hoy.,Reĝaĝuáta ko árape.,v3-175,0.0,exact
+R3,43,K,llm_verifier,off,none,Él está por llegar.,Oĩma oúvo.,v3-119,0.0,exact
+R3,44,L,llm_verifier,off,none,Él es mi amigo.,Ha'e che angirũ.,v3-205,1.0,exact
+R3,45,L,llm_verifier,off,none,Ella es mi amiga.,Ha'e che angirũ.,v3-149,1.0,exact
+R3,46,L,llm_verifier,off,none,Este libro es mío.,Ko aranduka che mba'e.,v3-040,1.0,exact
+R3,47,M,llm_verifier,off,none,Yo duermo y tú caminas.,Che ake ha ndé reguata.,v3-160,1.0,exact
+R3,48,M,llm_verifier,off,none,Yo trabajo para que tú comas pan.,Aikotevẽ aikuaa hag̃ua.,v3-191,0.0,exact
+R3,49,M,llm_verifier,off,none,"Cuando yo llego, ella duerme.","Chegávo, oke.",v3-004,0.0,exact
+R3,50,M,llm_verifier,off,none,Yo como pan antes de que él llegue.,Che ha'u pan ha'e og̃uahẽ mboyve.,v3-005,1.0,exact
+R3,1,A,full,off,coq_lex,Ella camina.,Oguata.,v3-116,1.0,exact
+R3,2,A,full,off,coq_lex,Ustedes bailan.,Pendejeroky.,v3-142,0.0,exact
+R3,3,A,full,off,coq_lex,Ellos juegan.,Ha'ekuéra ñembosarái.,v3-088,0.0,exact
+R3,4,A,full,off,coq_lex,Yo vivo aquí.,Che aikove ápe.,v3-169,0.0,exact
+R3,5,A,full,off,coq_lex,Ella duerme.,Oke.,v3-073,1.0,exact
+R3,6,A,full,off,coq_lex,Nosotros jugamos.,Ñañembosarái.,v3-123,1.0,exact
+R3,7,A,full,off,coq_lex,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,full,off,coq_lex,Yo como pan.,Che ha'u mbujape.,v3-048,1.0,exact
+R3,9,B,full,off,coq_lex,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,full,off,coq_lex,Nosotros compramos pan.,Ñande jogua mbujape.,v3-061,1.0,exact
+R3,11,B,full,off,coq_lex,Yo escucho música.,Ahendu mba'epu porã.,v3-156,1.0,exact
+R3,12,B,full,off,coq_lex,Ella tiene un perro.,Jagua iñakãrapu'ã.,v3-177,1.0,exact
+R3,13,B,full,off,coq_lex,Él abre la puerta.,Oipe'a okẽ.,v3-134,1.0,exact
+R3,14,C,full,off,coq_lex,Ella da agua al perro.,Ha'e ome'ẽ y jaguape.,v3-208,1.0,exact
+R3,15,C,full,off,coq_lex,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñápe.,v3-132,0.0,exact
+R3,16,C,full,off,coq_lex,Nosotros prestamos un bolígrafo al niño.,Ñande poruka peteĩ haihára mitãme.,v3-161,1.0,exact
+R3,17,D,full,off,coq_lex,Yo busco al niño.,Che aheka mitãme.,v3-196,1.0,exact
+R3,18,D,full,off,coq_lex,Ella busca el libro.,Ha'e oheka aranduka.,v3-096,1.0,exact
+R3,19,E,full,off,coq_lex,Yo te veo.,ahecha ndéve,v3-104,0.0,exact
+R3,20,E,full,off,coq_lex,Él me escucha.,Che ahendu.,v3-174,0.0,exact
+R3,21,E,full,off,coq_lex,Ella nos ve.,Ore rehe ohecha.,v3-171,0.0,exact
+R3,22,F,full,off,coq_lex,Él no llega hoy.,Ndojehupytyi ko ára.,v3-107,1.0,exact
+R3,23,F,full,off,coq_lex,Nadie llega.,avave ndoguahẽi,v3-189,1.0,exact
+R3,24,F,full,off,coq_lex,No tengo nada.,Ndaikuaái mba'eve.,v3-083,0.0,exact
+R3,25,F,full,off,coq_lex,Nadie come pan.,avave ndokarúi mbujape.,v3-192,1.0,exact
+R3,26,G,full,off,coq_lex,¿Comes pan?,Nde re'u mbujape?,v3-039,1.0,exact
+R3,27,G,full,off,coq_lex,¿Tienes un perro?,¿Reguereko peteĩ jagua?,v3-014,1.0,exact
+R3,28,H,full,off,coq_lex,Come pan.,Ejumí mbujape rehegua.,v3-186,0.0,exact
+R3,29,H,full,off,coq_lex,Lee el libro.,Nde ndereíri aranduka.,v3-164,1.0,exact
+R3,30,H,full,off,coq_lex,Camina.,Che aguata.,v3-092,0.0,exact
+R3,31,I,full,off,coq_lex,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,full,off,coq_lex,No comas pan.,Ani re'u mbujape.,v3-066,1.0,exact
+R3,33,J,full,off,coq_lex,Él abre esa puerta.,Ha'e oipe'a pe okẽ.,v3-049,1.0,exact
+R3,34,J,full,off,coq_lex,Tú tienes un perro grande.,Nde reko peteĩ jagua guasu.,v3-194,0.0,exact
+R3,35,J,full,off,coq_lex,Yo leo un libro azul.,Che aipapa peteĩ aranduka hovy.,v3-117,1.0,exact
+R3,36,J,full,off,coq_lex,Yo tengo dos perros.,Che arekóta mokõi jagua.,v3-057,0.0,exact
+R3,37,J,full,off,coq_lex,Ella compra tres libros.,Ha'e ojogua mbohapy aranduka.,v3-015,1.0,exact
+R3,38,J,full,off,coq_lex,Yo veo los perros.,Che ahecha jagua kuéra.,v3-053,1.0,exact
+R3,39,J,full,off,coq_lex,Ella lee los libros.,Ha'e omoñe'ẽ aranduka kuéra.,v3-003,1.0,exact
+R3,40,J,full,off,coq_lex,Ella lee el libro de mi amigo.,Ha'e oroñe'ẽ che angirũ arandukápe.,v3-209,1.0,exact
+R3,41,K,full,off,coq_lex,Yo comeré pan.,Che ha'úta mbujape.,v3-047,1.0,exact
+R3,42,K,full,off,coq_lex,Tú llegarás hoy.,Reju ko'ápe.,v3-028,0.0,exact
+R3,43,K,full,off,coq_lex,Él está por llegar.,Oĩta ohóvo.,v3-206,0.0,exact
+R3,44,L,full,off,coq_lex,Él es mi amigo.,che angirũ,v3-203,0.0,exact
+R3,45,L,full,off,coq_lex,Ella es mi amiga.,che angirũ,v3-152,0.0,exact
+R3,46,L,full,off,coq_lex,Este libro es mío.,Ko aranduka che mba'e.,v3-040,1.0,exact
+R3,47,M,full,off,coq_lex,Yo duermo y tú caminas.,Che ake ha nde reguata.,v3-019,1.0,exact
+R3,48,M,full,off,coq_lex,Yo trabajo para que tú comas pan.,Che amba'apo haguã re'u mbujape.,v3-195,1.0,exact
+R3,49,M,full,off,coq_lex,"Cuando yo llego, ella duerme.","Che aguahẽvo, ha'e oke.",v3-007,1.0,exact
+R3,50,M,full,off,coq_lex,Yo como pan antes de que él llegue.,Che ha'u mbujape oĝuahẽ mboyve.,v3-089,1.0,exact
+R3,1,A,llm_only,on,none,Ella camina.,Ha'e oguata.,v3-128,1.0,exact
+R3,2,A,llm_only,on,none,Ustedes bailan.,Peê pejeroky.,v3-011,1.0,exact
+R3,3,A,llm_only,on,none,Ellos juegan.,Ha'ekuéra oñembosarái.,v3-109,1.0,exact
+R3,4,A,llm_only,on,none,Yo vivo aquí.,Che aiko ko'ápe.,v3-111,1.0,exact
+R3,5,A,llm_only,on,none,Ella duerme.,Ha'e oke.,v3-059,1.0,exact
+R3,6,A,llm_only,on,none,Nosotros jugamos.,Ñande jañembosarái.,v3-157,0.0,exact
+R3,7,A,llm_only,on,none,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,llm_only,on,none,Yo como pan.,Che ha'u mbujape.,v3-048,1.0,exact
+R3,9,B,llm_only,on,none,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,llm_only,on,none,Nosotros compramos pan.,Ñande jajogua mbujape.,v3-080,1.0,exact
+R3,11,B,llm_only,on,none,Yo escucho música.,Che ahendu purahéi.,v3-126,1.0,exact
+R3,12,B,llm_only,on,none,Ella tiene un perro.,Ha'e oguereko peteĩ jagua.,v3-151,1.0,exact
+R3,13,B,llm_only,on,none,Él abre la puerta.,Ha oipe'a okê.,v3-038,0.0,exact
+R3,14,C,llm_only,on,none,Ella da agua al perro.,Ha'e ome'ẽ y jaguápe.,v3-033,1.0,exact
+R3,15,C,llm_only,on,none,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñáme.,v3-076,1.0,exact
+R3,16,C,llm_only,on,none,Nosotros prestamos un bolígrafo al niño.,Ñande jame'ẽ peteĩ bolígrafo mitãme.,v3-074,0.0,exact
+R3,17,D,llm_only,on,none,Yo busco al niño.,Che aheka mitãme.,v3-196,1.0,exact
+R3,18,D,llm_only,on,none,Ella busca el libro.,Ha'e oheka pe aranduka.,v3-031,1.0,exact
+R3,19,E,llm_only,on,none,Yo te veo.,Che rohecha.,v3-056,1.0,exact
+R3,20,E,llm_only,on,none,Él me escucha.,Ha'e che rendu.,v3-095,1.0,exact
+R3,21,E,llm_only,on,none,Ella nos ve.,Ha'e ñande ohecha.,v3-210,0.0,exact
+R3,22,F,llm_only,on,none,Él no llega hoy.,Ndojuahẽi ko árape.,v3-097,0.0,exact
+R3,23,F,llm_only,on,none,Nadie llega.,Avave ndoguahẽi.,v3-094,1.0,exact
+R3,24,F,llm_only,on,none,No tengo nada.,Ndarekói mba'eve.,v3-085,0.0,exact
+R3,25,F,llm_only,on,none,Nadie come pan.,Avave ndo'úi pan.,v3-166,1.0,exact
+R3,26,G,llm_only,on,none,¿Comes pan?,¿Re'úpa mbujape?,v3-122,0.0,exact
+R3,27,G,llm_only,on,none,¿Tienes un perro?,¿Reguerekópa peteĩ jagua?,v3-158,1.0,exact
+R3,28,H,llm_only,on,none,Come pan.,Ekaru mbujape.,v3-139,1.0,exact
+R3,29,H,llm_only,on,none,Lee el libro.,Emoñe'ẽ pe aranduka.,v3-159,1.0,exact
+R3,30,H,llm_only,on,none,Camina.,Eguata.,v3-079,1.0,exact
+R3,31,I,llm_only,on,none,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,llm_only,on,none,No comas pan.,Ani re'u mbujape.,v3-066,1.0,exact
+R3,33,J,llm_only,on,none,Él abre esa puerta.,Ha'e oipe'a pe okẽ.,v3-049,1.0,exact
+R3,34,J,llm_only,on,none,Tú tienes un perro grande.,Nde reguereko peteĩ jagua guasu.,v3-021,1.0,exact
+R3,35,J,llm_only,on,none,Yo leo un libro azul.,Amoñe'ẽ peteĩ aranduka hovy.,v3-193,1.0,exact
+R3,36,J,llm_only,on,none,Yo tengo dos perros.,Che areko mokõi jagua.,v3-032,1.0,exact
+R3,37,J,llm_only,on,none,Ella compra tres libros.,Ha'e ojogua mbohapy kuatiañe'ẽ.,v3-145,1.0,exact
+R3,38,J,llm_only,on,none,Yo veo los perros.,Ahecha jagua kuéra.,v3-030,1.0,exact
+R3,39,J,llm_only,on,none,Ella lee los libros.,Ha'e omoñe'ẽ umi aranduka.,v3-133,1.0,exact
+R3,40,J,llm_only,on,none,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ kuatiañe'ẽ.,v3-009,1.0,exact
+R3,41,K,llm_only,on,none,Yo comeré pan.,Che a'úta pan.,v3-008,0.0,exact
+R3,42,K,llm_only,on,none,Tú llegarás hoy.,Reguahẽta ko árape.,v3-181,1.0,exact
+R3,43,K,llm_only,on,none,Él está por llegar.,Oĩ oúvo.,v3-065,0.0,exact
+R3,44,L,llm_only,on,none,Él es mi amigo.,Ha'e che angirũ.,v3-205,1.0,exact
+R3,45,L,llm_only,on,none,Ella es mi amiga.,Ha'e che angirũ.,v3-149,1.0,exact
+R3,46,L,llm_only,on,none,Este libro es mío.,Ko aranduka che mba'e.,v3-040,1.0,exact
+R3,47,M,llm_only,on,none,Yo duermo y tú caminas.,Che ake ha nde reguata.,v3-019,1.0,exact
+R3,48,M,llm_only,on,none,Yo trabajo para que tú comas pan.,Che amba'apo nde re'u hag̃ua pan.,v3-084,0.0,exact
+R3,49,M,llm_only,on,none,"Cuando yo llego, ella duerme.","Che aguahẽvo, ha'e oke.",v3-007,1.0,exact
+R3,50,M,llm_only,on,none,Yo como pan antes de que él llegue.,Che ha'u pan ha'e og̃uahẽ mboyve.,v3-005,1.0,exact
+R3,1,A,llm_spec,on,coq,Ella camina.,Ha'e oguata.,v3-128,1.0,exact
+R3,2,A,llm_spec,on,coq,Ustedes bailan.,Peẽ pejeroky.,v3-155,1.0,exact
+R3,3,A,llm_spec,on,coq,Ellos juegan.,Ha'ekuéra oñembosarái.,v3-109,1.0,exact
+R3,4,A,llm_spec,on,coq,Yo vivo aquí.,Che aiko ko'ápe.,v3-111,1.0,exact
+R3,5,A,llm_spec,on,coq,Ella duerme.,Ha'e oke.,v3-059,1.0,exact
+R3,6,A,llm_spec,on,coq,Nosotros jugamos.,Ñande ñañembosarái.,v3-162,1.0,exact
+R3,7,A,llm_spec,on,coq,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,llm_spec,on,coq,Yo como pan.,Che a'u mbujape.,v3-045,0.0,exact
+R3,9,B,llm_spec,on,coq,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,llm_spec,on,coq,Nosotros compramos pan.,Ñande jajogua mbujape.,v3-080,1.0,exact
+R3,11,B,llm_spec,on,coq,Yo escucho música.,Che ahendu purahéi.,v3-126,1.0,exact
+R3,12,B,llm_spec,on,coq,Ella tiene un perro.,Ha'e oguereko peteĩ jagua.,v3-151,1.0,exact
+R3,13,B,llm_spec,on,coq,Él abre la puerta.,Ha'e oipe'a okẽ.,v3-090,1.0,exact
+R3,14,C,llm_spec,on,coq,Ella da agua al perro.,Ha'e ome'ẽ y jaguápe.,v3-033,1.0,exact
+R3,15,C,llm_spec,on,coq,Él muestra un libro a la niña.,Ha'e ohechauka peteĩ aranduka kuñataĩme.,v3-199,0.0,exact
+R3,16,C,llm_spec,on,coq,Nosotros prestamos un bolígrafo al niño.,Ore rome'ẽ peteĩ haiha mitãme.,v3-100,1.0,exact
+R3,17,D,llm_spec,on,coq,Yo busco al niño.,Che aheka mitã.,v3-184,0.0,exact
+R3,18,D,llm_spec,on,coq,Ella busca el libro.,Ha'e oheka aranduka.,v3-096,1.0,exact
+R3,19,E,llm_spec,on,coq,Yo te veo.,Che rohecha.,v3-056,1.0,exact
+R3,20,E,llm_spec,on,coq,Él me escucha.,Ha'e che rendu.,v3-095,1.0,exact
+R3,21,E,llm_spec,on,coq,Ella nos ve.,Ha'e ñánde rehecha.,v3-148,1.0,exact
+R3,22,F,llm_spec,on,coq,Él no llega hoy.,Ha'e ndog̃uahẽi ko árape.,v3-120,1.0,exact
+R3,23,F,llm_spec,on,coq,Nadie llega.,Avave ndoguahẽi.,v3-094,1.0,exact
+R3,24,F,llm_spec,on,coq,No tengo nada.,Ndaigueréi mba'eve.,v3-082,0.0,exact
+R3,25,F,llm_spec,on,coq,Nadie come pan.,Avave ndo'úi mbujape.,v3-135,1.0,exact
+R3,26,G,llm_spec,on,coq,¿Comes pan?,¿Re'úpa mbujape?,v3-122,0.0,exact
+R3,27,G,llm_spec,on,coq,¿Tienes un perro?,¿Reguereko piko peteĩ jagua?,v3-086,1.0,exact
+R3,28,H,llm_spec,on,coq,Come pan.,E'u mbujape.,v3-131,1.0,exact
+R3,29,H,llm_spec,on,coq,Lee el libro.,Emoñe'ẽ kuatiañe'ẽ.,v3-136,1.0,exact
+R3,30,H,llm_spec,on,coq,Camina.,Eguata.,v3-079,1.0,exact
+R3,31,I,llm_spec,on,coq,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,llm_spec,on,coq,No comas pan.,Ani re'u mbujape.,v3-066,1.0,exact
+R3,33,J,llm_spec,on,coq,Él abre esa puerta.,Ha'e oipe'a pe okẽ.,v3-049,1.0,exact
+R3,34,J,llm_spec,on,coq,Tú tienes un perro grande.,Nde reguereko peteĩ jagua guasu.,v3-021,1.0,exact
+R3,35,J,llm_spec,on,coq,Yo leo un libro azul.,Che amoñe'ẽ peteĩ aranduka hovy.,v3-002,1.0,exact
+R3,36,J,llm_spec,on,coq,Yo tengo dos perros.,Che mokõi jagua.,v3-027,0.0,exact
+R3,37,J,llm_spec,on,coq,Ella compra tres libros.,Ha'e ojogua mbohapy aranduka.,v3-015,1.0,exact
+R3,38,J,llm_spec,on,coq,Yo veo los perros.,Che ahecha jaguakuéra.,v3-140,1.0,exact
+R3,39,J,llm_spec,on,coq,Ella lee los libros.,Ha'e omoñe'ẽ aranduka kuéra.,v3-003,1.0,exact
+R3,40,J,llm_spec,on,coq,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ ikuatiañe'ẽ.,v3-054,1.0,exact
+R3,41,K,llm_spec,on,coq,Yo comeré pan.,Che ha'úta mbujape.,v3-047,1.0,exact
+R3,42,K,llm_spec,on,coq,Tú llegarás hoy.,Nde reguahẽta ko árape.,v3-121,1.0,exact
+R3,43,K,llm_spec,on,coq,Él está por llegar.,Ha'e oĝuahẽmbota.,v3-125,1.0,exact
+R3,44,L,llm_spec,on,coq,Él es mi amigo.,Ha'e che angirũ.,v3-205,1.0,exact
+R3,45,L,llm_spec,on,coq,Ella es mi amiga.,Ha'e che angirũ.,v3-149,1.0,exact
+R3,46,L,llm_spec,on,coq,Este libro es mío.,Ko aranduka ha'e che mba'e.,v3-068,1.0,exact
+R3,47,M,llm_spec,on,coq,Yo duermo y tú caminas.,Che ake ha nde reguata.,v3-019,1.0,exact
+R3,48,M,llm_spec,on,coq,Yo trabajo para que tú comas pan.,Che amba'apo nde re'u mbujape haguã.,v3-163,0.0,exact
+R3,49,M,llm_spec,on,coq,"Cuando yo llego, ella duerme.","Che aju jave, ha'e oke.",v3-067,0.0,exact
+R3,50,M,llm_spec,on,coq,Yo como pan antes de que él llegue.,Che ha'u mbujape ha'e og̃uahẽ mboyve.,v3-182,1.0,exact
+R3,1,A,llm_verifier,on,none,Ella camina.,Ha'e oguata.,v3-128,1.0,exact
+R3,2,A,llm_verifier,on,none,Ustedes bailan.,Pejeroky.,v3-098,1.0,exact
+R3,3,A,llm_verifier,on,none,Ellos juegan.,Ha'ekuéra oñembosarái.,v3-109,1.0,exact
+R3,4,A,llm_verifier,on,none,Yo vivo aquí.,Che aiko ko'ápe.,v3-111,1.0,exact
+R3,5,A,llm_verifier,on,none,Ella duerme.,Ha'e oke.,v3-059,1.0,exact
+R3,6,A,llm_verifier,on,none,Nosotros jugamos.,Ñande jañembosarái vakapipopo.,v3-168,0.0,exact
+R3,7,A,llm_verifier,on,none,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,llm_verifier,on,none,Yo como pan.,Che ha'u mbujape.,v3-048,1.0,exact
+R3,9,B,llm_verifier,on,none,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,llm_verifier,on,none,Nosotros compramos pan.,Ñande jajogua mbujape.,v3-080,1.0,exact
+R3,11,B,llm_verifier,on,none,Yo escucho música.,Che ahendu purahéi.,v3-126,1.0,exact
+R3,12,B,llm_verifier,on,none,Ella tiene un perro.,Ha'e oguereko peteĩ jagua.,v3-151,1.0,exact
+R3,13,B,llm_verifier,on,none,Él abre la puerta.,Ha oipe'a okê.,v3-038,0.0,exact
+R3,14,C,llm_verifier,on,none,Ella da agua al perro.,Ha'e ome'ẽ y jaguápe.,v3-033,1.0,exact
+R3,15,C,llm_verifier,on,none,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñáme.,v3-076,1.0,exact
+R3,16,C,llm_verifier,on,none,Nosotros prestamos un bolígrafo al niño.,Ñande jame'ẽ jateĩ bolígrafo mitãme.,v3-010,0.0,exact
+R3,17,D,llm_verifier,on,none,Yo busco al niño.,Che aheka mitãme.,v3-196,1.0,exact
+R3,18,D,llm_verifier,on,none,Ella busca el libro.,Ha'e oheka pe aranduka.,v3-031,1.0,exact
+R3,19,E,llm_verifier,on,none,Yo te veo.,Che rohecha.,v3-056,1.0,exact
+R3,20,E,llm_verifier,on,none,Él me escucha.,Ha'e he'i ahendúha.,v3-101,0.0,exact
+R3,21,E,llm_verifier,on,none,Ella nos ve.,Ha'e ñande ohecha.,v3-210,0.0,exact
+R3,22,F,llm_verifier,on,none,Él no llega hoy.,Ha'e ndojuahẽi ko árape.,v3-197,0.0,exact
+R3,23,F,llm_verifier,on,none,Nadie llega.,Avave ndoguahẽi.,v3-094,1.0,exact
+R3,24,F,llm_verifier,on,none,No tengo nada.,Ndarekói mba'eve.,v3-085,0.0,exact
+R3,25,F,llm_verifier,on,none,Nadie come pan.,Avave ndo'úi pan.,v3-166,1.0,exact
+R3,26,G,llm_verifier,on,none,¿Comes pan?,¿Re'úpa mbujape?,v3-122,0.0,exact
+R3,27,G,llm_verifier,on,none,¿Tienes un perro?,¿Reguerekópa peteĩ jagua?,v3-158,1.0,exact
+R3,28,H,llm_verifier,on,none,Come pan.,Ekaru mbujape.,v3-139,1.0,exact
+R3,29,H,llm_verifier,on,none,Lee el libro.,Emoñe'ẽ pe aranduka.,v3-159,1.0,exact
+R3,30,H,llm_verifier,on,none,Camina.,Eguata.,v3-079,1.0,exact
+R3,31,I,llm_verifier,on,none,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,llm_verifier,on,none,No comas pan.,Ani re'u mbujape.,v3-066,1.0,exact
+R3,33,J,llm_verifier,on,none,Él abre esa puerta.,Ha'e oipe'a pe okẽ.,v3-049,1.0,exact
+R3,34,J,llm_verifier,on,none,Tú tienes un perro grande.,Nde reguereko peteĩ jagua guasu.,v3-021,1.0,exact
+R3,35,J,llm_verifier,on,none,Yo leo un libro azul.,Amoñe'ẽ peteĩ aranduka hovy.,v3-193,1.0,exact
+R3,36,J,llm_verifier,on,none,Yo tengo dos perros.,Che areko mokõi jagua.,v3-032,1.0,exact
+R3,37,J,llm_verifier,on,none,Ella compra tres libros.,Ha'e ojogua mbohapy kuatiañe'ẽ.,v3-145,1.0,exact
+R3,38,J,llm_verifier,on,none,Yo veo los perros.,Ahecha jagua kuéra.,v3-030,1.0,exact
+R3,39,J,llm_verifier,on,none,Ella lee los libros.,Ha'e omoñe'ẽ umi aranduka.,v3-133,1.0,exact
+R3,40,J,llm_verifier,on,none,Ella lee el libro de mi amigo.,Romoñe'ẽ che angirũ kuatiañe'ẽ.,v3-154,1.0,exact
+R3,41,K,llm_verifier,on,none,Yo comeré pan.,Che a'úta pan.,v3-008,0.0,exact
+R3,42,K,llm_verifier,on,none,Tú llegarás hoy.,Reguahẽta ko árape.,v3-181,1.0,exact
+R3,43,K,llm_verifier,on,none,Él está por llegar.,Oĩ oúvo.,v3-065,0.0,exact
+R3,44,L,llm_verifier,on,none,Él es mi amigo.,Ha'e che angirũ.,v3-205,1.0,exact
+R3,45,L,llm_verifier,on,none,Ella es mi amiga.,Ha'e che angirũ.,v3-149,1.0,exact
+R3,46,L,llm_verifier,on,none,Este libro es mío.,Ko aranduka che mba'e.,v3-040,1.0,exact
+R3,47,M,llm_verifier,on,none,Yo duermo y tú caminas.,Che ake ha nde reguata.,v3-019,1.0,exact
+R3,48,M,llm_verifier,on,none,Yo trabajo para que tú comas pan.,Che amba'apo nde re'u hag̃ua pan.,v3-084,0.0,exact
+R3,49,M,llm_verifier,on,none,"Cuando yo llego, ella duerme.","Che aguahẽvo, ha'e oke.",v3-007,1.0,exact
+R3,50,M,llm_verifier,on,none,Yo como pan antes de que él llegue.,Che ha'u pan ha'e og̃uahẽ mboyve.,v3-005,1.0,exact
+R3,1,A,full,on,coq_lex,Ella camina.,Ha'e oguata.,v3-128,1.0,exact
+R3,2,A,full,on,coq_lex,Ustedes bailan.,Peẽ pejeroky.,v3-155,1.0,exact
+R3,3,A,full,on,coq_lex,Ellos juegan.,Ha'ekuéra oñembosarái.,v3-109,1.0,exact
+R3,4,A,full,on,coq_lex,Yo vivo aquí.,Che aiko ápe.,v3-063,1.0,exact
+R3,5,A,full,on,coq_lex,Ella duerme.,Ha'e oke.,v3-059,1.0,exact
+R3,6,A,full,on,coq_lex,Nosotros jugamos.,Ñande ñañembosarái.,v3-162,1.0,exact
+R3,7,A,full,on,coq_lex,Ustedes corren.,Peẽ peñani.,v3-075,1.0,exact
+R3,8,B,full,on,coq_lex,Yo como pan.,Che ha'u mbujape.,v3-048,1.0,exact
+R3,9,B,full,on,coq_lex,Él lee un libro.,Ha'e omoñe'ẽ peteĩ aranduka.,v3-081,1.0,exact
+R3,10,B,full,on,coq_lex,Nosotros compramos pan.,Ñande jajogua mbujape.,v3-080,1.0,exact
+R3,11,B,full,on,coq_lex,Yo escucho música.,Che ahendu mba'epu porã.,v3-190,1.0,exact
+R3,12,B,full,on,coq_lex,Ella tiene un perro.,Ha'e oguereko peteĩ jagua.,v3-151,1.0,exact
+R3,13,B,full,on,coq_lex,Él abre la puerta.,Ha'e oipe'a okẽ.,v3-090,1.0,exact
+R3,14,C,full,on,coq_lex,Ella da agua al perro.,Ha'e ome'ẽ y jaguápe.,v3-033,1.0,exact
+R3,15,C,full,on,coq_lex,Él muestra un libro a la niña.,Ha'e ohechauka peteĩ aranduka mitãkuñáme.,v3-167,1.0,exact
+R3,16,C,full,on,coq_lex,Nosotros prestamos un bolígrafo al niño.,Ore roiporuka roteĩ haiha mitãme.,v3-138,1.0,exact
+R3,17,D,full,on,coq_lex,Yo busco al niño.,Che aheka mitã.,v3-184,0.0,exact
+R3,18,D,full,on,coq_lex,Ella busca el libro.,Ha'e oheka aranduka.,v3-096,1.0,exact
+R3,19,E,full,on,coq_lex,Yo te veo.,Che rohecha.,v3-056,1.0,exact
+R3,20,E,full,on,coq_lex,Él me escucha.,"Che rendu, ha'e.",v3-153,1.0,exact
+R3,21,E,full,on,coq_lex,Ella nos ve.,Ñanderecha.,v3-141,1.0,exact
+R3,22,F,full,on,coq_lex,Él no llega hoy.,Ha'e ndoguahẽi ko ára.,v3-200,1.0,exact
+R3,23,F,full,on,coq_lex,Nadie llega.,Avave ndoguahẽi.,v3-094,1.0,exact
+R3,24,F,full,on,coq_lex,No tengo nada.,Ndaguerekoi mba'eve.,v3-091,1.0,exact
+R3,25,F,full,on,coq_lex,Nadie come pan.,Avave ndokarúi mbujape.,v3-024,1.0,exact
+R3,26,G,full,on,coq_lex,¿Comes pan?,¿Re'u piko mbujape?,v3-055,1.0,exact
+R3,27,G,full,on,coq_lex,¿Tienes un perro?,¿Reguerekópa peteĩ jagua?,v3-158,1.0,exact
+R3,28,H,full,on,coq_lex,Come pan.,E'u mbujape.,v3-131,1.0,exact
+R3,29,H,full,on,coq_lex,Lee el libro.,Emoñe'ẽ aranduka.,v3-113,1.0,exact
+R3,30,H,full,on,coq_lex,Camina.,Eguata.,v3-079,1.0,exact
+R3,31,I,full,on,coq_lex,No corras.,Ani reñani.,v3-180,1.0,exact
+R3,32,I,full,on,coq_lex,No comas pan.,Ani rekaru mbujape.,v3-064,1.0,exact
+R3,33,J,full,on,coq_lex,Él abre esa puerta.,Ha'e oipe'a pe okẽ.,v3-049,1.0,exact
+R3,34,J,full,on,coq_lex,Tú tienes un perro grande.,Nde reguereko peteĩ jagua guasu.,v3-021,1.0,exact
+R3,35,J,full,on,coq_lex,Yo leo un libro azul.,Che amoñe'ẽ peteĩ aranduka hovy.,v3-002,1.0,exact
+R3,36,J,full,on,coq_lex,Yo tengo dos perros.,Che aguereko mokõi jagua.,v3-198,1.0,exact
+R3,37,J,full,on,coq_lex,Ella compra tres libros.,Ha'e ojogua mbohapy aranduka.,v3-015,1.0,exact
+R3,38,J,full,on,coq_lex,Yo veo los perros.,Che ahecha jaguakuéra.,v3-140,1.0,exact
+R3,39,J,full,on,coq_lex,Ella lee los libros.,Ha'e omoñe'ẽ arandukakuéra.,v3-018,1.0,exact
+R3,40,J,full,on,coq_lex,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ ijaranduka.,v3-150,1.0,exact
+R3,41,K,full,on,coq_lex,Yo comeré pan.,Che akarúta mbujape.,v3-202,1.0,exact
+R3,42,K,full,on,coq_lex,Tú llegarás hoy.,Reguahẽta ko ára.,v3-124,1.0,exact
+R3,43,K,full,on,coq_lex,Él está por llegar.,Ha'e oguahẽmbota.,v3-188,1.0,exact
+R3,44,L,full,on,coq_lex,Él es mi amigo.,Ha'e che angirũ.,v3-205,1.0,exact
+R3,45,L,full,on,coq_lex,Ella es mi amiga.,Ha'e che angirũ.,v3-149,1.0,exact
+R3,46,L,full,on,coq_lex,Este libro es mío.,Ko aranduka che mba'e.,v3-040,1.0,exact
+R3,47,M,full,on,coq_lex,Yo duermo y tú caminas.,Che ake ha nde reguata.,v3-019,1.0,exact
+R3,48,M,full,on,coq_lex,Yo trabajo para que tú comas pan.,Che amba'apo re'u mbujape haguã.,v3-006,1.0,exact
+R3,49,M,full,on,coq_lex,"Cuando yo llego, ella duerme.","Che ajúvo, ha'e oke.",v3-029,1.0,exact
+R3,50,M,full,on,coq_lex,Yo como pan antes de que él llegue.,Che a'u mbujape ha'e oguahẽ mboyve.,v3-087,0.0,exact

@@ -1,0 +1,8 @@
+﻿round,version,thinking_mode,conditions,blocks,q,df,p,low_n
+R3,y/n,both,"llm_only, llm_spec, llm_verifier, full",100,18.4,3,0.0003637175432386992,False
+R3,y/n,off,"llm_only, llm_spec, llm_verifier, full",50,15.659,3,0.0013317056229867538,False
+R3,y/n,on,"llm_only, llm_spec, llm_verifier, full",50,9.915,3,0.019300413214271544,False
+R2,lenient,enabled,"llm_only, spec_dict, full",46,12.5,2,0.0019304541362277095,False
+R2,lenient,enabled,"llm_only, spec_dict, llm_verifier, full",14,5.16,3,0.1604491360353501,True
+R2,strict,enabled,"llm_only, spec_dict, full",46,20.968,2,2.7984186708362307e-05,False
+R2,strict,enabled,"llm_only, spec_dict, llm_verifier, full",14,5.25,3,0.15437991767017145,True

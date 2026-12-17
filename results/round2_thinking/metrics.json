@@ -1,0 +1,646 @@
+{
+  "part1_systems": {
+    "llm_only": {
+      "n": 50,
+      "accepted": 21,
+      "final_wf": 21,
+      "first_attempt_parse_error": 8,
+      "final_parse_error": 8,
+      "final_predicates": {
+        "ss_transitivity_ok": 16,
+        "PARSE_ERROR": 8,
+        "ss_agree_ok": 3,
+        "cv_neg_ok": 2
+      },
+      "iterations": {
+        "1": 50
+      },
+      "mean_iterations": 1.0,
+      "changed_by_verifier": null,
+      "posthoc_only": true
+    },
+    "llm_spec": {
+      "n": 50,
+      "accepted": 24,
+      "final_wf": 24,
+      "first_attempt_parse_error": 5,
+      "final_parse_error": 5,
+      "final_predicates": {
+        "ss_transitivity_ok": 18,
+        "PARSE_ERROR": 5,
+        "cv_neg_ok": 2,
+        "ss_agree_ok": 1
+      },
+      "iterations": {
+        "1": 50
+      },
+      "mean_iterations": 1.0,
+      "changed_by_verifier": null,
+      "posthoc_only": true
+    },
+    "llm_verifier": {
+      "n": 50,
+      "accepted": 44,
+      "final_wf": 46,
+      "first_attempt_parse_error": 8,
+      "final_parse_error": 2,
+      "final_predicates": {
+        "PARSE_ERROR": 2,
+        "ss_transitivity_ok": 1,
+        "ss_agree_ok": 1
+      },
+      "iterations": {
+        "1": 21,
+        "2": 18,
+        "3": 11
+      },
+      "mean_iterations": 1.8,
+      "changed_by_verifier": 27,
+      "posthoc_only": false,
+      "unverified_final_outputs": 3
+    },
+    "full": {
+      "n": 50,
+      "accepted": 40,
+      "final_wf": 48,
+      "first_attempt_parse_error": 6,
+      "final_parse_error": 0,
+      "final_predicates": {
+        "ss_agree_ok": 2
+      },
+      "iterations": {
+        "1": 23,
+        "2": 12,
+        "3": 15
+      },
+      "mean_iterations": 1.84,
+      "changed_by_verifier": 27,
+      "posthoc_only": false,
+      "unverified_final_outputs": 10
+    }
+  },
+  "part2_systems": {
+    "llm_only": {
+      "n": 100,
+      "accepted": 26,
+      "final_wf": 26,
+      "first_attempt_parse_error": 27,
+      "final_parse_error": 27,
+      "final_predicates": {
+        "ss_agree_ok": 31,
+        "PARSE_ERROR": 27,
+        "ss_transitivity_ok": 11,
+        "cv_neg_ok": 3,
+        "COQ_ERROR": 1,
+        "ss_hierarchy_ok": 1
+      },
+      "iterations": {
+        "1": 100
+      },
+      "mean_iterations": 1.0,
+      "changed_by_verifier": null,
+      "posthoc_only": true
+    },
+    "spec_dict": {
+      "n": 100,
+      "accepted": 23,
+      "final_wf": 23,
+      "first_attempt_parse_error": 19,
+      "final_parse_error": 19,
+      "final_predicates": {
+        "ss_agree_ok": 37,
+        "PARSE_ERROR": 19,
+        "ss_transitivity_ok": 17,
+        "cv_neg_ok": 2,
+        "ss_hierarchy_ok": 1,
+        "suffixes_ordered": 1
+      },
+      "iterations": {
+        "1": 100
+      },
+      "mean_iterations": 1.0,
+      "changed_by_verifier": null,
+      "posthoc_only": true
+    },
+    "llm_verifier": {
+      "n": 100,
+      "accepted": 50,
+      "final_wf": 54,
+      "first_attempt_parse_error": 27,
+      "final_parse_error": 16,
+      "final_predicates": {
+        "ss_transitivity_ok": 18,
+        "PARSE_ERROR": 16,
+        "ss_agree_ok": 9,
+        "ss_hierarchy_ok": 3
+      },
+      "iterations": {
+        "1": 26,
+        "2": 15,
+        "3": 59
+      },
+      "mean_iterations": 2.33,
+      "changed_by_verifier": 72,
+      "posthoc_only": false,
+      "unverified_final_outputs": 42
+    },
+    "full": {
+      "n": 100,
+      "accepted": 56,
+      "final_wf": 60,
+      "first_attempt_parse_error": 19,
+      "final_parse_error": 14,
+      "final_predicates": {
+        "ss_transitivity_ok": 15,
+        "PARSE_ERROR": 14,
+        "ss_agree_ok": 9,
+        "ss_hierarchy_ok": 2
+      },
+      "iterations": {
+        "1": 23,
+        "2": 26,
+        "3": 51
+      },
+      "mean_iterations": 2.28,
+      "changed_by_verifier": 74,
+      "posthoc_only": false,
+      "unverified_final_outputs": 38
+    }
+  },
+  "part2_by_source": {
+    "everyday": {
+      "llm_only": {
+        "n": 50,
+        "accepted": 14,
+        "final_wf": 14,
+        "first_attempt_parse_error": 13,
+        "final_parse_error": 13,
+        "final_predicates": {
+          "ss_agree_ok": 15,
+          "PARSE_ERROR": 13,
+          "ss_transitivity_ok": 4,
+          "cv_neg_ok": 3,
+          "COQ_ERROR": 1
+        },
+        "iterations": {
+          "1": 50
+        },
+        "mean_iterations": 1.0,
+        "changed_by_verifier": null,
+        "posthoc_only": true
+      },
+      "spec_dict": {
+        "n": 50,
+        "accepted": 12,
+        "final_wf": 12,
+        "first_attempt_parse_error": 7,
+        "final_parse_error": 7,
+        "final_predicates": {
+          "ss_agree_ok": 20,
+          "ss_transitivity_ok": 9,
+          "PARSE_ERROR": 7,
+          "cv_neg_ok": 2
+        },
+        "iterations": {
+          "1": 50
+        },
+        "mean_iterations": 1.0,
+        "changed_by_verifier": null,
+        "posthoc_only": true
+      },
+      "llm_verifier": {
+        "n": 50,
+        "accepted": 26,
+        "final_wf": 29,
+        "first_attempt_parse_error": 13,
+        "final_parse_error": 8,
+        "final_predicates": {
+          "ss_transitivity_ok": 9,
+          "PARSE_ERROR": 8,
+          "ss_agree_ok": 3,
+          "ss_hierarchy_ok": 1
+        },
+        "iterations": {
+          "1": 14,
+          "2": 10,
+          "3": 26
+        },
+        "mean_iterations": 2.24,
+        "changed_by_verifier": 36,
+        "posthoc_only": false,
+        "unverified_final_outputs": 24
+      },
+      "full": {
+        "n": 50,
+        "accepted": 30,
+        "final_wf": 31,
+        "first_attempt_parse_error": 7,
+        "final_parse_error": 8,
+        "final_predicates": {
+          "ss_transitivity_ok": 8,
+          "PARSE_ERROR": 8,
+          "ss_agree_ok": 2,
+          "ss_hierarchy_ok": 1
+        },
+        "iterations": {
+          "1": 12,
+          "2": 15,
+          "3": 23
+        },
+        "mean_iterations": 2.22,
+        "changed_by_verifier": 38,
+        "posthoc_only": false,
+        "unverified_final_outputs": 19
+      }
+    },
+    "grammar": {
+      "llm_only": {
+        "n": 50,
+        "accepted": 12,
+        "final_wf": 12,
+        "first_attempt_parse_error": 14,
+        "final_parse_error": 14,
+        "final_predicates": {
+          "ss_agree_ok": 16,
+          "PARSE_ERROR": 14,
+          "ss_transitivity_ok": 7,
+          "ss_hierarchy_ok": 1
+        },
+        "iterations": {
+          "1": 50
+        },
+        "mean_iterations": 1.0,
+        "changed_by_verifier": null,
+        "posthoc_only": true
+      },
+      "spec_dict": {
+        "n": 50,
+        "accepted": 11,
+        "final_wf": 11,
+        "first_attempt_parse_error": 12,
+        "final_parse_error": 12,
+        "final_predicates": {
+          "ss_agree_ok": 17,
+          "PARSE_ERROR": 12,
+          "ss_transitivity_ok": 8,
+          "ss_hierarchy_ok": 1,
+          "suffixes_ordered": 1
+        },
+        "iterations": {
+          "1": 50
+        },
+        "mean_iterations": 1.0,
+        "changed_by_verifier": null,
+        "posthoc_only": true
+      },
+      "llm_verifier": {
+        "n": 50,
+        "accepted": 24,
+        "final_wf": 25,
+        "first_attempt_parse_error": 14,
+        "final_parse_error": 8,
+        "final_predicates": {
+          "ss_transitivity_ok": 9,
+          "PARSE_ERROR": 8,
+          "ss_agree_ok": 6,
+          "ss_hierarchy_ok": 2
+        },
+        "iterations": {
+          "1": 12,
+          "2": 5,
+          "3": 33
+        },
+        "mean_iterations": 2.42,
+        "changed_by_verifier": 36,
+        "posthoc_only": false,
+        "unverified_final_outputs": 18
+      },
+      "full": {
+        "n": 50,
+        "accepted": 26,
+        "final_wf": 29,
+        "first_attempt_parse_error": 12,
+        "final_parse_error": 6,
+        "final_predicates": {
+          "ss_agree_ok": 7,
+          "ss_transitivity_ok": 7,
+          "PARSE_ERROR": 6,
+          "ss_hierarchy_ok": 1
+        },
+        "iterations": {
+          "1": 11,
+          "2": 11,
+          "3": 28
+        },
+        "mean_iterations": 2.34,
+        "changed_by_verifier": 36,
+        "posthoc_only": false,
+        "unverified_final_outputs": 19
+      }
+    }
+  },
+  "round1_part1_same50": {
+    "llm_only": {
+      "n": 50,
+      "accepted": 23,
+      "final_wf": 23,
+      "first_attempt_parse_error": 9,
+      "final_parse_error": 9,
+      "final_predicates": {
+        "ss_transitivity_ok": 13,
+        "PARSE_ERROR": 9,
+        "ss_agree_ok": 3,
+        "cv_neg_ok": 2
+      },
+      "iterations": {
+        "1": 50
+      },
+      "mean_iterations": 1.0,
+      "changed_by_verifier": null,
+      "posthoc_only": true
+    },
+    "llm_spec": {
+      "n": 50,
+      "accepted": 22,
+      "final_wf": 22,
+      "first_attempt_parse_error": 11,
+      "final_parse_error": 11,
+      "final_predicates": {
+        "ss_transitivity_ok": 15,
+        "PARSE_ERROR": 11,
+        "cv_neg_ok": 2
+      },
+      "iterations": {
+        "1": 50
+      },
+      "mean_iterations": 1.0,
+      "changed_by_verifier": null,
+      "posthoc_only": true
+    },
+    "llm_verifier": {
+      "n": 50,
+      "accepted": 26,
+      "final_wf": 26,
+      "first_attempt_parse_error": 9,
+      "final_parse_error": 9,
+      "final_predicates": {
+        "ss_transitivity_ok": 10,
+        "PARSE_ERROR": 9,
+        "ss_agree_ok": 3,
+        "cv_neg_ok": 2
+      },
+      "iterations": {
+        "1": 23,
+        "2": 1,
+        "3": 26
+      },
+      "mean_iterations": 2.06,
+      "changed_by_verifier": 10,
+      "posthoc_only": false,
+      "unverified_final_outputs": 4
+    },
+    "full": {
+      "n": 50,
+      "accepted": 30,
+      "final_wf": 31,
+      "first_attempt_parse_error": 10,
+      "final_parse_error": 7,
+      "final_predicates": {
+        "ss_transitivity_ok": 9,
+        "PARSE_ERROR": 7,
+        "cv_neg_ok": 2,
+        "ss_agree_ok": 1
+      },
+      "iterations": {
+        "1": 27,
+        "2": 3,
+        "3": 20
+      },
+      "mean_iterations": 1.86,
+      "changed_by_verifier": 8,
+      "posthoc_only": false,
+      "unverified_final_outputs": 3
+    }
+  },
+  "per_run": {
+    "part1_none_thinking": {
+      "records": 50,
+      "checks": 90,
+      "parse_errors_all_checks": 15,
+      "predicates_all_checks": {
+        "ss_transitivity_ok": 24,
+        "PARSE_ERROR": 15,
+        "ss_agree_ok": 5,
+        "cv_neg_ok": 2
+      },
+      "predicates_first_attempt": {
+        "ss_transitivity_ok": 16,
+        "PARSE_ERROR": 8,
+        "ss_agree_ok": 3,
+        "cv_neg_ok": 2
+      },
+      "accepted": 44,
+      "iterations": {
+        "1": 21,
+        "2": 18,
+        "3": 11
+      },
+      "llm_calls": 96,
+      "changed_by_verifier": 27
+    },
+    "part1_coq_thinking": {
+      "records": 50,
+      "checks": 87,
+      "parse_errors_all_checks": 10,
+      "predicates_all_checks": {
+        "ss_transitivity_ok": 30,
+        "PARSE_ERROR": 10,
+        "ss_agree_ok": 3,
+        "cv_neg_ok": 2
+      },
+      "predicates_first_attempt": {
+        "ss_transitivity_ok": 18,
+        "PARSE_ERROR": 5,
+        "cv_neg_ok": 2,
+        "ss_agree_ok": 1
+      },
+      "accepted": 42,
+      "iterations": {
+        "1": 24,
+        "2": 15,
+        "3": 11
+      },
+      "llm_calls": 95,
+      "changed_by_verifier": 25
+    },
+    "part1_coq_lex_thinking": {
+      "records": 50,
+      "checks": 92,
+      "parse_errors_all_checks": 13,
+      "predicates_all_checks": {
+        "ss_transitivity_ok": 32,
+        "PARSE_ERROR": 13,
+        "ss_agree_ok": 5,
+        "cv_neg_ok": 2
+      },
+      "predicates_first_attempt": {
+        "ss_transitivity_ok": 17,
+        "PARSE_ERROR": 6,
+        "ss_agree_ok": 2,
+        "cv_neg_ok": 2
+      },
+      "accepted": 40,
+      "iterations": {
+        "1": 23,
+        "2": 12,
+        "3": 15
+      },
+      "llm_calls": 102,
+      "changed_by_verifier": 27
+    },
+    "part2_coq_lex_thinking": {
+      "records": 100,
+      "checks": 228,
+      "parse_errors_all_checks": 50,
+      "predicates_all_checks": {
+        "ss_agree_ok": 62,
+        "ss_transitivity_ok": 51,
+        "PARSE_ERROR": 50,
+        "ss_hierarchy_ok": 4,
+        "cv_neg_ok": 3,
+        "cv_mood_neg_ok": 1,
+        "suffixes_ordered": 1
+      },
+      "predicates_first_attempt": {
+        "ss_agree_ok": 37,
+        "PARSE_ERROR": 19,
+        "ss_transitivity_ok": 17,
+        "cv_neg_ok": 2,
+        "ss_hierarchy_ok": 1,
+        "suffixes_ordered": 1
+      },
+      "accepted": 56,
+      "iterations": {
+        "1": 23,
+        "2": 26,
+        "3": 51
+      },
+      "llm_calls": 272,
+      "changed_by_verifier": 74
+    },
+    "part2_none_thinking": {
+      "records": 100,
+      "checks": 233,
+      "parse_errors_all_checks": 69,
+      "predicates_all_checks": {
+        "PARSE_ERROR": 69,
+        "ss_agree_ok": 62,
+        "ss_transitivity_ok": 41,
+        "cv_neg_ok": 5,
+        "ss_hierarchy_ok": 4,
+        "COQ_ERROR": 1,
+        "cv_mood_neg_ok": 1
+      },
+      "predicates_first_attempt": {
+        "ss_agree_ok": 31,
+        "PARSE_ERROR": 27,
+        "ss_transitivity_ok": 11,
+        "cv_neg_ok": 3,
+        "COQ_ERROR": 1,
+        "ss_hierarchy_ok": 1
+      },
+      "accepted": 50,
+      "iterations": {
+        "1": 26,
+        "2": 15,
+        "3": 59
+      },
+      "llm_calls": 283,
+      "changed_by_verifier": 72
+    }
+  },
+  "call_errors": {
+    "part1_none_thinking": {
+      "calls": 96,
+      "records_with_error": 0,
+      "empty_initial_output": 0,
+      "empty_final_output": 0,
+      "reasoning_tokens": 382375,
+      "prompt_tokens": 7372,
+      "completion_tokens": 383466
+    },
+    "part1_coq_thinking": {
+      "calls": 95,
+      "records_with_error": 0,
+      "empty_initial_output": 0,
+      "empty_final_output": 0,
+      "reasoning_tokens": 616315,
+      "prompt_tokens": 627516,
+      "completion_tokens": 617405
+    },
+    "part1_coq_lex_thinking": {
+      "calls": 102,
+      "records_with_error": 0,
+      "empty_initial_output": 0,
+      "empty_final_output": 0,
+      "reasoning_tokens": 602331,
+      "prompt_tokens": 631031,
+      "completion_tokens": 603463
+    },
+    "part2_coq_lex_thinking": {
+      "calls": 272,
+      "records_with_error": 0,
+      "empty_initial_output": 0,
+      "empty_final_output": 0,
+      "reasoning_tokens": 2090650,
+      "prompt_tokens": 1274473,
+      "completion_tokens": 2096661
+    },
+    "part2_none_thinking": {
+      "calls": 283,
+      "records_with_error": 0,
+      "empty_initial_output": 0,
+      "empty_final_output": 0,
+      "reasoning_tokens": 1413393,
+      "prompt_tokens": 26053,
+      "completion_tokens": 1419310
+    }
+  },
+  "retries": {
+    "part1_none_thinking": {
+      "rerun_records": 8,
+      "calls_retried": 0,
+      "retries": 0,
+      "still_empty_after_retries": 0,
+      "loop_artifact_now": 0
+    },
+    "part1_coq_thinking": {
+      "rerun_records": 6,
+      "calls_retried": 0,
+      "retries": 0,
+      "still_empty_after_retries": 0,
+      "loop_artifact_now": 0
+    },
+    "part1_coq_lex_thinking": {
+      "rerun_records": 10,
+      "calls_retried": 0,
+      "retries": 0,
+      "still_empty_after_retries": 0,
+      "loop_artifact_now": 0
+    },
+    "part2_coq_lex_thinking": {
+      "rerun_records": 28,
+      "calls_retried": 0,
+      "retries": 0,
+      "still_empty_after_retries": 0,
+      "loop_artifact_now": 0
+    },
+    "part2_none_thinking": {
+      "rerun_records": 22,
+      "calls_retried": 0,
+      "retries": 0,
+      "still_empty_after_retries": 0,
+      "loop_artifact_now": 0
+    }
+  }
+}

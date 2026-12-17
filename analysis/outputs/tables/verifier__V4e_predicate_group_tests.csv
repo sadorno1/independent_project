@@ -1,0 +1,25 @@
+﻿round,stage,predicate,counts_by_group,test,statistic,p_raw,min_expected,p_holm,note
+R3,iteration 1,PARSE_ERROR,A=3/28; B=2/24; C=0/12; D=0/8; E=2/12; F=1/16; G=0/8; H=2/12; I=0/8; J=0/32; K=1/12; L=0/12; M=0/16,chi-square (df=12),13.383,0.3418094437210125,0.44,0.40635552552432336,chi-square approximation unreliable (expected < 5)
+R3,iteration 1,ss_agree_ok,A=0/28; B=0/24; C=3/12; D=0/8; E=0/12; F=0/16; G=1/8; H=0/12; I=0/8; J=0/32; K=0/12; L=0/12; M=1/16,chi-square (df=12),33.333,0.0008585685953812998,0.2,0.004292842976906499,chi-square approximation unreliable (expected < 5)
+R3,iteration 1,ss_transitivity_ok,A=1/28; B=0/24; C=0/12; D=0/8; E=5/12; F=1/16; G=0/8; H=1/12; I=0/8; J=1/32; K=1/12; L=0/12; M=2/16,chi-square (df=12),33.856,0.0007107857172445655,0.48,0.004264714303467393,chi-square approximation unreliable (expected < 5)
+R3,iteration 1,cv_neg_ok,A=0/28; B=0/24; C=0/12; D=0/8; E=0/12; F=0/16; G=0/8; H=1/12; I=0/8; J=0/32; K=0/12; L=0/12; M=0/16,chi-square (df=12),15.745,0.20317776276216168,0.04,0.40635552552432336,chi-square approximation unreliable (expected < 5)
+R3,iteration 1,ss_hierarchy_ok,A=0/28; B=0/24; C=0/12; D=0/8; E=1/12; F=0/16; G=0/8; H=0/12; I=0/8; J=4/32; K=0/12; L=0/12; M=0/16,chi-square (df=12),18.803,0.09338425176266618,0.2,0.28015275528799854,chi-square approximation unreliable (expected < 5)
+R3,iteration 1,ANY_FAIL,A=4/28; B=2/24; C=3/12; D=0/8; E=8/12; F=2/16; G=1/8; H=4/12; I=0/8; J=5/32; K=2/12; L=0/12; M=3/16,chi-square (df=12),31.374,0.0017271940390883034,1.36,0.0069087761563532135,chi-square approximation unreliable (expected < 5)
+R3,final,PARSE_ERROR,A=2/28; B=2/24; C=0/11; D=0/8; E=1/10; F=0/15; G=0/8; H=0/11; I=0/8; J=0/30; K=1/12; L=0/12; M=0/16,chi-square (df=12),10.17,0.6010732657348017,0.25,0.7471190110651087,chi-square approximation unreliable (expected < 5)
+R3,final,ss_agree_ok,A=0/28; B=0/24; C=1/11; D=0/8; E=0/10; F=0/15; G=0/8; H=0/11; I=0/8; J=0/30; K=0/12; L=0/12; M=1/16,chi-square (df=12),12.938,0.37355950553255435,0.08,0.7471190110651087,chi-square approximation unreliable (expected < 5)
+R3,final,ss_transitivity_ok,A=0/28; B=0/24; C=0/11; D=0/8; E=2/10; F=1/15; G=0/8; H=0/11; I=0/8; J=0/30; K=1/12; L=0/12; M=1/16,chi-square (df=12),19.138,0.08524482261796694,0.21,0.4262241130898347,chi-square approximation unreliable (expected < 5)
+R3,final,cv_neg_ok,A=0/28; B=0/24; C=0/11; D=0/8; E=0/10; F=0/15; G=0/8; H=1/11; I=0/8; J=0/30; K=0/12; L=0/12; M=0/16,chi-square (df=12),16.632,0.1639874063905694,0.04,0.6559496255622776,chi-square approximation unreliable (expected < 5)
+R3,final,ANY_FAIL,A=2/28; B=2/24; C=1/11; D=0/8; E=3/10; F=1/15; G=0/8; H=1/11; I=0/8; J=0/30; K=2/12; L=0/12; M=2/16,chi-square (df=12),15.247,0.22818566911909896,0.58,0.6845570073572969,chi-square approximation unreliable (expected < 5)
+R2,iteration 1,ss_agree_ok,everyday=35/100; grammar=33/100,Fisher exact,,0.8814129214099534,,1.0,
+R2,iteration 1,ss_transitivity_ok,everyday=13/100; grammar=15/100,Fisher exact,,0.8388810431660071,,1.0,
+R2,iteration 1,PARSE_ERROR,everyday=20/100; grammar=26/100,Fisher exact,,0.4010126814740221,,1.0,
+R2,iteration 1,cv_neg_ok,everyday=5/100; grammar=0/100,Fisher exact,,0.059383210468586585,,0.4750656837486927,
+R2,iteration 1,ss_hierarchy_ok,everyday=0/100; grammar=2/100,Fisher exact,,0.49748743718592964,,1.0,
+R2,iteration 1,suffixes_ordered,everyday=0/100; grammar=1/100,Fisher exact,,1.0,,1.0,
+R2,iteration 1,COQ_ERROR,everyday=1/100; grammar=0/100,Fisher exact,,1.0,,1.0,
+R2,iteration 1,ANY_FAIL,everyday=74/100; grammar=77/100,Fisher exact,,0.742524742007434,,1.0,
+R2,final,ss_transitivity_ok,everyday=17/100; grammar=16/100,Fisher exact,,1.0,,1.0,
+R2,final,PARSE_ERROR,everyday=16/100; grammar=14/100,Fisher exact,,0.8433408661426987,,1.0,
+R2,final,ss_agree_ok,everyday=5/100; grammar=13/100,Fisher exact,,0.08133104801460508,,0.40665524007302545,
+R2,final,ss_hierarchy_ok,everyday=2/100; grammar=3/100,Fisher exact,,1.0,,1.0,
+R2,final,ANY_FAIL,everyday=40/100; grammar=46/100,Fisher exact,,0.4752454158971638,,1.0,
