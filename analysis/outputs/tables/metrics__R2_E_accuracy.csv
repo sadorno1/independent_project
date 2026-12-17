@@ -1,0 +1,13 @@
+﻿scope,version,correct,rated,accuracy_pct,ci95_low_pct,ci95_high_pct,low_n
+overall (each output once),lenient,92,131,70.2,61.9,77.4,False
+overall (each output once),strict,59,131,45.0,36.8,53.6,False
+condition: llm_only,lenient,35,48,72.9,59.0,83.4,False
+condition: llm_only,strict,25,48,52.1,38.3,65.5,False
+condition: spec_dict,lenient,39,46,84.8,71.8,92.4,False
+condition: spec_dict,strict,29,46,63.0,48.6,75.5,False
+condition: llm_verifier,lenient,11,16,68.8,44.4,85.8,False
+condition: llm_verifier,strict,8,16,50.0,28.0,72.0,False
+condition: full,lenient,26,48,54.2,40.3,67.4,False
+condition: full,strict,10,48,20.8,11.7,34.3,False
+thinking: enabled,lenient,92,131,70.2,61.9,77.4,False
+thinking: enabled,strict,59,131,45.0,36.8,53.6,False

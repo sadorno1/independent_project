@@ -1,0 +1,6 @@
+﻿condition,sentences,sentences_with_rated_outputs,at_least_one_correct,all_correct,all_wrong
+llm_only,50,50,44,25,6
+llm_spec,50,50,45,16,5
+llm_verifier,50,50,43,25,7
+full,50,50,50,32,0
+any condition,50,50,50,11,0

@@ -1,0 +1,9 @@
+﻿condition,thinking_mode,correct,rated,accuracy_pct,ci95_low_pct,ci95_high_pct,low_n
+llm_only,off,29,50,58.0,44.2,70.6,False
+llm_only,on,40,50,80.0,67.0,88.8,False
+llm_spec,off,19,50,38.0,25.9,51.8,False
+llm_spec,on,42,50,84.0,71.5,91.7,False
+llm_verifier,off,29,50,58.0,44.2,70.6,False
+llm_verifier,on,39,50,78.0,64.8,87.2,False
+full,off,34,50,68.0,54.2,79.2,False
+full,on,48,50,96.0,86.5,98.9,False

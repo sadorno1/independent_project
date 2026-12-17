@@ -1,0 +1,11 @@
+﻿version,condition,sentences,sentences_with_rated_outputs,at_least_one_correct,all_correct,all_wrong
+lenient,llm_only,49,48,35,35,13
+lenient,spec_dict,49,46,39,39,7
+lenient,llm_verifier,49,16,11,11,5
+lenient,full,49,48,26,26,22
+lenient,any condition,49,49,49,20,0
+strict,llm_only,49,48,25,25,23
+strict,spec_dict,49,46,29,29,17
+strict,llm_verifier,49,16,8,8,8
+strict,full,49,48,10,10,38
+strict,any condition,49,49,38,6,11

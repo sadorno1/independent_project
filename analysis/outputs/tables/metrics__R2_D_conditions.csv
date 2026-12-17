@@ -1,0 +1,13 @@
+﻿comparison,version,pair_unit,pairs,acc_first_pct,first_ci95,acc_second_pct,second_ci95,diff_pp,diff_ci95_low_pp,diff_ci95_high_pp,only_first_correct,only_second_correct,mcnemar_exact_p,sentences_first_better,sentences_second_better,sentence_sign_test_p,low_n
+llm_only - spec_dict,lenient,sentence,46,73.9,59.7-84.4,84.8,71.8-92.4,-10.9,-28.6,7.8,7,12,0.3593,7,12,0.3593,False
+llm_only - llm_verifier,lenient,sentence,15,73.3,48.0-89.1,66.7,41.7-84.8,6.7,-7.0,20.8,1,0,1.0,1,0,1.0,False
+llm_only - full,lenient,sentence,47,72.3,58.2-83.1,53.2,39.2-66.7,19.1,-0.4,36.8,16,7,0.0931,16,7,0.0931,False
+spec_dict - llm_verifier,lenient,sentence,14,92.9,68.5-98.7,64.3,38.8-83.7,28.6,-5.5,55.9,5,1,0.2188,5,1,0.2188,True
+spec_dict - full,lenient,sentence,46,84.8,71.8-92.4,52.2,38.1-65.9,32.6,18.5,45.3,15,0,0.0001,15,0,0.0001,False
+llm_verifier - full,lenient,sentence,15,66.7,41.7-84.8,66.7,41.7-84.8,0.0,-24.3,24.3,2,2,1.0,2,2,1.0,False
+llm_only - spec_dict,strict,sentence,46,52.2,38.1-65.9,63.0,48.6-75.5,-10.9,-28.0,7.3,7,12,0.3593,7,12,0.3593,False
+llm_only - llm_verifier,strict,sentence,15,60.0,35.7-80.2,53.3,30.1-75.2,6.7,-5.2,18.0,1,0,1.0,1,0,1.0,False
+llm_only - full,strict,sentence,47,51.1,37.2-64.7,21.3,12.0-34.9,29.8,10.3,46.4,19,5,0.0066,19,5,0.0066,False
+spec_dict - llm_verifier,strict,sentence,14,64.3,38.8-83.7,50.0,26.8-73.2,14.3,-17.5,42.2,4,2,0.6875,4,2,0.6875,True
+spec_dict - full,strict,sentence,46,63.0,48.6-75.5,19.6,10.7-33.2,43.5,27.8,55.7,20,0,0.0,20,0,0.0,False
+llm_verifier - full,strict,sentence,15,46.7,24.8-69.9,26.7,10.9-52.0,20.0,-12.7,47.5,5,2,0.4531,5,2,0.4531,False

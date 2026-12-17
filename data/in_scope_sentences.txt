@@ -1,0 +1,100 @@
+Yo duermo.
+Tú corres.
+Él llega.
+Ella camina.
+Nosotros trabajamos.
+Nosotros llegamos.
+Ustedes bailan.
+Ellos juegan.
+Yo vivo aquí.
+Tú trabajas hoy.
+Ella duerme.
+Nosotros jugamos.
+Ellos corren.
+Ustedes corren.
+Yo como pan.
+Tú bebes agua.
+Él lee un libro.
+Ella escribe una carta.
+Nosotros compramos pan.
+Ellos ven la casa.
+Yo escucho música.
+Tú haces la tarea.
+Ella tiene un perro.
+Él abre la puerta.
+Ustedes comen pan.
+Ellos beben agua.
+Yo doy pan al niño.
+Ella da agua al perro.
+Él muestra un libro a la niña.
+Tú envías una carta a tu amigo.
+Nosotros prestamos un bolígrafo al niño.
+Ellos venden pan a la mujer.
+Yo busco al niño.
+Tú buscas a tu amigo.
+Ella busca el libro.
+Ellos buscan la puerta.
+Yo te veo.
+Yo los veo a ustedes.
+Tú me ves.
+Él me escucha.
+Ella te escucha.
+Ella nos ve.
+Yo no duermo.
+Tú no comes pan.
+Él no llega hoy.
+Nosotros no tenemos agua.
+Nadie llega.
+No tengo nada.
+Nadie come pan.
+Ella no ve nada.
+¿Comes pan?
+¿Llega él hoy?
+¿Tienes un perro?
+¿Escuchan ustedes música?
+¿Lees el libro?
+Come pan.
+Lee el libro.
+Abre la puerta.
+Camina.
+Escuchen la música.
+No corras.
+No abras la puerta.
+No comas pan.
+No bebas agua.
+Yo veo este libro.
+Él abre esa puerta.
+Ella compra aquel perro.
+Tú tienes un perro grande.
+Ella compra una casa grande.
+Yo leo un libro azul.
+Yo veo mi casa.
+Tú lees tu carta.
+Él abre su puerta.
+Yo tengo dos perros.
+Ella compra tres libros.
+Nosotros vemos cuatro casas.
+Yo veo los perros.
+Ella lee los libros.
+Yo veo la casa del niño.
+Ella lee el libro de mi amigo.
+Yo comeré pan.
+Tú llegarás hoy.
+Él está por llegar.
+Nosotros tenemos que trabajar.
+Dicen que ella duerme.
+Él ya llegó.
+Él es mi amigo.
+Ella es mi amiga.
+La casa es grande.
+El libro es azul.
+Hay agua.
+Este libro es mío.
+Yo como pan y tú bebes agua.
+Ella lee y él escribe.
+Yo duermo y tú caminas.
+Yo trabajo para que tú comas pan.
+Él llora porque tiene hambre.
+Si llegas hoy, yo como pan.
+Cuando yo llego, ella duerme.
+Yo como pan antes de que él llegue.

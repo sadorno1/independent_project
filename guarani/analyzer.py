@@ -175,8 +175,15 @@ _APOSTROPHE_VARIANTS = str.maketrans({
     "᾿": "'", "῾": "'",
 })
 
+# Nasal g: writers use g̃ (g + combining tilde, no precomposed form), or ĝ / ğ
+# as typewriter substitutes. The lexicon writes plain g (guahẽ, nasality on the
+# vowel), so all three are folded to g for lookup.
+_NASAL_G_VARIANTS = str.maketrans({"ĝ": "g", "ğ": "g"})
+
+
 def _nfc(s: str) -> str:
-    return unicodedata.normalize("NFC", s.strip().lower()).translate(_APOSTROPHE_VARIANTS)
+    s = unicodedata.normalize("NFC", s.strip().lower()).translate(_APOSTROPHE_VARIANTS)
+    return s.translate(_NASAL_G_VARIANTS).replace("g̃", "g")
 
 
 _DETILDE = str.maketrans("ãẽĩõũỹ", "aeiouy")
@@ -520,7 +527,71 @@ def _voice_attempts(after_prefix: str) -> list[tuple[Voice, Optional[Orality], s
     return attempts
 
 
+_ACUTE = "́"
+
+
+def _strip_acute(s: str) -> str:
+    """Remove acute stress marks, keeping nasal tildes (ha'úta -> ha'uta)."""
+    return unicodedata.normalize(
+        "NFC", "".join(c for c in unicodedata.normalize("NFD", s) if c != _ACUTE))
+
+
 def analyze(surface: str, enforce_orality: bool = True) -> list[ParseResult]:
+    """Verb analysis of one token.
+
+    Third-person prefixes (o-, oi-, i-/hi-, and the 3rd-person irregular
+    forms) do not mark number (§4.2.1): oguata is both "he walks" and "they
+    walk". Each 3sg reading is therefore followed by a 3pl twin. The singular
+    reading stays first, so a caller that takes parses[0] behaves as before;
+    loop.build_sentence switches to the plural twin only when the overt
+    subject is 3rd plural (Ha'ekuéra oguata). A singular or non-3rd subject
+    still gets the singular reading, so Ore oguata and Ha'e oguata hikuái are
+    rejected as before.
+    """
+    results = _analyze_sg(surface, enforce_orality)
+    out: list[ParseResult] = []
+    for r in results:
+        out.append(r)
+        cv = r.conj_verb
+        if cv.person == Person.Third and cv.number == Number.Singular:
+            out.append(replace(r, conj_verb=replace(cv, number=Number.Plural)))
+    return out
+
+
+def _analyze_sg(surface: str, enforce_orality: bool = True) -> list[ParseResult]:
+    """Verb analysis of one token, with two fallbacks when nothing parses:
+
+    1. Stress shift. Stress moves onto the syllable before a suffix and is
+       written there (ha'u + -ta -> ha'úta, reguereko + -pa -> reguerekópa),
+       but the stem in the lexicon carries no accent. Retry without the
+       acute marks.
+    2. Imperative 2sg e- (§4.10.3.1.1). e- replaces the indicative re-
+       (eguata, eipe'a, emoñe'ẽ), so a token e+X is analyzed as re+X and
+       marked Imperative.
+    """
+    results = _analyze_core(surface, enforce_orality)
+    if results:
+        return results
+    norm = _nfc(surface)
+    plain = _strip_acute(norm)
+    if plain != norm:
+        results = _analyze_core(plain, enforce_orality)
+        if results:
+            return results
+    for form in dict.fromkeys((norm, plain)):
+        if form.startswith("e") and len(form) > 2:
+            results = [
+                replace(r, conj_verb=replace(r.conj_verb, mood=Mood.Imperative), confidence="imperative_e")
+                for r in _analyze_core("r" + form, enforce_orality)
+                if r.conj_verb.person == Person.Second and r.conj_verb.number == Number.Singular
+                and r.conj_verb.polarity == Polarity.Positive
+            ]
+            if results:
+                return results
+    return []
+
+
+def _analyze_core(surface: str, enforce_orality: bool = True) -> list[ParseResult]:
     surface = _nfc(surface)
     results: list[ParseResult] = []
 
@@ -623,9 +694,19 @@ def analyze(surface: str, enforce_orality: bool = True) -> list[ParseResult]:
                             if prefix in _CHENDAL_3SG_PREFIX_TO_FORM and _CHENDAL_3SG_PREFIX_TO_FORM[prefix] != entry.chendal_3sg:
                                 continue
 
+                        transitivity = entry.transitivity if entry.transitivity is not None else Transitivity.Intransitive
+                        # Coactive mbo-/mo- is the causative of an intransitive
+                        # root, so the derived verb takes an object
+                        # (ñe'ẽ "speak" -> moñe'ẽ "read", §2.2.2.b.4).
+                        # Chendal roots are left as they are: Chendal must stay
+                        # Intransitive (cv_structure_ok), and a causativized
+                        # Chendal root inflects as Areal anyway.
+                        if (voice == Voice.Coactive and transitivity == Transitivity.Intransitive
+                                and verb_class != VerbClass.Chendal):
+                            transitivity = Transitivity.Transitive
                         verb = Verb(
                             v_class=entry.verb_class, v_orality=entry.orality, v_root=entry.word,
-                            v_transitivity=entry.transitivity if entry.transitivity is not None else Transitivity.Intransitive,
+                            v_transitivity=transitivity,
                             v_root_class=entry.root_class, v_chendal_3sg=entry.chendal_3sg,
                         )
                         cv = ConjugatedVerb(

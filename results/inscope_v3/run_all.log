@@ -1,0 +1,49 @@
+=== off_none 19:02:45
+off_none chunk 0: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_none chunk 1: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_none chunk 2: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_none chunk 3: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_none chunk 4: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+results/inscope_v3/runs/off_none.jsonl: 50 records, expected 50
+  OK
+=== off_coq 19:15:23
+off_coq chunk 0: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq chunk 1: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq chunk 2: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq chunk 3: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq chunk 4: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+results/inscope_v3/runs/off_coq.jsonl: 50 records, expected 50
+  OK
+=== off_coq_lex 19:28:37
+off_coq_lex chunk 0: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq_lex chunk 1: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq_lex chunk 2: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq_lex chunk 3: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+off_coq_lex chunk 4: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+results/inscope_v3/runs/off_coq_lex.jsonl: 50 records, expected 50
+  OK
+=== on_none 19:39:07
+on_none chunk 0: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_none chunk 1: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_none chunk 2: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_none chunk 3: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_none chunk 4: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+results/inscope_v3/runs/on_none.jsonl: 50 records, expected 50
+  OK
+=== on_coq 19:56:08
+on_coq chunk 0: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq chunk 1: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq chunk 2: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq chunk 3: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq chunk 4: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+results/inscope_v3/runs/on_coq.jsonl: 50 records, expected 50
+  OK
+=== on_coq_lex 20:12:53
+on_coq_lex chunk 0: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq_lex chunk 1: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq_lex chunk 2: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq_lex chunk 3: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+on_coq_lex chunk 4: Record check: 10 records, expected 10 sentences x 1 models = 10   OK 
+results/inscope_v3/runs/on_coq_lex.jsonl: 50 records, expected 50
+  OK
+=== done 20:42:26

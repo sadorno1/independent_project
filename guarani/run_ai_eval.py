@@ -1,19 +1,15 @@
 """
-run_eval.py
+run_ai_eval.py
 
-Entry point for running the multi-model batch evaluation.
+Batch translation + verification run (calls the DeepSeek API).
 
 Usage (run from the project root):
-    python -m guarani.run_ai_eval --sentences data/spanish_sentences.txt \
-                       --models gemini-3.6-flash deepseek-chat \
-                       --output results/eval.jsonl \
-                       --workers 4
+    python -m guarani.run_ai_eval --sentences data/in_scope_sentences.txt \
+                       --models deepseek-flash --context coq --use-lexicon \
+                       --output results/eval.jsonl --workers 3
 
 The sentences file should have one Spanish sentence per line.
 Results are written as JSONL, one record per (sentence, model) pair.
-
-After the run, use analyse_results.py to get the frequency distribution
-of failed predicates and acceptance rates per model.
 """
 
 from __future__ import annotations
@@ -37,7 +33,6 @@ from guarani.loop import (
     LLM_REGISTRY,
     EvalResult,
     make_deepseek_fn,
-    make_gemini_fn,
 )
 
 logging.basicConfig(
@@ -54,7 +49,9 @@ def load_sentences(path: str) -> list[str]:
     return sentences
 
 
-def build_llm_fns(model_names: list[str], temperature: float | None = None) -> dict:
+def build_llm_fns(model_names: list[str], temperature: float | None = None,
+                  thinking: str | None = None, max_tokens: int = 512,
+                  thinking_budget: int | None = None) -> dict:
     fns = {}
     for name in model_names:
         if name not in LLM_REGISTRY:
@@ -64,18 +61,23 @@ def build_llm_fns(model_names: list[str], temperature: float | None = None) -> d
         if name.startswith("deepseek") and not os.environ.get("DEEPSEEK_API_KEY"):
             logger.error("DEEPSEEK_API_KEY not set, skipping %s", name)
             continue
-        if name.startswith("gemini") and not os.environ.get("GEMINI_API_KEY"):
-            logger.error("GEMINI_API_KEY not set, skipping %s", name)
-            continue
-        if temperature is None:
+        if name.startswith("deepseek") and (thinking is not None or max_tokens != 512
+                                            or thinking_budget is not None):
+            # --thinking / --max-tokens given: build the fn directly so both reach
+            # every call (initial and correction). Temperature is ignored by the
+            # API when thinking is enabled.
+            kw = {} if temperature is None else {"temperature": temperature}
+            fns[name] = make_deepseek_fn(name, max_tokens=max_tokens, thinking=thinking,
+                                         thinking_budget=thinking_budget, **kw)
+        elif temperature is None:
             fns[name] = LLM_REGISTRY[name]()
         elif name.startswith("deepseek"):
             fns[name] = make_deepseek_fn(name, temperature=temperature)
-        elif name.startswith("gemini"):
-            fns[name] = make_gemini_fn(name, temperature=temperature)
         else:
             fns[name] = LLM_REGISTRY[name]()
-        logger.info("Loaded model: %s%s", name, f" (temperature={temperature})" if temperature is not None else "")
+        logger.info("Loaded model: %s%s thinking=%s max_tokens=%d", name,
+                    f" (temperature={temperature})" if temperature is not None else "",
+                    getattr(fns[name], "thinking", None), max_tokens)
     return fns
 
 
@@ -101,7 +103,19 @@ def print_summary(results: list[EvalResult]) -> None:
                 if pred is not None:
                     predicate_counts[pred] += 1
 
+        thinking = sorted({str(r.thinking) for r in model_results})
+        served_by = Counter(m for r in model_results for m in r.response_models)
+        reasoning = sum(t or 0 for r in model_results for t in r.reasoning_tokens)
+        call_errors = Counter(e for r in model_results for e in getattr(r, "call_errors", []) if e)
+
         print(f"\nModel: {model}")
+        print(f"  Thinking:        {', '.join(thinking)}")
+        print(f"  Served by:       {dict(served_by)}")
+        print(f"  Reasoning toks:  {reasoning}")
+        print(f"  Empty/truncated: {dict(call_errors) or 0}")
+        retried = sum(1 for r in model_results for k in getattr(r, "call_retries", []) if k)
+        stopped = sum(1 for r in model_results if getattr(r, "stop_reason", None))
+        print(f"  Calls retried:   {retried}; still empty after retries: {stopped}")
         print(f"  Sentences:       {n}")
         print(f"  Accepted:        {accepted}/{n} ({acceptance_rate:.1f}%)")
         print(f"  Top errors:")
@@ -116,7 +130,7 @@ def main() -> None:
     parser.add_argument("--sentences", required=True,
                         help="Path to file with one Spanish sentence per line")
     parser.add_argument("--models", nargs="+",
-                        default=["gemini-3.6-flash", "deepseek-chat"],
+                        default=["deepseek-flash"],
                         help="Model names to evaluate (space-separated)")
     parser.add_argument("--output", default="results/eval.jsonl",
                         help="Output JSONL file path")
@@ -134,9 +148,27 @@ def main() -> None:
                         help="Only run the first N sentences (useful for quick tests)")
     parser.add_argument("--context", choices=["none", "coq"], default="none",
                         help="Grammar context mode (default: none)")
+    parser.add_argument("--use-lexicon", action="store_true",
+                        help="Add a lexicon hint block (reference words) from "
+                             "data/lexicon_flat.json to the translation prompt")
     parser.add_argument("--temperature", type=float, default=None,
                         help="Override LLM sampling temperature (default: each "
-                             "model factory's own default, currently 0.3)")
+                             "model factory's own default, currently 0.3). Ignored "
+                             "by the API when thinking is enabled.")
+    parser.add_argument("--thinking", choices=["disabled", "enabled"], default=None,
+                        help="DeepSeek thinking mode, sent on every call including "
+                             "corrections (default: loop.DEEPSEEK_THINKING, i.e. "
+                             "disabled for deepseek-flash)")
+    parser.add_argument("--max-tokens", type=int, default=512,
+                        help="max_tokens per call (default: 512). With thinking "
+                             "enabled this budget also covers the reasoning tokens.")
+    parser.add_argument("--thinking-budget", type=int, default=None,
+                        help="Send thinking.budget_tokens=N (thinking enabled only). "
+                             "Default: not sent. Unverified whether DeepSeek honors it.")
+    parser.add_argument("--empty-retries", type=int, default=0,
+                        help="Retry an empty or truncated output with the same prompt up "
+                             "to N times; if it stays empty the loop stops without the "
+                             "verifier or the parse-error prompt (default: 0 = old behavior)")
     args = parser.parse_args()
 
     sentences = load_sentences(args.sentences)
@@ -144,7 +176,9 @@ def main() -> None:
         sentences = sentences[: args.limit]
         logger.info("Limited to first %d sentences", args.limit)
 
-    llm_fns = build_llm_fns(args.models, temperature=args.temperature)
+    llm_fns = build_llm_fns(args.models, temperature=args.temperature,
+                            thinking=args.thinking, max_tokens=args.max_tokens,
+                            thinking_budget=args.thinking_budget)
     if not llm_fns:
         logger.error("No valid models found. Exiting.")
         sys.exit(1)
@@ -163,11 +197,35 @@ def main() -> None:
         max_iterations=args.max_iterations,
         rate_limit_delay=args.rate_limit_delay,
         context_mode=args.context,
+        use_lexicon=args.use_lexicon,
+        empty_retries=args.empty_retries,
         **kwargs,
     )
 
     print_summary(results)
     logger.info("Results written to %s", args.output)
+
+    if not check_complete(results, sentences, list(llm_fns)):
+        sys.exit(1)
+
+
+def check_complete(results: list[EvalResult], sentences: list[str], models: list[str]) -> bool:
+    """Checks that every (sentence, model) pair produced exactly one result
+    record (a task that raises is logged and dropped by run_batch_eval) and
+    prints any missing or duplicated pair."""
+    expected = {(s, m) for s in sentences for m in models}
+    got = Counter((r.source_sentence, r.model_name) for r in results)
+    missing = sorted(expected - set(got))
+    duplicated = sorted(k for k, c in got.items() if c > 1)
+    print(f"\nRecord check: {len(results)} records, expected {len(sentences)} sentences x "
+          f"{len(models)} models = {len(expected)}")
+    for s, m in missing:
+        print(f"  MISSING [{m}] {s}")
+    for s, m in duplicated:
+        print(f"  DUPLICATE [{m}] {s}")
+    ok = not missing and not duplicated and len(results) == len(expected)
+    print("  OK" if ok else "  INCOMPLETE")
+    return ok
 
 
 if __name__ == "__main__":

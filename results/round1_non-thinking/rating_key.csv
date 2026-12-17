@@ -1,0 +1,222 @@
+﻿item_id,part,source_sentence,sentence_id,group,model_name,conditions,accepted,converged,iterations_used
+1-001,1,Yo vivo aquí.,9,A,deepseek-flash,full,full=True,full=True,full=1
+1-002,1,Yo leo un libro azul.,70,J,deepseek-flash,full,full=True,full=True,full=1
+1-003,1,Camina.,59,H,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-004,1,Yo trabajo para que tú comas pan.,96,M,deepseek-flash,full,full=True,full=True,full=2
+1-005,1,Yo leo un libro azul.,70,J,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-006,1,Nosotros prestamos un bolígrafo al niño.,31,C,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-007,1,Ella compra tres libros.,75,J,deepseek-flash,full,full=False,full=False,full=3
+1-008,1,Ella compra tres libros.,75,J,deepseek-flash,llm_only,llm_only=False,llm_only=False,llm_only=1
+1-009,1,Yo comeré pan.,81,K,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=1; llm_spec=1; llm_verifier=3; full=3
+1-010,1,No comas pan.,63,I,deepseek-flash,llm_verifier; full,llm_verifier=False; full=False,llm_verifier=False; full=False,llm_verifier=3; full=3
+1-011,1,Ella nos ve.,42,E,deepseek-flash,full,full=True,full=True,full=2
+1-012,1,Tú tienes un perro grande.,68,J,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-013,1,Ella lee los libros.,78,J,deepseek-flash,llm_only; llm_spec,llm_only=False; llm_spec=False,llm_only=False; llm_spec=False,llm_only=1; llm_spec=1
+1-014,1,Yo busco al niño.,33,D,deepseek-flash,llm_only,llm_only=False,llm_only=False,llm_only=1
+1-015,1,Nosotros compramos pan.,19,B,deepseek-flash,llm_only; llm_verifier; full,llm_only=False; llm_verifier=False; full=False,llm_only=False; llm_verifier=False; full=False,llm_only=1; llm_verifier=3; full=3
+1-016,1,¿Tienes un perro?,53,G,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-017,1,Ella lee los libros.,78,J,deepseek-flash,llm_verifier,llm_verifier=False,llm_verifier=False,llm_verifier=3
+1-018,1,Él abre esa puerta.,66,J,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-019,1,Nadie llega.,47,F,deepseek-flash,llm_spec; full,llm_spec=True; full=True,llm_spec=True; full=True,llm_spec=1; full=1
+1-020,1,Este libro es mío.,92,L,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-021,1,Yo vivo aquí.,9,A,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-022,1,¿Comes pan?,51,G,deepseek-flash,full,full=True,full=True,full=1
+1-023,1,Tú llegarás hoy.,82,K,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-024,1,Ella lee el libro de mi amigo.,80,J,deepseek-flash,llm_only; llm_spec; llm_verifier,llm_only=False; llm_spec=False; llm_verifier=False,llm_only=False; llm_spec=False; llm_verifier=False,llm_only=1; llm_spec=1; llm_verifier=3
+1-025,1,Yo vivo aquí.,9,A,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-026,1,Ustedes bailan.,7,A,deepseek-flash,llm_only,llm_only=False,llm_only=False,llm_only=1
+1-027,1,Él abre esa puerta.,66,J,deepseek-flash,full,full=True,full=True,full=1
+1-028,1,Ella lee el libro de mi amigo.,80,J,deepseek-flash,full,full=False,full=False,full=3
+1-029,1,Ella da agua al perro.,28,C,deepseek-flash,llm_spec; full,llm_spec=False; full=False,llm_spec=False; full=False,llm_spec=1; full=3
+1-030,1,Yo como pan antes de que él llegue.,100,M,deepseek-flash,llm_spec; full,llm_spec=True; full=True,llm_spec=True; full=True,llm_spec=1; full=1
+1-031,1,Ella tiene un perro.,23,B,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-032,1,Nadie llega.,47,F,deepseek-flash,llm_verifier,llm_verifier=True,llm_verifier=True,llm_verifier=3
+1-033,1,Él me escucha.,40,E,deepseek-flash,llm_only,llm_only=False,llm_only=False,llm_only=1
+1-034,1,Nadie llega.,47,F,deepseek-flash,llm_only,llm_only=False,llm_only=False,llm_only=1
+1-035,1,Come pan.,56,H,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-036,1,Yo te veo.,37,E,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-037,1,Come pan.,56,H,deepseek-flash,full,full=False,full=False,full=3
+1-038,1,Yo busco al niño.,33,D,deepseek-flash,llm_verifier,llm_verifier=False,llm_verifier=False,llm_verifier=3
+1-039,1,¿Comes pan?,51,G,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-040,1,Ella busca el libro.,35,D,deepseek-flash,full,full=True,full=True,full=1
+1-041,1,¿Comes pan?,51,G,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-042,1,No tengo nada.,48,F,deepseek-flash,full,full=True,full=True,full=1
+1-043,1,Tú llegarás hoy.,82,K,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-044,1,Ella tiene un perro.,23,B,deepseek-flash,llm_spec; full,llm_spec=True; full=True,llm_spec=True; full=True,llm_spec=1; full=1
+1-045,1,¿Tienes un perro?,53,G,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-046,1,Come pan.,56,H,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-047,1,Él abre la puerta.,24,B,deepseek-flash,llm_only; llm_verifier; full,llm_only=True; llm_verifier=True; full=True,llm_only=True; llm_verifier=True; full=True,llm_only=1; llm_verifier=1; full=1
+1-048,1,Yo te veo.,37,E,deepseek-flash,llm_spec; full,llm_spec=False; full=False,llm_spec=False; full=False,llm_spec=1; full=3
+1-049,1,Tú llegarás hoy.,82,K,deepseek-flash,full,full=False,full=False,full=3
+1-050,1,Yo trabajo para que tú comas pan.,96,M,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-051,1,Él abre la puerta.,24,B,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-052,1,Ellos juegan.,8,A,deepseek-flash,full,full=True,full=True,full=1
+1-053,1,Nadie come pan.,49,F,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-054,1,Lee el libro.,57,H,deepseek-flash,full,full=False,full=False,full=3
+1-055,1,Yo escucho música.,21,B,deepseek-flash,llm_only; llm_spec,llm_only=False; llm_spec=False,llm_only=False; llm_spec=False,llm_only=1; llm_spec=1
+1-056,1,Él no llega hoy.,45,F,deepseek-flash,full,full=False,full=False,full=3
+1-057,1,Yo como pan antes de que él llegue.,100,M,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-058,1,Él me escucha.,40,E,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-059,1,Ustedes bailan.,7,A,deepseek-flash,llm_spec; full,llm_spec=False; full=False,llm_spec=False; full=False,llm_spec=1; full=3
+1-060,1,Él está por llegar.,83,K,deepseek-flash,full,full=True,full=True,full=1
+1-061,1,Camina.,59,H,deepseek-flash,full,full=False,full=False,full=3
+1-062,1,No corras.,61,I,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=1; llm_spec=1; llm_verifier=3; full=3
+1-063,1,Ella busca el libro.,35,D,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-064,1,Ella nos ve.,42,E,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-065,1,Ella busca el libro.,35,D,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-066,1,Ella duerme.,11,A,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=1; llm_spec=1; llm_verifier=1; full=1
+1-067,1,Yo tengo dos perros.,74,J,deepseek-flash,llm_spec; full,llm_spec=False; full=False,llm_spec=False; full=False,llm_spec=1; full=3
+1-068,1,Él lee un libro.,17,B,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=1; llm_spec=1; llm_verifier=3; full=3
+1-069,1,Lee el libro.,57,H,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-070,1,Nadie come pan.,49,F,deepseek-flash,full,full=True,full=True,full=1
+1-071,1,Ellos juegan.,8,A,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-072,1,Yo busco al niño.,33,D,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-073,1,Él me escucha.,40,E,deepseek-flash,full,full=True,full=True,full=2
+1-074,1,Ella nos ve.,42,E,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-075,1,Nosotros jugamos.,12,A,deepseek-flash,full,full=True,full=True,full=1
+1-076,1,Él no llega hoy.,45,F,deepseek-flash,llm_only; llm_spec; llm_verifier,llm_only=False; llm_spec=False; llm_verifier=False,llm_only=False; llm_spec=False; llm_verifier=False,llm_only=1; llm_spec=1; llm_verifier=3
+1-077,1,Él está por llegar.,83,K,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-078,1,Yo duermo y tú caminas.,95,M,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=1; llm_spec=1; llm_verifier=1; full=1
+1-079,1,Tú tienes un perro grande.,68,J,deepseek-flash,full,full=True,full=True,full=1
+1-080,1,Él está por llegar.,83,K,deepseek-flash,llm_only,llm_only=False,llm_only=False,llm_only=1
+1-081,1,Yo escucho música.,21,B,deepseek-flash,llm_verifier,llm_verifier=True,llm_verifier=True,llm_verifier=2
+1-082,1,Este libro es mío.,92,L,deepseek-flash,full,full=True,full=True,full=1
+1-083,1,Él me escucha.,40,E,deepseek-flash,llm_verifier,llm_verifier=False,llm_verifier=False,llm_verifier=3
+1-084,1,Él es mi amigo.,87,L,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-085,1,Yo escucho música.,21,B,deepseek-flash,full,full=False,full=False,full=3
+1-086,1,Ella camina.,4,A,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=1; llm_spec=1; llm_verifier=1; full=1
+1-087,1,"Cuando yo llego, ella duerme.",99,M,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-088,1,Él es mi amigo.,87,L,deepseek-flash,llm_spec; full,llm_spec=True; full=True,llm_spec=True; full=True,llm_spec=1; full=1
+1-089,1,Nadie come pan.,49,F,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-090,1,Yo trabajo para que tú comas pan.,96,M,deepseek-flash,llm_verifier,llm_verifier=False,llm_verifier=False,llm_verifier=3
+1-091,1,No tengo nada.,48,F,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-092,1,Este libro es mío.,92,L,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-093,1,Ella compra tres libros.,75,J,deepseek-flash,llm_spec; llm_verifier,llm_spec=False; llm_verifier=False,llm_spec=False; llm_verifier=False,llm_spec=1; llm_verifier=3
+1-094,1,Yo leo un libro azul.,70,J,deepseek-flash,llm_only; llm_verifier,llm_only=False; llm_verifier=False,llm_only=False; llm_verifier=False,llm_only=1; llm_verifier=3
+1-095,1,Yo veo los perros.,77,J,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=1; llm_spec=1; llm_verifier=1; full=1
+1-096,1,Ella da agua al perro.,28,C,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-097,1,Camina.,59,H,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-098,1,Él está por llegar.,83,K,deepseek-flash,llm_verifier,llm_verifier=False,llm_verifier=False,llm_verifier=3
+1-099,1,Él abre esa puerta.,66,J,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-100,1,¿Tienes un perro?,53,G,deepseek-flash,full,full=True,full=True,full=1
+1-101,1,Nosotros prestamos un bolígrafo al niño.,31,C,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-102,1,Él muestra un libro a la niña.,29,C,deepseek-flash,llm_only; llm_spec; llm_verifier,llm_only=True; llm_spec=True; llm_verifier=True,llm_only=True; llm_spec=True; llm_verifier=True,llm_only=1; llm_spec=1; llm_verifier=1
+1-103,1,Ella es mi amiga.,88,L,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=1; llm_spec=1; llm_verifier=1; full=1
+1-104,1,"Cuando yo llego, ella duerme.",99,M,deepseek-flash,full,full=True,full=True,full=1
+1-105,1,Ellos juegan.,8,A,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-106,1,No tengo nada.,48,F,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+1-107,1,No comas pan.,63,I,deepseek-flash,llm_only; llm_spec,llm_only=False; llm_spec=False,llm_only=False; llm_spec=False,llm_only=1; llm_spec=1
+1-108,1,Nosotros jugamos.,12,A,deepseek-flash,llm_only; llm_spec; llm_verifier,llm_only=True; llm_spec=True; llm_verifier=True,llm_only=True; llm_spec=True; llm_verifier=True,llm_only=1; llm_spec=1; llm_verifier=1
+1-109,1,Lee el libro.,57,H,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-110,1,Yo trabajo para que tú comas pan.,96,M,deepseek-flash,llm_only,llm_only=False,llm_only=False,llm_only=1
+1-111,1,Yo tengo dos perros.,74,J,deepseek-flash,llm_only; llm_verifier,llm_only=True; llm_verifier=True,llm_only=True; llm_verifier=True,llm_only=1; llm_verifier=1
+1-112,1,Ustedes corren.,14,A,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=False; llm_spec=False; llm_verifier=False; full=False,llm_only=1; llm_spec=1; llm_verifier=3; full=3
+1-113,1,"Cuando yo llego, ella duerme.",99,M,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-114,1,Nosotros compramos pan.,19,B,deepseek-flash,llm_spec,llm_spec=False,llm_spec=False,llm_spec=1
+1-115,1,Él muestra un libro a la niña.,29,C,deepseek-flash,full,full=True,full=True,full=1
+1-116,1,Nosotros prestamos un bolígrafo al niño.,31,C,deepseek-flash,full,full=False,full=False,full=3
+1-117,1,Yo busco al niño.,33,D,deepseek-flash,full,full=True,full=True,full=1
+1-118,1,Ella lee los libros.,78,J,deepseek-flash,full,full=False,full=False,full=3
+1-119,1,Ustedes bailan.,7,A,deepseek-flash,llm_verifier,llm_verifier=True,llm_verifier=True,llm_verifier=3
+1-120,1,Yo como pan.,15,B,deepseek-flash,llm_only; llm_spec; llm_verifier; full,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=True; llm_spec=True; llm_verifier=True; full=True,llm_only=1; llm_spec=1; llm_verifier=1; full=1
+1-121,1,Tú tienes un perro grande.,68,J,deepseek-flash,llm_spec,llm_spec=True,llm_spec=True,llm_spec=1
+2-001,2,El gato duerme plácidamente en el sofá.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-002,2,¡Cuidado con ese escalón porque está flojo y puedes caer!,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-003,2,Avísame cuando salgas para esperarte abajo.,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-004,2,"Qué buena canción están pasando en la radio, sube un poco el volumen.",,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-005,2,El idioma español es rico y hermoso.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-006,2,Se me antojó un helado de chocolate con este calor.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-007,2,¡Qué frío hace afuera! Saca tu abrigo más grueso.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-008,2,Se me hace agua la boca solo de acordarme de esa comida.,,everyday,deepseek-flash,full,full=True,full=True,full=2
+2-009,2,¿Me haces el favor de firmar aquí abajo donde está la marca?,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-010,2,Ellos comprarán un auto nuevo muy pronto.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-011,2,¿Juegas básquetbol con nosotros en el parque?,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-012,2,El profesor escribe la respuesta correcta en la pizarra.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-013,2,Qué pesado está el tráfico por la avenida principal a esta hora.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-014,2,Voy a las carreras porque se me hizo muy tarde para trabajar.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-015,2,"Estoy de muy mal humor hoy, mejor no me hables mucho.",,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-016,2,La montaña alta se eleva hacia las nubes.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-017,2,Se trabó la puerta del baño y estuve encerrado un buen rato.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-018,2,Yo hago la tarea de matemáticas después de comer.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-019,2,La profesora explica la lección de gramática con claridad.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-020,2,Estudiarás más para obtener mejores calificaciones.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-021,2,El perro corre velozmente por el jardín verde.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-022,2,¿Me guardas un lugar en la fila mientras voy por un café?,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-023,2,¿Me pasas el cargador del teléfono por favor?,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-024,2,Ayer compré una camisa blanca en la tienda.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-025,2,El estudiante lee un libro interesante en la biblioteca.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-026,2,Yo salgo con mis compañeros los viernes por la noche.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-027,2,El tiempo pasó volando mientras conversábamos en el banco.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-028,2,¿Tienes un bolígrafo azul que me prestes?,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-029,2,Las ventanas grandes están cerradas por el frío.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-030,2,Él viajó a México durante las vacaciones pasadas.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-031,2,¿Puedes cambiar de estación? Esta música es muy aburrida.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-032,2,Se trabó la computadora justo cuando iba a guardar el archivo.,,everyday,deepseek-flash,full,full=True,full=True,full=3
+2-033,2,Nosotros somos estudiantes de primer año.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-034,2,Madrid es la capital de España.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-035,2,Ellos compran café caliente en la cafetería del campus.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-036,2,"Me da flojera salir hoy, prefiero quedarme en casa viendo televisión.",,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-037,2,¿Tomamos un café más tarde o estás muy ocupado?,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-038,2,¿Qué haces tú durante el fin de semana?,,grammar,deepseek-flash,full,full=True,full=True,full=2
+2-039,2,Estaba muy distraído hoy y perdí mi boleto del estacionamiento.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-040,2,¡Qué hermoso se ve el atardecer desde la azotea de este edificio!,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-041,2,Se me antojó mucho un pan dulce con chocolate caliente ahora.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-042,2,Qué bien se siente cuando por fin descansas después de una semana pesada.,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-043,2,¡Qué detalle tan amable de tu parte haberme traído el desayuno!,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-044,2,¿Conocéis vosotros esta ciudad histórica?,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-045,2,La niña canta una canción muy alegre.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-046,2,Me molesta cuando la gente llega tarde a las citas importantes.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-047,2,Yo tengo dieciocho años cumplidos.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-048,2,¿Me prestas tu bolígrafo un segundo para firmar esto?,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-049,2,Ellos hablaron con el director de la escuela.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-050,2,Yo vivía en una casa pequeña cuando era niño.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-051,2,El camino largo lleva hasta el pueblo vecino.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-052,2,El sol brilla en el cielo completamente despejado.,,grammar,deepseek-flash,full,full=True,full=True,full=2
+2-053,2,El próximo año viajaré a otro continente.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-054,2,El panadero vende pan fresco cada mañana.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-055,2,¿Me prestas algo de dinero para completar el pasaje?,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-056,2,Hace mucho frío durante las noches de invierno.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-057,2,"Me duele mucho la cabeza, creo que necesito tomar una pastilla.",,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-058,2,Tengo la curiosidad de saber qué pasó realmente en esa reunión.,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-059,2,¿Jugamos videojuegos un rato antes de cenar?,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-060,2,Mi cumpleaños es en el mes de mayo.,,grammar,deepseek-flash,full,full=True,full=True,full=2
+2-061,2,La madre prepara una cena deliciosa para su familia.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-062,2,¡Espera un momento! Ya casi termino de arreglarme para salir.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-063,2,Ella escucha música pop mientras hace su tarea.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-064,2,Súbele un poco más al volumen que esta canción me encanta.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-065,2,"Qué bonita está tu chaqueta nueva, ¿dónde la compraste?",,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-066,2,Hoy es lunes y tenemos clases temprano.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-067,2,"No tengo energía hoy, necesito dormir varias horas seguidas.",,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-068,2,Nosotros vamos de vacaciones a la playa en verano.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-069,2,"Qué buen chiste contaste, la verdad sí me hizo reír bastante.",,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-070,2,Estoy buscando mis gafas de sol y resulta que las traía en la cabeza.,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-071,2,¿A qué hora sales de tu casa por la mañana?,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-072,2,Yo pongo mis cuadernos ordenados en la mochila.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-073,2,¿Quieres tomar un vaso de agua fresca?,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-074,2,Fíjate que ayer encontré a Carlos en el supermercado y me mandó saludos.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-075,2,Los amigos caminan juntos por el parque de la ciudad.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-076,2,Se me durmió el pie por estar sentado en esta posición.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-077,2,"Hola, ¿qué planes tienes para este fin de semana?",,everyday,deepseek-flash,full,full=True,full=True,full=2
+2-078,2,¿Dónde está el libro de español?,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-079,2,Ella hace un pastel de chocolate para la fiesta.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-080,2,¡Qué sorpresa verte por estos lugares! ¿Cómo has estado?,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-081,2,El agua del río es muy fría y transparente.,,grammar,deepseek-flash,full,full=True,full=True,full=2
+2-082,2,"No seas así, invítame un trago de tu refresco que tengo sed.",,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-083,2,Tu auto es azul y muy rápido.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-084,2,Son las tres de la tarde en punto.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-085,2,Tú pones la mesa antes de cenar con tu familia.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-086,2,Estoy buscando mis auriculares inalámbricos y no los encuentro.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-087,2,Qué rápido pasa el tiempo cuando uno la pasa bien con los amigos.,,everyday,deepseek-flash,full,full=True,full=True,full=1
+2-088,2,Pásame tu contacto más tarde para enviarte la foto.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-089,2,Yo voy a la universidad en autobús.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-090,2,Hay mucha gente en la calle principal hoy.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-091,2,Yo puedo nadar muy bien en la piscina municipal.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-092,2,¡Qué sorpresa que te acuerdes de mí! Tenías mucho tiempo perdido.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-093,2,El estudio constante trae buenos resultados académicos.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-094,2,Qué vergüenza sentí cuando me equivoqué frente a todo el grupo.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-095,2,Qué pereza tener que levantarme temprano los lunes.,,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-096,2,"Qué pesado está el tráfico hoy, llevamos mucho tiempo detenidos.",,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-097,2,"Parece que va a llover, mejor lleva un paraguas por si acaso.",,everyday,deepseek-flash,full,full=False,full=False,full=3
+2-098,2,Mi casa es de color blanco.,,grammar,deepseek-flash,full,full=True,full=True,full=1
+2-099,2,El viento sopla fuerte entre los árboles.,,grammar,deepseek-flash,full,full=False,full=False,full=3
+2-100,2,¿Sabes si el metro ya abrió o sigue cerrado?,,everyday,deepseek-flash,full,full=True,full=True,full=1

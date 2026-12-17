@@ -566,7 +566,7 @@ L000498,ha'anga,verb,Areal,Transitive,false,,,,Nasal,,CHECK_TRANSITIVITY,t.|v.,a
 L000499,ha'angahai,noun,,,,,Triform,GendNone,Nasal,,,neol.|t.|s.,
 L000500,ha'ãra,noun,,,,,Uniform,GendNone,Nasal,,,s.,
 L000501,ha'ãrã'ỹ,adj,,,,,,,Nasal,,CHECK_NASAL_COMPOUND,t.|adj.,
-L000502,ha'arõ,verb,Areal,,false,,,,Nasal,,CHECK_TRANSITIVITY,t.|v.,
+L000502,ha'arõ,verb,Areal,Transitive,false,,,,Nasal,,CHECK_TRANSITIVITY,t.|v.,
 L000503,ha'e,pron,,,,,,,Oral,,,pron.,
 L000504,ha'éicha,adv,,,,,,,Oral,,,adv.,
 L000505,ha'entese,noun,,,,,Uniform,GendNone,Nasal,,,s.,
@@ -704,7 +704,7 @@ L000623,hechapyre,adj,,,,,,,Oral,,,t.|adj.,
 L000624,hecharamo,verb,Areal,Transitive,false,,,,Oral,,CHECK_TRANSITIVITY,t.|v.,admirar
 L000625,hecharamomby,adj,,,,,,,Nasal,,,t.|adj.,
 L000626,hecharei,verb,Areal,,false,,,,Oral,,CHECK_TRANSITIVITY,t.|v.,
-L000627,hechauka,verb,Areal,Transitive,false,,,,Oral,,CHECK_TRANSITIVITY,t.|v.,demostrar
+L000627,hechauka,verb,Areal,Ditransitive,false,,,,Oral,,CHECK_TRANSITIVITY,t.|v.,demostrar
 L000628,hechavy,verb,Areal,Transitive,false,,,,Oral,,CHECK_TRANSITIVITY,t.|v.,entrever
 L000629,hecha'ỹ,adj,,,,,,,Nasal,,,adj.,
 L000630,heẽ,adv,,,,,,,Nasal,,,adv.,
@@ -749,7 +749,7 @@ L000667,hendape'ỹ,adv,,,,,,,Nasal,,,t.|adv.,
 L000668,hendave'ỹ,adj,,,,,,,Nasal,,,t.|adj.,
 L000669,henda'ỹ,adj,,,,,,,Nasal,,,t.|adj.,
 L000670,henda'ỹme,adv,,,,,,,Nasal,,CHECK_NASAL_COMPOUND,t.|adv.,
-L000671,hendu,verb,Areal,,false,,,,Nasal,,CHECK_TRANSITIVITY,t.|v.,
+L000671,hendu,verb,Areal,Transitive,false,,,,Nasal,,CHECK_TRANSITIVITY,t.|v.,
 L000672,henduha,noun,,,,,Triform,GendNone,Nasal,,,t.|s.,
 L000673,henduhára,noun,,,,,Triform,GendNone,Nasal,,,t.|s.,
 L000674,henduhare,noun,,,,,Triform,GendNone,Nasal,,,t.|s.,
@@ -2052,7 +2052,7 @@ L001786,mavave,pron,,,,,,,Oral,,,adj.|pron.,
 L001787,mayma,adj,,,,,,,Oral,,,adj.,
 L001788,maymáva,pron,,,,,,,Oral,,,pron.,
 L001789,me,noun,,,,,Uniform,GendNone,Oral,,,s.|p. n.,
-L001790,me'ẽ,verb,Areal,Ambitransitive,false,,,,Nasal,,CHECK_VERB_CLASS|CHECK_TRANSITIVITY|CHECK_AMBITRANSITIVE,v. pr.,aportar
+L001790,me'ẽ,verb,Areal,Ditransitive,false,,,,Nasal,,CHECK_VERB_CLASS|CHECK_TRANSITIVITY|CHECK_AMBITRANSITIVE,v. pr.,aportar
 L001791,me'ẽha,noun,,,,,Uniform,GendNone,Nasal,,,s.,
 L001792,meguã,adj,,,,,,,Nasal,,,adj.|s.,
 L001792,meguã,noun,,,,,Uniform,GendNone,Nasal,,,adj.|s.,
@@ -3557,6 +3557,7 @@ L003076,reína,adv,,,,,,,Oral,,,adv.,
 L003077,reindy,noun,,,,,Triform,GendNone,Nasal,,,t.|s.,
 L003078,reka,noun,,,,,Triform,GendNone,Oral,,,t.|s.,
 L003079,reko,noun,,,,,Triform,GendNone,Oral,,,t.|s.,
+L003079,reko,verb,Areal,Transitive,false,,,,Oral,,,t.|s.,tener
 L003080,rekoavy,noun,,,,,Triform,GendNone,Oral,,,t.|s.,
 L003081,rekombyai,verb,Areal,,false,,,,Nasal,,CHECK_VERB_CLASS|CHECK_TRANSITIVITY,v. pr.,
 L003082,rekorã,noun,,,,,Triform,GendNone,Nasal,,,t.|s.,

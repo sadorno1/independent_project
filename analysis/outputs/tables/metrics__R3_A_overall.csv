@@ -1,0 +1,2 @@
+﻿scope,correct,rated,accuracy_pct,ci95_low_pct,ci95_high_pct,low_n
+all cells,280,400,70.0,65.3,74.3,False

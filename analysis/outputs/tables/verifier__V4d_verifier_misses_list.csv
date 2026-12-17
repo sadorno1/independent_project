@@ -1,0 +1,79 @@
+﻿round,version,condition,thinking_mode,group,spanish,guarani,iterations,predicate_history
+R3,y/n,llm_verifier,off,A,Ustedes bailan.,Pejepota.,1.0,none
+R3,y/n,llm_verifier,off,A,Ella duerme.,Okué.,1.0,none
+R3,y/n,llm_verifier,off,A,Nosotros jugamos.,Ñande jajukáta.,2.0,PARSE_ERROR
+R3,y/n,llm_verifier,off,B,Él abre la puerta.,Ha pe'a okẽ.,1.0,none
+R3,y/n,llm_verifier,off,D,Yo busco al niño.,Che aheka mitãmi.,1.0,none
+R3,y/n,llm_verifier,off,E,Ella nos ve.,Rorohecha.,2.0,ss_hierarchy_ok
+R3,y/n,llm_verifier,off,F,Nadie llega.,Ndojehói avave.,1.0,none
+R3,y/n,llm_verifier,off,F,Nadie come pan.,Ndoikuaái mba'éichapa.,1.0,none
+R3,y/n,llm_verifier,off,H,Camina.,Che ava oguata.,2.0,PARSE_ERROR
+R3,y/n,llm_verifier,off,J,Él abre esa puerta.,Ha pe okẽ.,1.0,none
+R3,y/n,llm_verifier,off,J,Tú tienes un perro grande.,Nde rereko peteĩ jagua guasu.,1.0,none
+R3,y/n,llm_verifier,off,J,Yo tengo dos perros.,Che aime mokõi jagua.,1.0,none
+R3,y/n,llm_verifier,off,J,Ella lee el libro de mi amigo.,Ha'e oroñe'ẽ che angirũ rembiapokue.,2.0,ss_hierarchy_ok
+R3,y/n,llm_verifier,off,K,Él está por llegar.,Oĩma oúvo.,1.0,none
+R3,y/n,llm_verifier,off,M,"Cuando yo llego, ella duerme.","Chegávo, oke.",1.0,none
+R3,y/n,full,off,A,Ellos juegan.,Ha'ekuéra ñembosarái.,1.0,none
+R3,y/n,full,off,A,Yo vivo aquí.,Che aikove ápe.,1.0,none
+R3,y/n,full,off,C,Él muestra un libro a la niña.,Ohechauka peteĩ aranduka mitãkuñápe.,1.0,none
+R3,y/n,full,off,E,Él me escucha.,Che ahendu.,2.0,PARSE_ERROR
+R3,y/n,full,off,E,Ella nos ve.,Ore rehe ohecha.,1.0,none
+R3,y/n,full,off,F,No tengo nada.,Ndaikuaái mba'eve.,1.0,none
+R3,y/n,full,off,H,Camina.,Che aguata.,3.0,PARSE_ERROR
+R3,y/n,full,off,J,Tú tienes un perro grande.,Nde reko peteĩ jagua guasu.,1.0,none
+R3,y/n,full,off,J,Yo tengo dos perros.,Che arekóta mokõi jagua.,1.0,none
+R3,y/n,full,off,K,Él está por llegar.,Oĩta ohóvo.,1.0,none
+R3,y/n,full,off,L,Él es mi amigo.,che angirũ,1.0,none
+R3,y/n,full,off,L,Ella es mi amiga.,che angirũ,1.0,none
+R3,y/n,llm_verifier,on,B,Él abre la puerta.,Ha oipe'a okê.,1.0,none
+R3,y/n,llm_verifier,on,C,Nosotros prestamos un bolígrafo al niño.,Ñande jame'ẽ jateĩ bolígrafo mitãme.,2.0,ss_agree_ok
+R3,y/n,llm_verifier,on,E,Ella nos ve.,Ha'e ñande ohecha.,1.0,none
+R3,y/n,llm_verifier,on,F,No tengo nada.,Ndarekói mba'eve.,1.0,none
+R3,y/n,llm_verifier,on,G,¿Comes pan?,¿Re'úpa mbujape?,1.0,none
+R3,y/n,llm_verifier,on,K,Yo comeré pan.,Che a'úta pan.,1.0,none
+R3,y/n,llm_verifier,on,K,Él está por llegar.,Oĩ oúvo.,1.0,none
+R3,y/n,llm_verifier,on,M,Yo trabajo para que tú comas pan.,Che amba'apo nde re'u hag̃ua pan.,1.0,none
+R3,y/n,full,on,D,Yo busco al niño.,Che aheka mitã.,1.0,none
+R3,y/n,full,on,M,Yo como pan antes de que él llegue.,Che a'u mbujape ha'e oguahẽ mboyve.,2.0,ss_transitivity_ok
+R2,lenient,llm_verifier,enabled,everyday,"Me da flojera salir hoy, prefiero quedarme en casa viendo televisión.","Che kaigue osẽ haguã ko árape, cheve iporãve che jepyta che rógape ama'ẽvo televisión.",1.0,none
+R2,lenient,full,enabled,everyday,"Qué buena canción están pasando en la radio, sube un poco el volumen.",¡Mba'éichapa iporã purahéi oñe'ẽva puhoépe! Embotuichave sa'i ituichakue.,1.0,none
+R2,lenient,llm_verifier,enabled,everyday,Se trabó la puerta del baño y estuve encerrado un buen rato.,Baño okẽ ojoko ha aime encerrado are.,1.0,none
+R2,lenient,full,enabled,everyday,Se trabó la puerta del baño y estuve encerrado un buen rato.,Omboty koty'i rokẽ ha aime va'ekue mbotyhápe peteĩ sapy'a puku.,2.0,ss_transitivity_ok
+R2,lenient,full,enabled,everyday,¿Me haces el favor de firmar aquí abajo donde está la marca?,Nde remoĩ nde réra.,3.0,PARSE_ERROR
+R2,lenient,full,enabled,everyday,"Qué buen chiste contaste, la verdad sí me hizo reír bastante.","¡Mba'e porã pukarã omombe'u! Añetehápe, che mbopukaeterei.",2.0,ss_agree_ok
+R2,lenient,full,enabled,everyday,¿Me guardas un lugar en la fila mientras voy por un café?,¿Reñongatúpa chéve oteĩ tenda tysýipe ahávo peteĩ kafé rehe?,2.0,ss_agree_ok
+R2,lenient,llm_verifier,enabled,grammar,¿Qué haces tú durante el fin de semana?,Mba'épa ojapo arapokõindy pahápe?,2.0,ss_agree_ok
+R2,lenient,full,enabled,grammar,¿Qué haces tú durante el fin de semana?,Mba'épa ojapo arapokõindy pahápe?,2.0,ss_agree_ok
+R2,lenient,full,enabled,grammar,Son las tres de la tarde en punto.,Mbohapy aravo ka'aru kyta.,1.0,none
+R2,lenient,full,enabled,grammar,La madre prepara una cena deliciosa para su familia.,Sy ombosako'i peteĩ karu pyhare he'ẽ ifamília haguã.,1.0,none
+R2,lenient,llm_verifier,enabled,grammar,Yo puedo nadar muy bien en la piscina municipal.,Che aikatu ajahu porãite piscina municipal-pe.,1.0,none
+R2,lenient,full,enabled,grammar,Yo puedo nadar muy bien en la piscina municipal.,Che a'ỹkuaata porãiterei jahuha municipal-pe.,2.0,suffixes_ordered
+R2,lenient,full,enabled,grammar,¿Conocéis vosotros esta ciudad histórica?,¿Peikuaápa oẽha ko tavaguasu ymaguarépe?,3.0,ss_agree_ok; ss_transitivity_ok
+R2,lenient,full,enabled,grammar,Mi cumpleaños es en el mes de mayo.,Che aramboty aiko jasypópe.,3.0,ss_agree_ok; ss_transitivity_ok
+R2,strict,full,enabled,everyday,¡Qué sorpresa verte por estos lugares! ¿Cómo has estado?,¡Che kuaa'ỹme ahecha ko'ã tenda rupi! ¿Mba'éichapa reime?,2.0,ss_agree_ok
+R2,strict,llm_verifier,enabled,everyday,"Me da flojera salir hoy, prefiero quedarme en casa viendo televisión.","Che kaigue osẽ haguã ko árape, cheve iporãve che jepyta che rógape ama'ẽvo televisión.",1.0,none
+R2,strict,full,enabled,everyday,Estaba muy distraído hoy y perdí mi boleto del estacionamiento.,Ko ára ndojesarekói va'ekue heta ha amokañy che boleto estacionamiento pegua.,2.0,ss_agree_ok
+R2,strict,llm_verifier,enabled,everyday,Tengo la curiosidad de saber qué pasó realmente en esa reunión.,Che tembikuaase aikuaa hag̃ua mba'épa ojehu añetehápe upe ñomongetápe.,1.0,none
+R2,strict,full,enabled,everyday,Tengo la curiosidad de saber qué pasó realmente en esa reunión.,Aguereko kuahaserei aikuaa hag̃ua mba'épa oikóva'ekue añetehápe upe ñembyatýpe.,1.0,none
+R2,strict,full,enabled,everyday,"Parece que va a llover, mejor lleva un paraguas por si acaso.","Okýta vaicha, porãve eraha oteĩ amamo'ãha oiméramo.",2.0,ss_agree_ok
+R2,strict,llm_verifier,enabled,everyday,El tiempo pasó volando mientras conversábamos en el banco.,Ára ohasa veve roñemongeta jave banco ári.,1.0,none
+R2,strict,full,enabled,everyday,¿Sabes si el metro ya abrió o sigue cerrado?,Reikuaápa metro ojepe'a ma térã omboty gueteri?,2.0,ss_transitivity_ok
+R2,strict,full,enabled,everyday,"Qué buena canción están pasando en la radio, sube un poco el volumen.",¡Mba'éichapa iporã purahéi oñe'ẽva puhoépe! Embotuichave sa'i ituichakue.,1.0,none
+R2,strict,full,enabled,everyday,Qué pesado está el tráfico por la avenida principal a esta hora.,Tape guasu tenondegua oguereko tráfiko pohýi.,3.0,PARSE_ERROR
+R2,strict,llm_verifier,enabled,everyday,Se trabó la puerta del baño y estuve encerrado un buen rato.,Baño okẽ ojoko ha aime encerrado are.,1.0,none
+R2,strict,full,enabled,everyday,Se trabó la puerta del baño y estuve encerrado un buen rato.,Omboty koty'i rokẽ ha aime va'ekue mbotyhápe peteĩ sapy'a puku.,2.0,ss_transitivity_ok
+R2,strict,full,enabled,everyday,¿Me haces el favor de firmar aquí abajo donde está la marca?,Nde remoĩ nde réra.,3.0,PARSE_ERROR
+R2,strict,full,enabled,everyday,"Qué buen chiste contaste, la verdad sí me hizo reír bastante.","¡Mba'e porã pukarã omombe'u! Añetehápe, che mbopukaeterei.",2.0,ss_agree_ok
+R2,strict,full,enabled,everyday,¡Qué hermoso se ve el atardecer desde la azotea de este edificio!,¡Iporãiterei ojehecha ka'aru pytũ ko óga tuicha 'ári guive!,1.0,none
+R2,strict,full,enabled,everyday,¿Me guardas un lugar en la fila mientras voy por un café?,¿Reñongatúpa chéve oteĩ tenda tysýipe ahávo peteĩ kafé rehe?,2.0,ss_agree_ok
+R2,strict,llm_verifier,enabled,grammar,¿Qué haces tú durante el fin de semana?,Mba'épa ojapo arapokõindy pahápe?,2.0,ss_agree_ok
+R2,strict,full,enabled,grammar,¿Qué haces tú durante el fin de semana?,Mba'épa ojapo arapokõindy pahápe?,2.0,ss_agree_ok
+R2,strict,full,enabled,grammar,Son las tres de la tarde en punto.,Mbohapy aravo ka'aru kyta.,1.0,none
+R2,strict,full,enabled,grammar,Mi casa es de color blanco.,Che róga aguereko sa'y morotĩ.,3.0,PARSE_ERROR; ss_agree_ok
+R2,strict,full,enabled,grammar,El camino largo lleva hasta el pueblo vecino.,Tape puku ohupyty táva.,3.0,PARSE_ERROR; ss_transitivity_ok
+R2,strict,full,enabled,grammar,La madre prepara una cena deliciosa para su familia.,Sy ombosako'i peteĩ karu pyhare he'ẽ ifamília haguã.,1.0,none
+R2,strict,llm_verifier,enabled,grammar,Yo puedo nadar muy bien en la piscina municipal.,Che aikatu ajahu porãite piscina municipal-pe.,1.0,none
+R2,strict,full,enabled,grammar,Yo puedo nadar muy bien en la piscina municipal.,Che a'ỹkuaata porãiterei jahuha municipal-pe.,2.0,suffixes_ordered
+R2,strict,full,enabled,grammar,¿Conocéis vosotros esta ciudad histórica?,¿Peikuaápa oẽha ko tavaguasu ymaguarépe?,3.0,ss_agree_ok; ss_transitivity_ok
+R2,strict,full,enabled,grammar,Mi cumpleaños es en el mes de mayo.,Che aramboty aiko jasypópe.,3.0,ss_agree_ok; ss_transitivity_ok

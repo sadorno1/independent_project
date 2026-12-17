@@ -1,0 +1,28 @@
+﻿run,source_sentence,old_initial_output,old_final_output,old_predicate_history
+part1_none_thinking,Ella camina.,Ha'e oguata.,María ohayhu Juan.,ss_transitivity_ok > PARSE_ERROR > None
+part1_none_thinking,No corras.,Ani reñani.,Che ha'u so'o.,cv_neg_ok > PARSE_ERROR > None
+part1_none_thinking,Él abre esa puerta.,Ha'e ojope pe okẽ.,Kuña ohecha jagua.,ss_transitivity_ok > PARSE_ERROR > None
+part1_none_thinking,Yo leo un libro azul.,Che amoñe'ẽ peteĩ aranduka hovy.,Che ahecha jagua.,ss_transitivity_ok > PARSE_ERROR > None
+part1_coq_thinking,Ella camina.,Ha'e oguata.,Che ha'u so'o.,ss_transitivity_ok > PARSE_ERROR > None
+part1_coq_thinking,Ella nos ve.,,Kuña ohecha jagua.,PARSE_ERROR > None
+part1_coq_thinking,Yo leo un libro azul.,Che amoñe'ẽ peteĩ aranduka hovy.,Che aipota peteĩ jagua.,ss_transitivity_ok > PARSE_ERROR > None
+part1_coq_lex_thinking,Nosotros jugamos.,,Che aipota.,PARSE_ERROR > ss_transitivity_ok > None
+part1_coq_lex_thinking,Él me escucha.,,Che aipota.,PARSE_ERROR > ss_transitivity_ok > None
+part1_coq_lex_thinking,No tengo nada.,,Che ahecha jagua.,PARSE_ERROR > None
+part1_coq_lex_thinking,No corras.,Ani reñani.,Che ahayhu nde.,cv_neg_ok > PARSE_ERROR > None
+part1_coq_lex_thinking,Ella lee el libro de mi amigo.,,Kuña ohecha kavaju.,PARSE_ERROR > None
+part1_coq_lex_thinking,"Cuando yo llego, ella duerme.",,Che ha'u so'o.,PARSE_ERROR > None
+part1_coq_lex_thinking,Yo trabajo para que tú comas pan.,,Che aipota peteĩ yvápe.,PARSE_ERROR > ss_transitivity_ok > None
+part2_coq_lex_thinking,Estaba muy distraído hoy y perdí mi boleto del estacionamiento.,,María ohecha peteĩ jagua.,PARSE_ERROR > None
+part2_coq_lex_thinking,¡Cuidado con ese escalón porque está flojo y puedes caer!,"¡Cháke pe pyrupiha, ikangy haguére ikatu re'a!",Che ha'u so'o.,ss_transitivity_ok > PARSE_ERROR > None
+part2_coq_lex_thinking,¿Quieres tomar un vaso de agua fresca?,,Che aipota.,PARSE_ERROR > ss_transitivity_ok > None
+part2_coq_lex_thinking,¿Tienes un bolígrafo azul que me prestes?,¿Reguerekópa peteĩ haiha hovy reporukátava chéve?,Che ahecha jagua.,ss_agree_ok > PARSE_ERROR > None
+part2_coq_lex_thinking,Yo voy a la universidad en autobús.,Che aha mbo'eha guasúpe autobúspe.,María ohecha peteĩ jagua.,ss_transitivity_ok > PARSE_ERROR > None
+part2_coq_lex_thinking,Tú pones la mesa antes de cenar con tu familia.,Nde remoĩ mesa rekaru pyhare nde familia ndive mboyve.,Che ha'u so'o.,ss_transitivity_ok > PARSE_ERROR > None
+part2_coq_lex_thinking,Estudiarás más para obtener mejores calificaciones.,,Che aipota.,PARSE_ERROR > ss_transitivity_ok > None
+part2_coq_lex_thinking,¿Conocéis vosotros esta ciudad histórica?,¿Peikuaápa peẽ ko tavaguasu ymaguare?,Che ha'u so'o.,ss_agree_ok > PARSE_ERROR > None
+part2_coq_lex_thinking,Mi cumpleaños es en el mes de mayo.,,Che ha'u chipa.,PARSE_ERROR > None
+part2_none_thinking,Qué bien se siente cuando por fin descansas después de una semana pesada.,Iporãiterei oñeñandu repytu'u paha vove peteĩ semana pohýi rire.,Kuimba'e ohecha jagua.,ss_transitivity_ok > PARSE_ERROR > None
+part2_none_thinking,Qué pereza tener que levantarme temprano los lunes.,Ate'ỹeterei che pu'ã vaerã pyhareve arakõi jave.,María ohecha jagua.,ss_agree_ok > PARSE_ERROR > None
+part2_none_thinking,¡Espera un momento! Ya casi termino de arreglarme para salir.,¡Eha'arõ sapy'ami! Aĩmbaitéma añemykymba asẽ haguã.,Kuña ohecha jagua.,COQ_ERROR > PARSE_ERROR > None
+part2_none_thinking,¿Quieres tomar un vaso de agua fresca?,¿Reipota re'u peteĩ vaso y ro'y?,Che ha'u so'o.,ss_transitivity_ok > PARSE_ERROR > None

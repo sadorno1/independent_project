@@ -1,0 +1,8 @@
+﻿round,condition,thinking_mode,group,spanish,guarani
+R3,llm_verifier,off,J,Ella compra tres libros.,Ha'éva ojogua mbohapy kuatiañe'ẽme.
+R3,full,off,H,Come pan.,Ejumí mbujape rehegua.
+R3,llm_verifier,on,E,Él me escucha.,Ha'e he'i ahendúha.
+R3,llm_verifier,on,F,Él no llega hoy.,Ha'e ndojuahẽi ko árape.
+R3,full,on,C,Nosotros prestamos un bolígrafo al niño.,Ore roiporuka roteĩ haiha mitãme.
+R3,full,on,E,Ella nos ve.,Ñanderecha.
+R3,full,on,J,Ella lee el libro de mi amigo.,Ha'e omoñe'ẽ che angirũ ijaranduka.

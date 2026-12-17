@@ -1,0 +1,51 @@
+sentence_id,group,type,spanish
+1,A,intransitive,Ella camina.
+2,A,intransitive,Ustedes bailan.
+3,A,intransitive,Ellos juegan.
+4,A,intransitive,Yo vivo aquí.
+5,A,intransitive,Ella duerme.
+6,A,intransitive,Nosotros jugamos.
+7,A,intransitive,Ustedes corren.
+8,B,transitive + object,Yo como pan.
+9,B,transitive + object,Él lee un libro.
+10,B,transitive + object,Nosotros compramos pan.
+11,B,transitive + object,Yo escucho música.
+12,B,transitive + object,Ella tiene un perro.
+13,B,transitive + object,Él abre la puerta.
+14,C,ditransitive,Ella da agua al perro.
+15,C,ditransitive,Él muestra un libro a la niña.
+16,C,ditransitive,Nosotros prestamos un bolígrafo al niño.
+17,D,postposition complement,Yo busco al niño.
+18,D,postposition complement,Ella busca el libro.
+19,E,pronoun object,Yo te veo.
+20,E,pronoun object,Él me escucha.
+21,E,pronoun object,Ella nos ve.
+22,F,negation,Él no llega hoy.
+23,F,negative pronoun subject,Nadie llega.
+24,F,negative pronoun object,No tengo nada.
+25,F,negative pronoun subject,Nadie come pan.
+26,G,yes/no question,¿Comes pan?
+27,G,yes/no question,¿Tienes un perro?
+28,H,imperative,Come pan.
+29,H,imperative,Lee el libro.
+30,H,imperative,Camina.
+31,I,prohibitive,No corras.
+32,I,prohibitive,No comas pan.
+33,J,demonstrative,Él abre esa puerta.
+34,J,adjective,Tú tienes un perro grande.
+35,J,adjective,Yo leo un libro azul.
+36,J,numeral,Yo tengo dos perros.
+37,J,numeral,Ella compra tres libros.
+38,J,plural,Yo veo los perros.
+39,J,plural,Ella lee los libros.
+40,J,genitive,Ella lee el libro de mi amigo.
+41,K,future -ta,Yo comeré pan.
+42,K,future -ta,Tú llegarás hoy.
+43,K,imminent -pota,Él está por llegar.
+44,L,non-verbal predicative,Él es mi amigo.
+45,L,non-verbal predicative,Ella es mi amiga.
+46,L,non-verbal possessive,Este libro es mío.
+47,M,coordination,Yo duermo y tú caminas.
+48,M,purposive clause,Yo trabajo para que tú comas pan.
+49,M,temporal clause,"Cuando yo llego, ella duerme."
+50,M,temporal clause,Yo como pan antes de que él llegue.

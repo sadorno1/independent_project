@@ -1,0 +1,28 @@
+{"run": "part1_none", "source_sentence": "Yo busco al niño.", "final_output": "Aha aheka mitãme.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_none", "source_sentence": "No comas pan.", "final_output": "Ani re'u mbujapei.", "parse_error": false, "wf": false, "failed_predicate": "cv_neg_ok"}
+{"run": "part1_none", "source_sentence": "Ella lee los libros.", "final_output": "Ha'e omoñe'ẽ umi kuatiañe'ẽme.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_none", "source_sentence": "Yo trabajo para que tú comas pan.", "final_output": "Aikotevẽ ndéve pan.", "parse_error": true, "wf": null, "failed_predicate": "PARSE_ERROR"}
+{"run": "part1_coq", "source_sentence": "Tú envías una carta a tu amigo.", "final_output": "nde remondo peteĩ kuatia nde angirũpe", "parse_error": false, "wf": true, "failed_predicate": null}
+{"run": "part1_coq", "source_sentence": "Ella busca el libro.", "final_output": "Ha'e oheka kuatiañe'ẽme.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq", "source_sentence": "Yo los veo a ustedes.", "final_output": "Che pehecha peẽ.", "parse_error": false, "wf": false, "failed_predicate": "ss_agree_ok"}
+{"run": "part1_coq", "source_sentence": "Tú no comes pan.", "final_output": "Nde nde re'u mbujape.", "parse_error": false, "wf": true, "failed_predicate": null}
+{"run": "part1_coq", "source_sentence": "Ella nos ve.", "final_output": "Ha'e orendecha.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq", "source_sentence": "Camina.", "final_output": "Aha guata.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq", "source_sentence": "No comas pan.", "final_output": "Ani re'u mbujapei.", "parse_error": false, "wf": false, "failed_predicate": "cv_neg_ok"}
+{"run": "part1_coq", "source_sentence": "Ella compra aquel perro.", "final_output": "Ha'e he'i peteĩ jaguape.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq", "source_sentence": "Ella compra una casa grande.", "final_output": "Ha'e he'i peteĩ óga guasu rehegua.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq", "source_sentence": "Ella lee los libros.", "final_output": "Ha'e omoñe'ẽ umi kuatiañe'ẽme.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq_lex", "source_sentence": "Ella escribe una carta.", "final_output": "Ha'e he'i peteĩ kuatiañe'ẽme.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq_lex", "source_sentence": "Tú buscas a tu amigo.", "final_output": "Nde rejheka nde angirũ.", "parse_error": true, "wf": null, "failed_predicate": "PARSE_ERROR"}
+{"run": "part1_coq_lex", "source_sentence": "Yo los veo a ustedes.", "final_output": "Che pehecha peẽme.", "parse_error": false, "wf": false, "failed_predicate": "ss_agree_ok"}
+{"run": "part1_coq_lex", "source_sentence": "Camina.", "final_output": "Nde reguata.", "parse_error": false, "wf": true, "failed_predicate": null}
+{"run": "part1_coq_lex", "source_sentence": "No comas pan.", "final_output": "Ani re'u mbujapei.", "parse_error": false, "wf": false, "failed_predicate": "cv_neg_ok"}
+{"run": "part1_coq_lex", "source_sentence": "Ella compra aquel perro.", "final_output": "Ha'e he'i peteĩ jaguape.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq_lex", "source_sentence": "Ella compra una casa grande.", "final_output": "Ha'e he'i peteĩ óga guasu rehegua.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part1_coq_lex", "source_sentence": "Ella lee el libro de mi amigo.", "final_output": "Ha'e omoñe'ẽ che angirũme aranduka.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}
+{"run": "part2_coq_lex", "source_sentence": "¡Qué sorpresa verte por estos lugares! ¿Cómo has estado?", "final_output": "Mba'éichapa nde rekove! ¡Añetehápe che rory nde rechahápe ko'ápe!", "parse_error": false, "wf": false, "failed_predicate": "ss_agree_ok"}
+{"run": "part2_coq_lex", "source_sentence": "¡Qué sorpresa que te acuerdes de mí! Tenías mucho tiempo perdido.", "final_output": "Amoĩ techapyrã ndéve.", "parse_error": true, "wf": null, "failed_predicate": "PARSE_ERROR"}
+{"run": "part2_coq_lex", "source_sentence": "¿Me pasas el cargador del teléfono por favor?", "final_output": "¿Ahasáta ndéve pumbyry reguejyhápe?", "parse_error": true, "wf": null, "failed_predicate": "PARSE_ERROR"}
+{"run": "part2_coq_lex", "source_sentence": "¿Puedes cambiar de estación? Esta música es muy aburrida.", "final_output": "Nde reñemoambue pytahágui. Ko mba'epu porã ningo kaigue.", "parse_error": true, "wf": null, "failed_predicate": "PARSE_ERROR"}
+{"run": "part2_coq_lex", "source_sentence": "¿Tienes un bolígrafo azul que me prestes?", "final_output": "¿Reime peteĩ haiha hovy roporukáva chévepe?", "parse_error": false, "wf": true, "failed_predicate": null}
+{"run": "part2_coq_lex", "source_sentence": "El próximo año viajaré a otro continente.", "final_output": "Ary oúta ambue yvyguasupe.", "parse_error": false, "wf": false, "failed_predicate": "ss_transitivity_ok"}

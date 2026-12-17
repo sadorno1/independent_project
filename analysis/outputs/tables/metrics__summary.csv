@@ -1,0 +1,12 @@
+﻿item,value
+"Round 3 cells (real outputs, condition x mode x sentence)",400
+Round 3 rated cells,400
+Round 3 unrated cells (excluded),0
+Round 3 cell-to-rating matches,exact: 400
+Round 3 run-file issues,0
+Round 3 update file agreement,114/114
+Cross-product expansion (not used): rated cells / correct,320/440 (440 declared); 40 cells have no real output
+Round 2 rated outputs,131
+Round 2 condition source,round2_thinking/systems.csv: 131
+Round 2 outputs shared by more than one condition,27
+Round 2 sheet footer (not used),N = 39; Y = 57; y - = 34
