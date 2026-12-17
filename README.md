@@ -63,11 +63,9 @@ Systems: LLM only = `none` run, first output; LLM + spec = `coq` run, first outp
 ## Known limitations
 
 - Meaning is not checked, and word order mostly is not.
-- `wf_sentence` does not call `wf_np`, so noun phrases in verbal sentences are not checked.
 - PARSE_ERROR reflects analyzer coverage, not grammar.
 - After the third failed check the loop makes one more correction call and stores it unchecked. Rounds 1 and 2 verified those afterwards (`posthoc_final_verdicts.jsonl`); round 3 did not.
 - One rater, one run per condition.
-- `CS_Counterfactual` cannot be satisfied.
 
 ## License
 
