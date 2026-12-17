@@ -29,7 +29,9 @@ pip install -r requirements.txt
 python scripts/build_rocq.py         # compile the grammar
 ```
 
-New LLM runs need a DeepSeek key: copy `.env.example` to `.env`. Run everything from the repo root.
+Run all commands from the top folder of the repo.
+
+Only `guarani.run_ai_eval` (new translations) calls the DeepSeek API. It reads the key from a `.env` file in the top folder containing one line, `DEEPSEEK_API_KEY=your-key`. Everything else works without a key.
 
 ## Usage
 
